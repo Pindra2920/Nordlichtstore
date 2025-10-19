@@ -1,0 +1,327 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "ed_image_with_text_trfM6p": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_RhihRz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/g_16.png",
+            "image_mobile": "shopify://shop_images/nordlicht-musselin16-623x623.webp",
+            "tab_label": "Item",
+            "subheading": "Über uns",
+            "title": "Unsere Materialien",
+            "content": "<p>Gute Kleidung fühlt sich nicht nur großartig an, sie macht auch einen Unterschied. Wir setzen auf Naturstoffe, die langlebig, hautfreundlich und ressourcenschonend sind. So entstehen durchdachte, hochwertige Produkte, die Kreisläufe schließen, Abfall vermeiden und dir ein gutes Gefühl geben – bei jedem Tragen. Im Shop kannst du ganz einfach nach Materialien filtern und deine Favoriten finden. Circularity, die Qualität und Nachhaltigkeit miteinander verbindet. </p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_RhihRz"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_E3HGUT": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_hmUGKH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Mailin_Naturweiss3.png",
+            "tab_label": "Item",
+            "subheading": "GOTS & Grüner Knopf zertifiziert",
+            "title": "Bio-Baumwolle",
+            "content": "<p>Wir verwenden Baumwolle immer dann, wenn wir ein besonders weiches, anschmiegsames und strapazierfähiges Material brauchen. Darüber hinaus hat Baumwolle die Eigenschaft, sehr hautfreundlich, langlebig und pflegeleicht zu sein.<br/><br/>Bio-Baumwolle ist nicht gentechnisch veränderte Baumwolle, die ohne giftige Pestizide oder synthetische Düngemittel angebaut und unter fairen Arbeitsbedingungen geerntet wird. Ihre Produktion unterstützt die Gesundheit der Böden, der Ökosysteme und der Menschen, indem sie auf natürliche Prozesse setzt. Auch die Weiterverarbeitung ist nachhaltig mit wasserbasiertem Siebdruck, Labels aus 100% Bio-Baumwolle und unserer Materialfärbung ohne schädliche Chemikalien. Erkennbar am GOTS Zertifikat der Produkte.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_hmUGKH"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_JpUTwh": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_JR7mMY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/4_c1539fd5-40e6-4c04-a5e3-47acad699e70.png",
+            "tab_label": "Item",
+            "subheading": "natürlich nachhaltig",
+            "title": "Leinen",
+            "content": "<p>Leinen fühlt sich an wie ein Sommertag auf der Haut – leicht, luftig und ganz natürlich. Die Faser bringt nicht nur ein angenehmes Tragegefühl mit sich, sondern auch ein gutes Gefühl fürs große Ganze: Sie wächst ohne künstliche Bewässerung, spart Wasser und verwertet die gesamte Pflanze – ganz ohne Verschwendung. Unsere Leinenstücke sind langlebig, werden mit jeder Wäsche weicher und kommen ganz ohne schädliche Chemikalien aus. Mit Labels aus 100% Bio-Baumwolle und GOTS-zertifiziert – für Kleidung, die rundum Sinn macht.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_JR7mMY"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_TadqGC": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_gKMXrw": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/musselinrockcroptop95_1.jpg",
+            "tab_label": "Item",
+            "subheading": "auf basis von holz",
+            "title": "Tencel",
+            "content": "<p>Lyocell, auch unter dem Markennamen Tencel bekannt, ist der neue Star der nachhaltigen Textilindustrie und verspricht nicht nur außergewöhnlichen Komfort, sondern auch eine beeindruckende Umweltbilanz. Nur Materialien ohne Chemiefasern ermöglichen eine optimale Wiederverwertung. </p><p>Lyocell ist eine semi-synthetische Faser, die aus Holz gewonnen wird. Wir verwenden hauptsächlich Hölzer wie Eukalyptus, Fichte, Kiefer, Birke und Buche. Der Herstellungsprozess von Lyocell ist äußerst nachhaltig und umweltfreundlich, da er einen geschlossenen Kreislauf aufweist. Bei der Herstellung werden keine schädlichen Nebenprodukte erzeugt, und die verwendeten Lösungsmittel sind ungiftig. Dies macht Lyocell zu einer ausgezeichneten Wahl für umweltbewusste Verbraucher. </p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_gKMXrw"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_nxiEyq": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_HNz6Vb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nachhaltige_musselin_kleidungt207.jpg",
+            "tab_label": "Item",
+            "subheading": "auf basis von holz",
+            "title": "Ecovero",
+            "content": "<p><strong>Ecovero™</strong> ist unser Material für alle, die fließende Stoffe lieben und dabei auf Umwelt und Herkunft achten möchten. Die weiche Viskose-Alternative wird aus zertifizierten Holzfasern gewonnen – ressourcenschonend, rückverfolgbar und unter fairen Bedingungen verarbeitet. Im Vergleich zu herkömmlicher Viskose werden bei der Herstellung deutlich weniger Wasser und CO₂ verbraucht. So entsteht ein nachhaltiger Stoff, der nicht nur angenehm auf der Haut liegt, sondern auch ein gutes Gefühl hinterlässt. Ideal für Sommerkleider, luftige Röcke und alle Stücke, die leicht durch den Alltag begleiten sollen.<br/><br/></p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_HNz6Vb"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_DkUate": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_GGH9gM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/strick_rot_gruen170_561a0a89-d61a-4b31-92af-a61cad3365ce.jpg",
+            "tab_label": "Item",
+            "subheading": "RWS Standard",
+            "title": "Merinowolle",
+            "content": "<p>Merinowolle ist aufgrund ihrer Feinheit und Weichheit die feinste Schafwollqualität. Sie zeichnet sich durch besondere Gleichmäßigkeit, Elastizität und Leichtigkeit aus. Im Gegensatz zu herkömmlicher Wolle ist Merinowolle besonders weich und sorgt durch eine besonders gute Temperaturregulierung für ein ideales Mikroklima. Es wärmt und ist zugleich aber luftdurchlässig und atmungsaktiv.<br/><br/>Wir verwenden Wolle aus kontrolliert biologischer Tierhaltung (kbT). Dieser Standard garantiert eine artgerechte Tierhaltung und Fütterung sowie den Verzicht auf Masthilfsmittel und Pestizide. Aus Liebe zum Tier verwenden wir Mulesing-freie Wolle. </p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_GGH9gM"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_CdX3nD": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_BUAgCC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/smilla_gelb-12-1024x1024.webp",
+            "tab_label": "Item",
+            "subheading": "pflanzlich gegerbt und lwg zertifiziert",
+            "title": "Naturleder",
+            "content": "<p>Echtes Leder ist langlebiger und nachhaltiger als Kunstleder, das aus erdölbasiertem Kunststoff besteht. Wir verwenden vegetabil gegerbtes Leder aus Europa – die Tierhaut wird mit pflanzlichen Extrakten statt Chromsulfat zu weichem, geschmeidigem Leder verarbeitet. Unsere Leder sind PCP-frei und enthalten weder Azofarbstoffe noch Chrom VI. Durch den Verzicht auf chemische Behandlung behält das Leder seinen natürlichen Charakter. Die pflanzliche Gerbung war lange die gängige Methode – schon vor rund 5000 Jahren wurde sie genutzt. Heute macht sie nur noch etwa 10 % der Lederherstellung aus. Mensch und Natur werden bei diesem Verfahren geschont. Das Leder entwickelt mit der Zeit eine natürliche Patina – ein echtes Qualitätsmerkmal.<br/><br/></p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_BUAgCC"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ed_image_with_text_trfM6p",
+    "ed_image_with_text_E3HGUT",
+    "ed_image_with_text_JpUTwh",
+    "ed_image_with_text_TadqGC",
+    "ed_image_with_text_nxiEyq",
+    "ed_image_with_text_DkUate",
+    "ed_image_with_text_CdX3nD"
+  ]
+}

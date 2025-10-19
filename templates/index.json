@@ -1,0 +1,617 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1663059588dc8a136b": {
+      "type": "ed-story-icon-slider",
+      "blocks": {
+        "story_item_qEw8JX": {
+          "type": "story-item",
+          "disabled": true,
+          "settings": {
+            "link": "shopify://collections/sale",
+            "title": "Sale",
+            "icon": "shopify://shop_images/Nordlicht_gretacaptures_MusselinBluseRost_10v_11712a5e-073a-42f7-8803-60bf4913e625.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "36dbcb90-3fd3-4608-9c6b-32b0ff871d70": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/outlet",
+            "title": "Sale",
+            "icon": "shopify://shop_images/Header_Mobile_Shopify_Startseite_1_401713d0-b56e-4b9e-87af-2b8c601a1b0d.png",
+            "svg_story_icon": ""
+          }
+        },
+        "c04ebd29-e234-4a0a-ab82-bcba110fd5ac": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/bestseller",
+            "title": "Bestseller",
+            "icon": "shopify://shop_images/Design_ohne_Titel_9.png",
+            "svg_story_icon": ""
+          }
+        },
+        "f348ff2c-5aa0-48f7-9e66-ed5fdaa8b6b3": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kleidung",
+            "title": "BEKLEIDUNG",
+            "icon": "shopify://shop_images/Musselin_Bluse_Natur.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_FcAfN8": {
+          "type": "story-item",
+          "disabled": true,
+          "settings": {
+            "link": "shopify://collections/accessoires",
+            "title": "Accessoires",
+            "icon": "shopify://shop_images/strick_rot_gruen51_f34fbce8-af7f-418d-a823-3838e5c2ca17.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "5ca0bb23-677c-4bde-943d-ac705cd6ae21": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/taschen",
+            "title": "TASCHEN",
+            "icon": "shopify://shop_images/tomma_natur_bauchtasche_cord.png",
+            "svg_story_icon": ""
+          }
+        },
+        "4ab0fe92-36d2-4509-bc21-11521ede0657": {
+          "type": "story-item",
+          "disabled": true,
+          "settings": {
+            "link": "shopify://collections/geldbeutel",
+            "title": "GELDBEUTEL",
+            "icon": "shopify://shop_images/Jenne-8h.jpg",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_qEw8JX",
+        "36dbcb90-3fd3-4608-9c6b-32b0ff871d70",
+        "c04ebd29-e234-4a0a-ab82-bcba110fd5ac",
+        "f348ff2c-5aa0-48f7-9e66-ed5fdaa8b6b3",
+        "story_item_FcAfN8",
+        "5ca0bb23-677c-4bde-943d-ac705cd6ae21",
+        "4ab0fe92-36d2-4509-bc21-11521ede0657"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": "#f5f1e0",
+        "stories_text_color": "#1e3429"
+      }
+    },
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image_KWkkY8": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Header_Startseite_Shopify_9.png",
+            "mobile_image": "shopify://shop_images/Header_Mobile_Shopify_Startseite_7.png",
+            "text_position": "middle_center",
+            "subheading": "Letzter Tag | Bis zu - 30 % auf ausgewählte Produkte. Nur noch heute!",
+            "title": "SALE",
+            "button_1_text": "SHOP SALE",
+            "button_1_link": "shopify://collections/sale",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#f5f1e0",
+            "button_text_color": "#1e3429",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "e19cc4cd-ab70-47dd-9575-cb14beb1fdb4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Header_Startseite_Shopify_9_ff340117-cc47-4324-a4ee-d5d828788f33.png",
+            "mobile_image": "shopify://shop_images/Header_Mobile_Shopify_Startseite_1_401713d0-b56e-4b9e-87af-2b8c601a1b0d.png",
+            "text_position": "middle_center",
+            "subheading": "Bis zu 30 % auf Leinen & Musselin – nur bis 10.8.",
+            "title": "SALE",
+            "button_1_text": "zum sale",
+            "button_1_link": "shopify://collections/outlet",
+            "button_2_text": "",
+            "button_2_link": "shopify://collections/bekleidung-herren",
+            "text_color": "#ffffff",
+            "button_background": "#1e3429",
+            "button_text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 8
+          }
+        },
+        "image_c7xaqr": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/musselin_set_salbei.png",
+            "mobile_image": "shopify://shop_images/musselin_set_hellgruen.png",
+            "text_position": "middle_center",
+            "subheading": "Entdecke die neue Kollektion – Musselin, frische Pastelltöne & zarte Blumenprints für deinen perfekten Frühlingslook.",
+            "title": "Neue Kollektion",
+            "button_1_text": "jetzt entdecken",
+            "button_1_link": "shopify://collections/neuheiten",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#f5f1e0",
+            "button_text_color": "#1e3429",
+            "overlay_color": "#000000",
+            "overlay_opacity": 20
+          }
+        }
+      },
+      "block_order": [
+        "image_KWkkY8",
+        "e19cc4cd-ab70-47dd-9575-cb14beb1fdb4",
+        "image_c7xaqr"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "activate_search_bar": false,
+        "search_bar_background": "#f5f5f5",
+        "search_bar_border": "rgba(0,0,0,0)",
+        "search_bar_style": "20px",
+        "section_height": "large",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller",
+            "label": "Bestseller",
+            "button_text": "JETZT ENTDECKEN",
+            "button_url": "shopify://collections/bestseller"
+          }
+        },
+        "ad6bddaa-c867-4f25-bd0f-28d1d1b1d2e7": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "collection": "ringe",
+            "label": "Ringe",
+            "button_text": "Weitere Ringe entdecken",
+            "button_url": "shopify://collections/ringe"
+          }
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "ad6bddaa-c867-4f25-bd0f-28d1d1b1d2e7"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "Eure Bestseller",
+        "subheading": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#1e3429",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "homepage_text_with_icon_section_AaWaM3": {
+      "type": "Homepage_text-with-icon-section",
+      "blocks": {
+        "item_teyacz": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/6_4b9df8cf-853e-45d0-8f1c-35b0b0e5afc8.svg",
+            "custom_icon_width": 40,
+            "title": "Zeitloses Design",
+            "content": "<p>Hochwertige Basics aus natürlichen Materialien – zeitloses Design, das in jeder Saison und über Jahre hinweg begeistert.</p>"
+          }
+        },
+        "item_WAaiEm": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/7_120d8635-1536-4000-8b6d-18caa737ee27.svg",
+            "custom_icon_width": 50,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Naturstoffe, umweltbewusste Produktion & klimaneutraler Versand – nachhaltige Mode, die aktiv zu einer besseren Zukunft beiträgt.</p>"
+          }
+        },
+        "item_PPq8dJ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/8.svg",
+            "custom_icon_width": 50,
+            "title": "Langlebige Qualität",
+            "content": "<p>Unsere Kleidung wird hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_teyacz",
+        "item_WAaiEm",
+        "item_PPq8dJ"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "background-image": "#607961",
+        "text_color": "#ffffff",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "custom_tab_switch_section_cXLaWw": {
+      "type": "Custom-tab-switch-section",
+      "blocks": {
+        "item_mqc48z": {
+          "type": "item",
+          "settings": {
+            "tab-heading": "Produktion In Europa",
+            "title": "Produktion",
+            "content": "<p>Jedes Kleidungsstück von Nordlicht wird unter fairen Arbeitsverhältnissen in Europa produziert. In enger Zusammenarbeit mit unseren langfristigen Partnern setzen wir uns für faire Löhne sowie sichere und menschenwürdige Arbeitsbedingungen ein.</p>"
+          }
+        },
+        "item_GpR8CR": {
+          "type": "item",
+          "settings": {
+            "tab-heading": "Nachhaltigkeit im Fokus",
+            "title": "Nachhaltigkeit",
+            "content": "<p>Unser Ziel ist es, nachhaltig zu wirtschaften und faire, umweltfreundliche Produkte herzustellen. Durch transparente Praktiken in jedem Produktionsschritt schaffen wir Mode, die nicht nur ästhetisch überzeugt, sondern auch einen positiven Beitrag leistet.</p>"
+          }
+        },
+        "item_TUMy3y": {
+          "type": "item",
+          "settings": {
+            "tab-heading": "Volle Transparenz",
+            "title": "Transparenz",
+            "content": "<p>Wir teilen offen, wie unsere Mode entsteht, woher die Materialien stammen und wer an der Produktion beteiligt ist. Unser Ziel ist es, die Prozesse zu optimieren und dir maximale Transparenz zu bieten, damit du bewusst und mit gutem Gewissen einkaufst.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_mqc48z",
+        "item_GpR8CR",
+        "item_TUMy3y"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "image": "shopify://shop_images/g_19.png",
+        "background-color": "#f7f6f1",
+        "text_color": "#1e3429"
+      }
+    },
+    "featured_collections_EUjqwW": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_3c98Cj": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin",
+            "label": "",
+            "button_text": "JETZT ENTDECKEN",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_3c98Cj"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": true,
+        "mini-thumbnail-left": "shopify://shop_images/cotton.svg",
+        "title": "Musselin",
+        "subheading": "Mix & Match",
+        "content": "<p>Lass dich inspirieren von unseren weichen Musselin Sets. Nordlicht steht für strukturierte, hochwertige Stoffe wie Musselin aus 100% atmungsaktiver Bio-Baumwolle, fair hergestellt in Portugal.</p>",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#1e3429",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "1726135886d581e89f": {
+      "type": "apps",
+      "blocks": {
+        "reviews_io_reviewsio_card_carousel_TYwmpy": {
+          "type": "shopify://apps/reviews-io/blocks/reviewsio-card-carousel/92a082e5-b297-4e88-b428-ac96cbc505f9",
+          "settings": {
+            "star": "#f6a429",
+            "review_type": "product",
+            "reviews_shown": 15,
+            "header_bg_colour": "#000000",
+            "header_colour": "#ffffff",
+            "header_star_colour": "#ffffff",
+            "heading_text_colour": "#0e1311",
+            "heading_font": "dm_sans_n4",
+            "body_text_colour": "#0e1311",
+            "badge_icon_colour": "#0e1311",
+            "badge_text_colour": "#0e1311",
+            "bg_start_colour": "#ffffff",
+            "bg_end_colour": "#ffffff",
+            "item_border_width": "0px",
+            "item_border_colour": "#000000",
+            "item_border_radius": "0px",
+            "item_shadow_size": "10px",
+            "item_shadow_colour": "#000000",
+            "enable_rich_snippets": false,
+            "disable_same_customer": false,
+            "logo_colour": "var(--logo-inverted)"
+          }
+        }
+      },
+      "block_order": [
+        "reviews_io_reviewsio_card_carousel_TYwmpy"
+      ],
+      "disabled": true,
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "include_horizontal_margins": true,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "custom_review_section_LqqFwi": {
+      "type": "custom-review-section",
+      "blocks": {
+        "item_nj3wHc": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/Nordlicht_Hose_Lejatn_c1da8ea9-b191-4abb-b15d-51898d54cbc2.jpg",
+            "title": "Musselin Hose Leja",
+            "name": "Anna",
+            "content": "<p>Ich habe bis jetzt nur ein Teil gekauft, und damit bin ich sehr zufrieden. Es passt super und trägt sich wunderbar - wenn die Werbung von Lieblingsteilen spricht, ist das ausnahmsweise nicht gelogen.</p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_8V9UHL": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/Musselin_Bluse_Natur.jpg",
+            "title": "Musselin Bluse Fenja",
+            "name": "Silke",
+            "content": "<p>Wunderbar weich und leicht und dabei von guter blickdichter wertiger Qualität. Das ganze Jahr tragbar. Es ist zwar lang aber nicht zu und auch leicht hoch zu binden. Ich trage normalerweise Größe 36/38 und S ist für mich perfekt.  Armlänge inklusive. Der Schnitt ist toll. Das Blau ist ist ein leuchtendes Marineblau, etwas weicher und heller im Ton als auf den Bildern, was ich liebe. Lieblingshemd. </p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_m4PKkE": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/Studiopics_3_6.png",
+            "title": "T-Shirt Maja",
+            "name": "Marie",
+            "content": "<p>Das ist mein neues Lieblingsshirt:-)<br/>Es sitzt perfekt und die Verarbeitung ist super</p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_4eFybh": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/Studiopics_3_9_6cca45dd-19ef-4b2d-bd8a-10011d99f24b.png",
+            "title": "Musselin Bluse Selma",
+            "name": "Ida",
+            "content": "<p>Die Bluse ist wie beschrieben, die Farbe entspricht den Bildern. Sie ist unglaublich weich und bequem, Passform entspricht auch der angegebenen Größe. Sie ist auch toll verarbeitet - ich bin sehr zufrieden! </p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_QgqrRz": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "review-image": "shopify://shop_images/mara_rostbraun_820210da-9fce-4c5d-a183-dca4c3a26382.jpg",
+            "title": "Pullover Mara",
+            "name": "Johanna",
+            "content": "<p>Endlich in Europa produzierte, GOTS-zertifizierte Mode zu einem realistischen Preis. Den Unterschied merkt man sofort beim Auspacken - endlich hochwertige Stoffe, super im Griff - kein Vergleich zu anderen Kleidungsstücken.</p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_GTTgNt": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "review-image": "shopify://shop_images/nachhaltige_bio_kleidung_nordlicht117.jpg",
+            "title": "Bauchtasche Tomke",
+            "name": "Lydia",
+            "content": "<p>Seit einer Woche nutze ich die Tomke Bauchtasche und finde sie echt super schick. Sie hat eine kleine Innentasche, die ich sehr praktisch finde. <br/>Sehr schicker Allrounder, der genug Platz für Handy, Geldbörse, Taschentücher, Schlüssel und was sonst noch so an Kleinkram in eine Tasche gehört, bietet.</p>",
+            "bottom-title": "💚 Produkt wird weiter empfohlen"
+          }
+        }
+      },
+      "block_order": [
+        "item_nj3wHc",
+        "item_8V9UHL",
+        "item_m4PKkE",
+        "item_4eFybh",
+        "item_QgqrRz",
+        "item_GTTgNt"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "mini-thumbnail-left": "shopify://shop_images/Group_2078.svg",
+        "title-left": "Über 1500+ positive Bewertungen",
+        "content-left": "<p>Unsere hochwertigen und nachhaltigen Produkte werden von unserer Community geliebt und weiterempfohlen. Lies selbst, was andere über ihre Erfahrungen mit Nordlicht zu sagen haben, und lass dich inspirieren, Teil unserer wachsenden Familie zu werden.</p>",
+        "background": "#f5f1e0",
+        "text_color": "#1e3429"
+      }
+    },
+    "rich_text_He7riC": {
+      "type": "rich-text",
+      "custom_css": [
+        ".content-box .heading span {font-weight: 500;}"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "mini-thumbnail-left": "shopify://shop_images/Vector.svg",
+        "subheading": "",
+        "title": "Wir spenden",
+        "content": "<p>Mit jedem Kauf unserer Geldbeutel unterstützt du nicht nur faire Produktion, sondern auch wichtige Hilfsprojekte. Seit 2022 spenden wir 5 % des Erlöses der Produkte, die in der Ukraine hergestellt werden, an die Organisation „<a href=\"https://rescuenow.ngo\" title=\"https://rescuenow.ngo\">Rescue Now</a>“, die Menschen vor Ort mit lebenswichtigen Gütern versorgt. Danke, dass du uns dabei hilfst, einen Unterschied zu machen.</p>",
+        "button_text": "Unsere Projekte",
+        "button_link": "shopify://pages/soziales",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#1e3429",
+        "button_background": "#ffffff",
+        "button_border": "#1e3429",
+        "button_text_color": "#1e3429"
+      }
+    },
+    "video_6JBxgp": {
+      "type": "video",
+      "custom_css": [
+        ".content-box .heading span {font-weight: 500;}",
+        "@media (min-width: 768px) {header.section__header p {max-width: 933px; }}",
+        "@media (max-width: 767px) {.custom-header-2 .text-container p {text-align: left; }}"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "subheading": "",
+        "mini-thumbnail-left": "shopify://shop_images/Clip_path_group.svg",
+        "title": "Made in Portugal",
+        "content": "<p>Unsere Kleidung entsteht unter fairen Bedingungen in Portugals besten Manufakturen. Mit 100% Bio-Baumwolle und zertifizierten Produkten bieten wir dir höchste Qualität. Schau dir unser Video an und erhalte exklusive Einblicke in unsere faire Produktion.</p>",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/085c788845ea42a38fab191e45ff583b.mp4",
+        "image": "shopify://shop_images/nordlicht_naehen.png",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "image": "shopify://shop_images/nordlicht_bluse_hose369.jpg",
+        "subheading": "Newsletter",
+        "content": "<p>Abonniere unseren Newsletter für exklusive Aktionen und Neuigkeiten – und sicher dir 5 € Rabatt bei deiner nächsten Bestellung ab 50 €.</p>",
+        "showdataprotectionsection": true,
+        "dataprotectioncontent": "<p>Ich bin einverstanden, E-Mails zu erhalten und habe die Datenschutzerklärung gelesen. <a href=\"/pages/contact\" title=\"Contact\">Datenschutz</a></p>",
+        "text_position": "left",
+        "text_alignment": "left",
+        "text_background": "#f5f1e0",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "1663059588dc8a136b",
+    "slideshow",
+    "featured-collections",
+    "homepage_text_with_icon_section_AaWaM3",
+    "custom_tab_switch_section_cXLaWw",
+    "featured_collections_EUjqwW",
+    "1726135886d581e89f",
+    "custom_review_section_LqqFwi",
+    "rich_text_He7riC",
+    "video_6JBxgp",
+    "newsletter"
+  ]
+}

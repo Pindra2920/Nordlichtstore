@@ -1,0 +1,93 @@
+{%- assign menu = menu -%}
+
+<ul class="custom-nav-collection-filter mobile-nav list--unstyled" role="list">
+  {%- for link in menu.links -%}
+    {%- assign link_active = false -%}
+    
+    {%- if link.url == request.path -%}
+      {%- assign link_active = true -%}
+    {%- else -%}
+      {%- assign has_active_sub_link = false -%}
+      {%- for sub_link in link.links -%}
+        {%- if sub_link.url == request.path -%}
+          {%- assign has_active_sub_link = true -%}
+        {%- else -%}
+          {%- assign has_active_sub_sub_link = false -%}
+          {%- for sub_sub_link in sub_link.links -%}
+            {%- if sub_sub_link.url == request.path -%}
+              {%- assign has_active_sub_sub_link = true -%}
+            {%- endif -%}
+          {%- endfor -%}
+          {%- if has_active_sub_sub_link -%}
+            {%- assign has_active_sub_link = true -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if has_active_sub_link -%}
+        {%- assign link_active = true -%}
+      {%- endif -%}
+    {%- endif -%}
+
+    <li class="mobile-nav__item {% if link_active %}active-nav-menu-cat{% endif %}" data-level="1">
+      {%- if link.links.size > 0 -%}
+        <button is="toggle-button" class="{% if link.url == request.path %} {% endif %}mobile-nav__link heading {% if settings.heading_text_transform == 'uppercase' %}h6{% else %}h5{% endif %} {% if link_active %}active-nav-menu-cat-inner{% endif %}" aria-controls="mobile-menu-{{ forloop.index }}" aria-expanded="{% if link_active %}true{% else %}false{% endif %}">
+          {{- link.title -}}
+          <span class="animated-plus"></span>
+        </button>
+
+        <collapsible-content {% if link_active %}open{% endif %} id="mobile-menu-{{ forloop.index }}" class="collapsible">
+          <ul class="mobile-nav list--unstyled" role="list">
+            {%- for sub_link in link.links -%}
+              {%- assign sub_link_active = false -%}
+              
+              {%- if sub_link.url == request.path -%}
+                {%- assign sub_link_active = true -%}
+              {%- else -%}
+                {%- assign has_active_sub_sub_link = false -%}
+                {%- for sub_sub_link in sub_link.links -%}
+                  {%- if sub_sub_link.url == request.path -%}
+                    {%- assign has_active_sub_sub_link = true -%}
+                  {%- endif -%}
+                {%- endfor -%}
+                {%- if has_active_sub_sub_link -%}
+                  {%- assign sub_link_active = true -%}
+                {%- endif -%}
+              {%- endif -%}
+
+              <li class="mobile-nav__item {% if sub_link_active %}active-nav-menu-cat{% endif %}" data-level="2">
+                {%- if sub_link.links.size > 0 -%}
+                  <button is="toggle-button" class="{% if sub_link.url == request.path %} {% endif %} mobile-nav__link {% if sub_link_active %}active-nav-menu-cat-inner{% endif %}" aria-controls="mobile-menu-{{ forloop.parentloop.index }}-{{ forloop.index }}" aria-expanded="{% if sub_link_active %}true{% else %}false{% endif %}">
+                    {{- sub_link.title -}}
+                    <span class="animated-plus"></span>
+                  </button>
+
+                  <collapsible-content {% if sub_link_active %}open{% endif %} id="mobile-menu-{{ forloop.parentloop.index }}-{{ forloop.index }}" class="collapsible">
+                    <ul class="mobile-nav list--unstyled" role="list">
+                      {%- for sub_sub_link in sub_link.links -%}
+                        <li class="mobile-nav__item" data-level="3">
+                          <a href="{{ sub_sub_link.url }}" class="{% if sub_sub_link.url == request.path %}active_collection-current {% endif %} mobile-nav__link {% if sub_sub_link.url == request.path %}active{% endif %}">{{ sub_sub_link.title }}</a>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
+                  </collapsible-content>
+                {%- else -%}
+                  <a href="{{ sub_link.url }}" class="{% if sub_link.url == request.path %}active_collection-current {% endif %} mobile-nav__link {% if sub_link.url == request.path %}active{% endif %}">{{ sub_link.title }}</a>
+                {%- endif -%}
+              </li>
+            {%- endfor -%}
+          </ul>
+        </collapsible-content>
+      {%- else -%}
+        <a href="{{ link.url }}" class="mobile-nav__link heading {% if settings.heading_text_transform == 'uppercase' %}h6{% else %}h5{% endif %} {% if link_active %}active{% endif %}">{{ link.title }}</a>
+      {%- endif -%}
+    </li>
+  {%- endfor -%}
+</ul>
+
+<style>
+ .active_collection-current {
+   font-weight:bold;
+   /* color:red; */
+ } 
+
+</style>

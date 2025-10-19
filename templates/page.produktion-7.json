@@ -1,0 +1,109 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_14.png",
+        "subheading": "Produktionspartner",
+        "title": "Schuhe",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Portugal<br/><strong>Gründung:</strong> 1988<br/><strong>Produkte:</strong> Sneaker aus Apfelleder<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2024</p><h2><strong>Ein Blick hinter die Kulissen</strong></h2><p>Gegründet im Jahr 1988, hat sich dieser Partner zunächst als Spezialist für Kinderschuhe etabliert und das Know-how später erfolgreich auf Erwachsenenschuhe ausgeweitet. Heute steht der Betrieb für hochwertige Schuhproduktion – entwickelt von einem dynamischen Team, das mit den besten Materialien und Technologien am Markt arbeitet.</p><p>Rund <strong>98 % der Produktion werden nach Europa exportiert</strong>, was die gleichbleibend hohe Qualität und Zuverlässigkeit bestätigt. Auch auf dem portugiesischen Markt gilt der Betrieb als feste Größe.</p><h3><strong>Was macht diesen Partner besonders?</strong></h3><p>Hier entstehen Sneaker, die nicht nur gut aussehen, sondern auch mit inneren Werten überzeugen. Der gesamte Produktionsprozess – vom Design über Schnitttechnik und Modellierung bis zur Konfektion – liegt in einer Hand. Unterstützt durch CAD/CAM-Technologie und präzises Handwerk entstehen hochwertige Schuhe, die individuell anpassbar und durchdacht gefertigt sind.</p><p>Im Mittelpunkt steht <strong>Apfelleder</strong> – eine vegane, ressourcenschonende Alternative, die aus Rückständen der Apfelsaftproduktion gewonnen wird. Weich, langlebig und angenehm im Tragegefühl.</p><h3><strong>Nachhaltigkeit</strong></h3><p>Nachhaltigkeit ist hier keine Option, sondern Standard:</p><ul><li>Hergestellt aus Apfelresten – vegan, robust und umweltfreundlich</li><li>Produziert wird nur, was bestellt wird – das vermeidet Überproduktion</li><li>Recycelte Materialien</li></ul><h3><strong>Was dort für Nordlicht entsteht</strong></h3><p>Hier entstehen unsere Sneaker aus Apfelleder – in kleinen Serien, individuell angepasst, mit klarer Formsprache und verantwortungsvollem Materialeinsatz.</p><h3><strong>Warum wir diesen Partner gewählt haben</strong></h3><p>Dieser Betrieb vereint jahrzehntelange Erfahrung mit Innovationsgeist und Verantwortung. <strong>Apfelleder</strong> steht für nachhaltigen Wandel – und dafür, wie aus Resten etwas Wertvolles entsteht. Gemeinsam gestalten wir Schuhe, die zeigen, wie Zukunft geht – fair, hochwertig und bewusst.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/35_686645ab-ae91-4d73-9efa-6f6a0d639e7f.png",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/34_52ee2bf4-79ee-427c-ae91-daafde4320ff.png",
+            "caption": ""
+          }
+        },
+        "image_W8nxCV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_25.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bcGPU3",
+        "image_7zegTh",
+        "image_W8nxCV"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_X7iMab"
+  ]
+}

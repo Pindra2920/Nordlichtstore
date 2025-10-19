@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_17.png",
+        "subheading": "Produktionspartner",
+        "title": "Strick",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Penafiel, Nordportugal<br/><strong>Mitarbeitende:</strong> 25<br/><strong>Gründung:</strong> 1998<br/><strong>Produkte:</strong> Strickteile aus Naturfasern<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2024</p><h2>Ein Blick hinter die Kulissen</h2><p>In der kleinen Stadt Penafiel, nördlich von Porto, sitzt ein Familienbetrieb mit viel Erfahrung und echter Haltung. Seit 1998 entstehen hier Strickteile, die nicht nur durch Design und Qualität überzeugen, sondern auch durch faire Bedingungen und ein starkes Umweltbewusstsein.</p><p>Mit 25 Mitarbeitenden – 21 Frauen und 4 Männer – wird hier auf persönliche Atmosphäre und Wertschätzung gesetzt. Viele der Beschäftigten sind seit Jahren im Team, manche sogar seit der Gründung.</p><p>Die Strickerei deckt den gesamten Produktionsprozess ab – vom digitalen Design über das Stricken und Nähen bis hin zur Endkontrolle und Verpackung. So bleibt alles in einer Hand – mit durchgehend hoher Qualität.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_17.png",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/strick.png",
+            "caption": ""
+          }
+        },
+        "image_bC7y38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_21.png",
+            "caption": ""
+          }
+        },
+        "image_469X9T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/strick_prod.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bcGPU3",
+        "image_7zegTh",
+        "image_bC7y38",
+        "image_469X9T"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BJPiJn": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2>Nachhaltigkeit, die mitgedacht wird – in jedem Schritt</h2><p>Dieser Betrieb ist GOTS-, GRS-, RWS- und OCS-zertifiziert und geht über gesetzliche Standards hinaus:</p><ul><li>LED-Beleuchtung, Solarstrom, optimierte Maschinen</li><li>Recycling von Textilresten und Garnspulen</li><li>Nur das Nötigste – ohne Chemikalien, mit klarem Wasser</li><li>Gerechte Löhne, sichere Arbeitsplätze, soziale Verantwortung</li></ul><h3>Was dort für Nordlicht entsteht</h3><p>Für Nordlicht entstehen hier hochwertige Strickteile – darunter Pullover, Cardigans und Strick - Accessoires aus Bio-Baumwolle und Wolle.  Vor dem Versand wird jedes Stück sorgfältig kontrolliert, gelabelt und umweltbewusst verpackt.</p><h3>Warum wir diesen Partner gewählt haben</h3><p>Weil Qualität hier Hand in Hand mit Haltung geht. Dieser Familienbetrieb steht für Verantwortung, Offenheit und echte Partnerschaft. Genau deshalb arbeiten wir gern zusammen – heute und in Zukunft.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_X7iMab",
+    "rich_text_BJPiJn"
+  ]
+}

@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_20.png",
+        "subheading": "Produktionspartner",
+        "title": "Jeans",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Vila Nova de Famalicão, Nordportugal<br/><strong>Gründung:</strong> 2017<br/><strong>Produkte:</strong> Denim<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2024</p><p><strong>Ein Blick hinter die Kulissen</strong><br/><br/>Im Norden Portugals, in Vila Nova de Famalicão, liegt unser Partnerbetrieb für hochwertige Webwaren und Denim. Gegründet 2017, hat sich der Betrieb innerhalb weniger Jahre zu einem geschätzten Hersteller für internationale Marken entwickelt.</p><p>Das Team vor Ort arbeitet mit viel Fachwissen, modernster Technik und einem klaren Anspruch an Qualität. Der gesamte Produktionsprozess – von Schnitt über Näherei, Färbung, Waschung bis zur Endkontrolle – findet im eigenen Haus statt. Pro Tag können bis zu 1.000 Kleidungsstücke gefertigt werden.</p><p><strong>Was diesen Partner besonders macht</strong><br/><br/>Gefertigt werden Casual-Styles wie Jeans und Jacken. Ein eigenes Entwicklungsteam begleitet die Umsetzung von Designs, Schnittmustern und nachhaltigen Waschungen – in enger Abstimmung mit den Kundinnen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-05-30_115151.png",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-05-30_114911.png",
+            "caption": ""
+          }
+        },
+        "image_bC7y38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Nordlicht_Nachhaltige_Kleidung_547dff.jpg",
+            "caption": ""
+          }
+        },
+        "image_469X9T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-05-30_114903.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bcGPU3",
+        "image_7zegTh",
+        "image_bC7y38",
+        "image_469X9T"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BJPiJn": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h3><strong>Nachhaltigkeit – kein Versprechen, sondern Praxis</strong></h3><p><br/>Der Betrieb verfolgt eine umfassende Nachhaltigkeitsstrategie, die weit über den Einsatz umweltfreundlicher Materialien hinausgeht:<br/><br/>• Zertifizierung: GOTS-zertifizierte Herstellung von Bio-Baumwolle<br/><br/>• Energieeffizienz: Einsatz von Solaranlagen in der Fertigung<br/><br/>• Ressourcenschonung: Aufbereitung und Wiederverwendung von Wasser in der hauseigenen Wäscherei<br/><br/>• Chemie-Reduktion: Einsatz von Laser- und Ozontechnologien<br/><br/>• Abfallmanagement: Zusammenarbeit mit zertifizierten Recyclingpartnern für Textil-, Papier- und Plastikabfälle</p><p><strong>Was dort für Nordlicht entsteht</strong><br/><br/>Für Nordlicht werden hier unsere Jeans aus Denim gefertigt. Der Fokus liegt auf präziser Verarbeitung, nachhaltiger Waschung und modernen Silhouetten – verlässlich umgesetzt und sorgfältig verpackt.</p><p><strong>Warum wir diesen Partner gewählt haben</strong><br/><br/>Jeans gehören zu den anspruchsvollsten Kleidungsstücken, wenn es um Passform und Verarbeitung geht – darum haben wir gezielt nach einem echten Profi gesucht. Mit diesem Partner haben wir ihn gefunden: Hohe Qualität, innovative Lösungen und ein Gespür für Details treffen hier auf ein starkes Nachhaltigkeitsverständnis. Gemeinsam entwickeln wir langlebige Produkte, die Standards setzen – für eine faire Mode von morgen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_X7iMab",
+    "rich_text_BJPiJn"
+  ]
+}

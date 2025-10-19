@@ -1,0 +1,96 @@
+.ed-product_is_spotlight .unique-container {
+    position: relative;
+    width: 300px; /* adjust as needed */
+    height: 500px; /* set height according to your needs */
+  
+    background-size: cover;
+    background-position: center;
+}
+
+.ed-product_is_spotlight .unique-heading {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.ed-product_is_spotlight .unique-mini-image {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 92px;
+    height: 92px;
+}
+
+.ed-product_is_spotlight .unique-button {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #f5f5e9; /* adjust as needed */
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.custom-spotlight-1-inner {
+    height: 100%;
+}
+.ed-product_is_spotlight .unique-container {
+    width: 100%;
+    height: 100%;
+}
+.custom-spotlight-1-inner .unique-heading {
+    border-radius: 3px;
+    background: #D8E0C1;
+    padding: 22px 40px 22px 16px;
+    left: 0;
+}
+.custom-spotlight-1-inner button.unique-button {
+    left: 16px;
+    transform: unset;
+    bottom: 16px;
+    width: 132px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.custom-spotlight-1-inner .unique-heading {
+    width: 90%;
+}
+
+@media (min-width: 1000px)  and (max-width:1365px) {
+  .ed-product_is_spotlight .unique-heading {
+   
+    font-size: 11px;
+}
+}
+
+@media (max-width: 768px) {
+  .ed-product_is_spotlight.product-item__image-wrapper {
+      grid-column: span 2;
+      aspect-ratio: 1 / 1;
+  }
+  .custom-spotlight-1-inner .unique-heading {
+      padding: 8px 40px 8px 18px;
+      width: 90%;
+      top: 37px;
+  }
+  .ed-product_is_spotlight .unique-mini-image {
+      top: 16px;
+      right: 16px;
+      width: 86px;
+      height: 86px;
+  }
+}

@@ -1,0 +1,653 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_overlay_y74rfE": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/n.png",
+        "subheading": "transparenz",
+        "title": "Unsere Produktionsbetriebe",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_left",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_P3X7dC": {
+      "type": "rich-text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "",
+        "content": "<p>Bei Nordlicht zählt nicht nur, was wir machen – sondern wie. Deshalb arbeiten wir mit ausgewählten Produktionspartnern in Europa zusammen, die unsere Werte teilen: fair, transparent und nachhaltig. W<strong>ir sind GOTS-zertifiziert. </strong>Das garantiert unabhängige Kontrollen und hohe soziale und ökologische Standards. Für uns ist das mehr als ein Siegel: Es ist ein nachprüfbares Zeichen für Verantwortung. Wir glauben: Faire Mode entsteht dort, wo Menschen respektvoll zusammenarbeiten. Deshalb setzen wir auf langfristige Partnerschaften mit Betrieben, die unsere Werte leben – Tag für Tag.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_custom_mWFCqm": {
+      "type": "video-custom",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "title-left": "Über 80.000+ 5 Sterne Bewertungen",
+        "content-left": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>",
+        "background": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "timeline_g7BAPV": {
+      "type": "timeline",
+      "blocks": {
+        "item_Lm6W9b": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/strick.png",
+            "label": "Strick",
+            "title": "Strick",
+            "content": "<p><strong>Ein Familienbetrieb mit Herz, Handwerk und Haltung – aus Nordportugal</strong></p><p>In einer kleinen Stadt namens Penafiel, nördlich von Porto in Portugal, sitzt unser langjähriger Strick-Partner. Seit 1998 entstehen hier mit viel Erfahrung und Sorgfalt Strickteile, die nicht nur gut aussehen, sondern auch unter fairen Bedingungen und mit Rücksicht auf die Umwelt gefertigt werden.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        },
+        "item_4awpVk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_2.png",
+            "label": "Woven",
+            "title": "Woven",
+            "content": "<p>Write content about your store</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        },
+        "item_8WY6aP": {
+          "type": "item",
+          "settings": {
+            "label": "Jersey",
+            "title": "Jersey",
+            "content": "<p>Write content about your store</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_Lm6W9b",
+        "item_4awpVk",
+        "item_8WY6aP"
+      ],
+      "disabled": true,
+      "name": "Timeline",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Unsere Produktionsbetriebe",
+        "text_position": "middle",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "item_background": "rgba(0,0,0,0)",
+        "item_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_qrHP3B": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_NiLBr8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_3.png",
+            "tab_label": "",
+            "subheading": "produktionspartner",
+            "title": "Musselin & Leinen",
+            "content": "<p><strong>Ein moderner Textilpartner mit Weitblick – aus Portugal</strong></p><p>In Braga und Barcelos, im Norden Portugals, sitzt einer unserer erfahrensten Fertigungspartner für gewebte Stoffe. Seit 1981 entstehen hier Kleidungsstücke mit höchstem Qualitätsanspruch – gefertigt mit modernster Technik, unter fairen Arbeitsbedingungen und mit einem klaren Fokus auf Nachhaltigkeit.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktionspartner-musselin-leinen"
+          }
+        }
+      },
+      "block_order": [
+        "item_NiLBr8"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_RXRqCM": {
+      "type": "gallery",
+      "blocks": {
+        "image_4D6Ve6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Team_Nordlicht_5klein.webp",
+            "caption": ""
+          }
+        },
+        "image_Abmgm8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/produktion_nordlicht.jpg",
+            "caption": ""
+          }
+        },
+        "image_Jmc3pn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp-Image-2022-04-28-at-12.06.50-PM-1024x768.webp",
+            "caption": ""
+          }
+        },
+        "image_xHYJDP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp-Image-2022-04-28-at-12.11.26-PM-1-768x1024.webp",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_4D6Ve6",
+        "image_Abmgm8",
+        "image_Jmc3pn",
+        "image_xHYJDP"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Handgefertigt in Portugal",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_eQW7U7": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_aLmFmb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Hangtags_3kl-1024x626.webp",
+            "tab_label": "portugal",
+            "subheading": "Handgefertigt",
+            "title": "Portugal",
+            "content": "<p>Unsere Manufaktur in Portugal ist GOTS- und OEKO-TEX®-zertifiziert und wird mit grüner Energie betrieben. Das Brunnenwasser wird recycelt, der Strom wird durch Solarzellen erzeugt, und Nachhaltigkeit wird in jeder Hinsicht großgeschrieben.<br/><br/>Diejenigen, die unsere Kleidungsstücke zuschneiden, nähen und färben, sind echte Handwerkerinnen, die respektiertvoll behandelt und gestärkt werden. Sie erhalten alle Vergünstigungen, die mit ihrem Beruf verbunden sind, einschließlich großzügiger Pausen und privater Gesundheitsfürsorge. Die Freude, die Energie und die Liebe in dieser Atmosphäre fließen in jedes einzelne Stück, das wir herstellen, und wir würden es nicht anders haben wollen.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_aLmFmb"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_eQFNJJ": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_xP6Wrr": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_8.png",
+            "tab_label": "",
+            "subheading": "produktionspartner",
+            "title": "Shirts & Sweats",
+            "content": "<p><strong>Ein starker Partner mit Erfahrung und Verantwortung – aus Portugal</strong></p><p>Seit 1966 entstehen bei unserem Produktionspartner in Portugal hochwertige Kleidungsstücke – zuverlässig, zertifiziert und unter Einhaltung strengster Umwelt- und Sozialstandards. Mit über 3 Millionen gefertigten Teilen pro Jahr gehört der Betrieb zu den größeren Partnern in unserem Netzwerk – und überzeugt durch Professionalität, moderne Prozesse und eine klare Haltung zu Nachhaltigkeit.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktionspartner-shirts"
+          }
+        }
+      },
+      "block_order": [
+        "item_xP6Wrr"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_DRRThi": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_JXDmGe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_4.png",
+            "tab_label": "strick",
+            "subheading": "produktionspartner",
+            "title": "Strick",
+            "content": "<p><strong>Ein Familienbetrieb mit Herz, Handwerk und Haltung aus Nordportugal</strong></p><p>In einer kleinen Stadt namens Penafiel, nördlich von Porto in Portugal, sitzt unser langjähriger Strick-Partner. Seit 1998 entstehen hier mit viel Erfahrung und Sorgfalt Strickteile, die nichtnur gut aussehen, sondern auch unter fairen Bedingungen und mit Rücksicht auf<br/>die Umwelt gefertigt werden.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktionspartner-strick"
+          }
+        }
+      },
+      "block_order": [
+        "item_JXDmGe"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_dBn6td": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_jGwD8y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_7.png",
+            "tab_label": "print",
+            "subheading": "produktionspartner",
+            "title": "Print",
+            "content": "<p><strong>Verantwortung trifft Qualität – mit einem starken Partner aus der Türkei</strong></p><p>Seit 1997 entstehen in diesem familiengeführten Betrieb hochwertige gewebte Kleidungsstücke für Damen, Herren und Kinder. Das Unternehmen verbindet technisches Know-how mit sozialer Verantwortung – und schafft so Mode, die nicht nur gut aussieht, sondern auch unter fairen Bedingungen entsteht.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktionspartner-print"
+          }
+        }
+      },
+      "block_order": [
+        "item_jGwD8y"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_YH6Nzm": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_qWcCJa": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_26.png",
+            "tab_label": "Item",
+            "subheading": "produktionspartner",
+            "title": "Taschen",
+            "content": "<p><strong>Handwerk trifft Funktion – aus Florenz</strong></p><p>In einer kleinen Werkstatt in Florenz entstehen unsere Taschen – mit viel Sorgfalt, handwerklicher Erfahrung und einem klaren Blick für Form und Funktion. Der familiengeführte Betrieb mit rund 20 Mitarbeitenden fertigt in überschaubaren Stückzahlen und mit großer Detailverliebtheit.</p><p>Hier treffen italienische Ledertradition und moderne Taschenformen aufeinander – schlicht, durchdacht und langlebig. Jede Tasche, die hier entsteht, ist ein Stück echter Handarbeit – gemacht mit Erfahrung, Präzision und einem feinen Gespür für Materialien.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktion-taschen"
+          }
+        }
+      },
+      "block_order": [
+        "item_qWcCJa"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_U4PxaT": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_b37e8c": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/produktion_geldbeutel.png",
+            "tab_label": "geldbeutel",
+            "subheading": "produktionspartner",
+            "title": "Geldbeutel",
+            "content": "<p><strong>Handwerk mit Haltung – aus Bohodukhiv, Ukraine</strong></p><p>Seit 2018 entstehen bei unserem Partner in der Region Charkiw hochwertige Lederprodukte – durchdacht im Design, individuell anpassbar und mit viel handwerklichem Können gefertigt. Was als kleine Werkstatt begann, ist heute eine moderne Manufaktur für feine Lederwaren mit einem starken Fokus auf Qualität, Funktionalität und Ästhetik.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktion-geldbeutel"
+          }
+        }
+      },
+      "block_order": [
+        "item_b37e8c"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_YMePfA": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_gUBrB8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_5.png",
+            "tab_label": "schuhe",
+            "subheading": "produktionspartner",
+            "title": "Schuhe",
+            "content": "<p><strong>Nachhaltige Sneaker mit Innovationsgeist – aus Portugal</strong></p><p>Bei diesem Produktionspartner dreht sich alles um kreative Sneakerdesigns, handwerkliches Können und neue Wege in der nachhaltigen Schuhproduktion. Seit 2017 wird der gesamte Fertigungsprozess konsequent auf umweltschonende Materialien und Verfahren umgestellt – von der Auswahl pflanzenbasierter Leder-Alternativen bis hin zur umweltfreundlichen Verpackung.</p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktion-schuhe"
+          }
+        }
+      },
+      "block_order": [
+        "item_gUBrB8"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_d3ryqW": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_edQPU8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_36.png",
+            "tab_label": "jeans",
+            "subheading": "produktionspartner",
+            "title": "Jeans",
+            "content": "<p><strong>Jeans, die perfekt sitzen – von echten Profis in Portugal</strong><br/><br/>Kaum ein Kleidungsstück stellt höhere Ansprüche an Passform, Verarbeitung und Materialwahl als die Jeans. Um diesem Anspruch gerecht zu werden, haben wir uns für einen absoluten Denim-Spezialisten entschieden: ein portugiesischer Partner, der sich seit Jahren auf hochwertige Jeansfertigung spezialisiert hat – mit einem feinen Gespür für Schnitte, nachhaltige Materialien und moderne Waschungen. So entsteht Denim, der nicht nur perfekt sitzt, sondern auch mit Haltung überzeugt.<br/><br/></p>",
+            "button_text": "mehr dazu",
+            "button_link": "https://nordlichtstore.com/pages/produktion-jeans"
+          }
+        }
+      },
+      "block_order": [
+        "item_edQPU8"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_peNzbr": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_ha9zCk": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1_60720344-5e80-4345-92fe-19cb37356fd9.png",
+            "tab_label": "zertifikate",
+            "subheading": "wir sind zertifiziert",
+            "title": "Auf uns kannst du dich verlassen",
+            "content": "<p>Wir versprechen nicht nur “nachhaltig” zu sein sondern lassen uns unabhängig zertifizieren. Wir arbeiten mit höchsten Nachhaltigkeitsstandards. Als Innovationstreiber arbeiten wir bei NORDLICHT kontinuierlich daran, unsere Textilien noch umwelt- und sozialverträglicher herzustellen. Unsere vom grünen Knopf zertifizierten Produkte sind fair und ökologisch. Gut für dich – Gut für die Umwelt.</p>",
+            "button_text": "unsere zertifikate",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_ha9zCk"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_y74rfE",
+    "rich_text_P3X7dC",
+    "video_custom_mWFCqm",
+    "timeline_g7BAPV",
+    "ed_image_with_text_qrHP3B",
+    "gallery_RXRqCM",
+    "ed_image_with_text_eQW7U7",
+    "ed_image_with_text_eQFNJJ",
+    "ed_image_with_text_DRRThi",
+    "ed_image_with_text_dBn6td",
+    "ed_image_with_text_YH6Nzm",
+    "ed_image_with_text_U4PxaT",
+    "ed_image_with_text_YMePfA",
+    "ed_image_with_text_d3ryqW",
+    "ed_image_with_text_peNzbr"
+  ]
+}

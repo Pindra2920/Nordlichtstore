@@ -1,0 +1,49 @@
+
+
+{%- comment -%}
+  Additional Variant Picker based on product relations via Metafields and Metaobject:
+  - For product relations -> product.metafields.next_cart.variation_products
+  - For displaying color swatches -> product.metafields.next_cart.farbe + shop.metaobjects.shopify--color-pattern
+{%- endcomment -%}
+
+{%- if product.metafields.next_cart.variation_products and product.metafields.custom.color -%}
+  {%- assign color = product.metafields.custom.color.value -%}
+  {%- assign variation_products = product.metafields.next_cart.variation_products.value -%}
+  <product-variants
+    handle="{{ product.handle }}"
+    class="product-form__variants"
+  >
+    <div class="product-form__option-selector" data-selector-type="{{ selector_type | replace: '_', '-' | escape }}">
+      <div class="product-form__option-info">
+        <span class="product-form__option-name">
+          {{- 'product.form.choose_color' | t }}
+          {{- color.name -}}
+        </span>
+      </div>
+      <div class="variant-swatch-list color-relations">
+        {%- for variation_product in variation_products -%}
+          {%- assign variation_product_color = variation_product.metafields.custom.color.value -%}
+          <div class="variant-swatch">
+            <a
+              href="{{ variation_product.url }}"
+              class="variant-swatch__item {% if product.url == variation_product.url -%}active{%- endif -%}"
+              style="background: {{ variation_product_color.color }}"
+            >
+              <span class="visually-hidden">{{ variation_product_color.name -}}</span>
+              {%- if variation_product_color.image -%}
+                <img
+                  class="variant-swatch__image"
+                  loading="lazy"
+                  sizes="(max-width: 740px) 64px, 72px"
+                  {% render 'image-attributes', image: variation_product_color.image, sizes: '64,72,128,144,192,216' %}
+                >
+              {%- endif -%}
+            </a>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </product-variants>
+{%- endif -%}
+
+

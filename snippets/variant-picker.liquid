@@ -1,0 +1,484 @@
+{%- assign color_label_list = 'general.label.color' | t | replace: ', ', ',' | downcase | split: ',' -%}
+{%- assign color_white_label = 'general.label.white' | t | downcase -%}
+{%- assign size_label_list = 'general.label.size' | t | replace: ', ', ',' | downcase | split: ',' -%}
+{%- assign product_form_id = 'product-form-' | append: section.id | append: '-' | append: product.id -%}
+
+{%- comment -%}
+  Additional Variant Picker based on product relations via Metafields and Metaobject:
+  - For product relations -> product.metafields.next_cart.variation_products
+  - For displaying color swatches -> product.metafields.next_cart.farbe + shop.metaobjects.shopify--color-pattern
+{%- endcomment -%}
+
+{%- if product.metafields.next_cart.variation_products and product.metafields.custom.color -%}
+  {%- assign color = product.metafields.custom.color.value -%}
+  {%- assign variation_products = product.metafields.next_cart.variation_products.value -%}
+  {%- liquid
+    for variation_product in variation_products
+      assign variation_product_color = variation_product.metafields.custom.color.value
+      assign variation_product_colors = variation_product_colors | append: variation_product_color.name | append: ','
+    endfor
+    assign variation_product_colors_sorted = variation_product_colors | remove_last: ',' | split: ','
+    assign variation_product_colors_sorted = variation_product_colors_sorted | uniq | sort_natural
+  -%}
+  <product-variants
+    handle="{{ product.handle }}"
+    class="product-form__variants"
+  >
+    <div class="product-form__option-selector" data-selector-type="{{ selector_type | replace: '_', '-' | escape }}">
+      <div class="product-form__option-info">
+        <span class="product-form__option-name">
+          {{- 'product.form.choose_color' | t }}
+          {{- color.name -}}
+        </span>
+      </div>
+      <div class="variant-swatch-list color-relations">
+        {%- for sorted_color in variation_product_colors_sorted -%}
+          {%- for variation_product in variation_products -%}
+            {%- assign variation_product_color = variation_product.metafields.custom.color.value -%}
+            {%- if sorted_color == variation_product_color.name -%}
+              <div class="variant-swatch">
+                <a
+                  href="{{ variation_product.url }}"
+                  class="variant-swatch__item {% if product.url == variation_product.url -%}active{%- endif -%}"
+                  {% comment %} style="background: {{ variation_product_color.color }}" {% endcomment %}
+                >
+                  <span class="visually-hidden">{{ variation_product_color.name -}}</span>
+                  <span class="outer-border">
+                    {%- if variation_product_color.image -%}
+                      <img
+                        class="variant-swatch__image"
+                        loading="lazy"
+                        sizes="(max-width: 740px) 64px, 72px"
+                        {% render 'image-attributes',
+                          image: variation_product_color.image,
+                          sizes: '64,72,128,144,192,216'
+                        %}
+                      >
+                    {%- elsif variation_product_color.color != blank -%}
+                      <swatch
+                        style="display: block; background: {{ variation_product_color.color }};"
+                        class="variant-swatch__image"
+                      ></swatch>
+                    {%- endif -%}
+                  </span>
+                </a>
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </product-variants>
+{%- endif -%}
+
+{%- unless product.has_only_default_variant or block.settings.hide_sold_out_variants and product.available == false -%}
+  {%- assign size_chart_page = block.settings.size_chart_page -%}
+  {%- assign found_size_option = false -%}
+
+  <product-variants
+    handle="{{ product.handle }}"
+    form-id="{{ product_form_id }}"
+    {% if update_url %}
+      update-url
+    {% endif %}
+    {% if block.settings.hide_sold_out_variants %}
+      hide-sold-out-variants
+    {% endif %}
+    class="product-form__variants"
+    {{ block.shopify_attributes }}
+  >
+    {%- for option in product.options_with_values -%}
+      {%- assign option_downcase = option.name | downcase -%}
+      {%- capture option_id -%}option-{{ section.id }}-{{ template.suffix }}-{{ product.id }}-{{ forloop.index }}{%- endcapture -%}
+
+      {%- assign selector_type = block.settings.selector_mode -%}
+
+      {% if color_label_list contains option_downcase %}
+        {%- assign selector_type = block.settings.color_mode -%}
+
+        {%- if selector_type == 'variant_image' -%}
+          {%- comment -%}To use this mode every variant must have an attached media{%- endcomment -%}
+          {%- for variant in product.variants -%}
+            {%- unless variant.featured_media -%}
+              {%- assign selector_type = 'color' -%}
+              {%- break -%}
+            {%- endunless -%}
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endif -%}
+
+      <div class="product-form__option-selector" data-selector-type="{{ selector_type | replace: '_', '-' | escape }}">
+        <div class="product-form__option-info">
+          <span class="product-form__option-name">
+            {%- if color_label_list contains option_downcase -%}
+              Wähle deine Farbe
+            {%- elsif size_label_list contains option_downcase -%}
+              Wähle deine Größe
+            {%- else -%}
+              {{- option.name -}}
+            {%- endif -%}
+            :</span
+          >
+
+          {%- if selector_type != 'dropdown' -%}
+            <span id="{{ option_id }}-value" class="product-form__option-value">{{ option.selected_value }}</span>
+          {%- endif -%}
+
+          {%- if size_chart_page != blank and size_label_list contains option_downcase -%}
+            {%- assign found_size_option = true -%}
+            <button
+              type="button"
+              is="toggle-button"
+              class="product-form__option-link link text--subdued hidden-phone"
+              aria-controls="product-{{ section.id }}-{{ product.id }}-size-chart-drawer"
+              aria-expanded="false"
+            >
+              <span>Unsicher mit der Größe?</span
+              ><span class="text-decoration-chart">{{ 'product.general.size_chart' | t }}</span>
+            </button>
+            <button
+              type="button"
+              is="toggle-button"
+              class="product-form__option-link link text--subdued hidden-tablet-and-up"
+              aria-controls="product-{{ section.id }}-{{ product.id }}-size-chart-popover"
+              aria-expanded="false"
+            >
+              {{ 'product.general.size_chart' | t }}
+            </button>
+          {%- endif -%}
+        </div>
+
+        {%- case selector_type -%}
+          {%- when 'variant_image' -%}
+            <div class="variant-swatch-list">
+              {%- assign option_position0 = option.position | minus: 1 -%}
+
+              {%- for value in option.values -%}
+                {%- comment -%}We search for the first variant that has an image for this color{%- endcomment -%}
+                {%- for variant in product.variants -%}
+                  {%- if variant.options[option_position0] == value -%}
+                    <div class="variant-swatch {% if popular_variants %}ed-option-{{ value | escape }} {% endif %}">
+                      {% if popular_variants and section.settings.popular_variants_text != blank -%}
+                        <span
+                          class="ed-popular-variant"
+                          style="background: {{ section.settings.popular_variants_badge }}; color: {{ section.settings.popular_variants_badge_color }}"
+                        >
+                          {{- variants.id -}}
+                          {{- section.settings.popular_variants_text -}}
+                        </span>
+                      {%- endif %}
+                      <input
+                        class="variant-swatch__radio visually-hidden"
+                        type="radio"
+                        name="option{{ option.position }}"
+                        form="{{ product_form_id }}"
+                        id="{{ option_id }}-{{ forloop.index }}"
+                        value="{{ value | escape }}"
+                        data-bind-value="{{ option_id }}-value"
+                        {% if value == option.selected_value %}
+                          checked="checked"
+                        {% endif %}
+                        aria-label="{{ value | escape }}"
+                      >
+                      <label class="variant-swatch__item" for="{{ option_id }}-{{ forloop.index }}">
+                        <span class="visually-hidden">{{ value }}</span>
+                        <img
+                          class="variant-swatch__image"
+                          loading="lazy"
+                          sizes="(max-width: 740px) 64px, 72px"
+                          {% render 'image-attributes', image: variant.featured_media, sizes: '64,72,128,144,192,216' %}
+                        >
+                      </label>
+                    </div>
+                    {%- break -%}
+                  {%- endif -%}
+                {%- endfor -%}
+              {%- endfor -%}
+            </div>
+
+          {%- when 'color' -%}
+            {% if block.settings.enable_block_styling %}
+              <style>
+                 #shopify-section-{{ section.id }} block-swatch__radio:checked .color-swatch__item::after {
+                    border-color: {{ block.settings.block_border_selected }};
+                    transition: opacity 0.2s ease, transform 0.2s ease;
+                }
+              </style>
+            {% endif %}
+
+            <div class="color-swatch-list">
+              {%- assign color_swatch_config = settings.color_swatch_config | newline_to_br | split: '<br />' -%}
+
+              {%- for value in option.values -%}
+                {%- assign color_value_downcase = value | downcase -%}
+
+                <div class="color-swatch {% if color_white_label == color_value_downcase %}color-swatch--white{% endif %} {% if popular_variants %}ed-option-{{ value | escape }} {% endif %}">
+                  {% if popular_variants and section.settings.popular_variants_text != blank -%}
+                    <span
+                      class="ed-popular-variant"
+                      style="background: {{ section.settings.popular_variants_badge }}; color: {{ section.settings.popular_variants_badge_color }}"
+                    >
+                      {{- variants.id -}}
+                      {{- section.settings.popular_variants_text -}}
+                    </span>
+                  {%- endif %}
+                  <input
+                    class="color-swatch__radio visually-hidden"
+                    type="radio"
+                    name="option{{ option.position }}"
+                    form="{{ product_form_id }}"
+                    id="{{ option_id }}-{{ forloop.index }}"
+                    value="{{ value | escape }}"
+                    {% if value == option.selected_value %}
+                      checked="checked"
+                    {% endif %}
+                    data-bind-value="{{ option_id }}-value"
+                  >
+                  <label
+                    class="color-swatch__item"
+                    for="{{ option_id }}-{{ forloop.index }}"
+                    style="{% render 'color-swatch-style', color_swatch_config: color_swatch_config, value: value %}"
+                  >
+                    <span class="visually-hidden">{{ value }}</span>
+                  </label>
+                </div>
+              {%- endfor -%}
+            </div>
+
+          {%- when 'block' -%}
+            {% if block.settings.enable_block_styling %}
+              <style>
+                #shopify-section-{{ section.id }} .block-swatch__item {
+                    background: {{ block.settings.block_background }};
+                    border-color: {{ block.settings.block_border }};
+                    color: {{ block.settings.block_font_color }};
+                }
+
+                #shopify-section-{{ section.id }} .block-swatch.is-disabled .block-swatch__item {
+                    color: {{ block.settings.block_font_color_not_available }};
+                    border-color: {{ block.settings.block_border_not_available }};
+                    opacity: 0.75;
+                    background: linear-gradient(to bottom right, transparent calc(50% - 1px), {{ block.settings.block_border_not_available }} 50%, transparent calc(50% + 1px)) no-repeat;
+                }
+
+                #shopify-section-{{ section.id }} .block-swatch__radio:checked + .block-swatch__item {
+                    background: {{ block.settings.block_background_selected }};
+                    border-color: {{ block.settings.block_border_selected }};
+                    color: {{ block.settings.block_font_color_selected }};
+                }
+
+                #shopify-section-{{ section.id }} .block-swatch__radio:checked + .block-swatch__item::after {
+                    content: unset !important;
+                }
+              </style>
+            {% endif %}
+
+            <div class="block-swatch-list">
+              {%- for value in option.values -%}
+                <div class="block-swatch {% if popular_variants %}ed-option-{{ value | escape }} {% endif %}">
+                  {% if popular_variants and section.settings.popular_variants_text != blank -%}
+                    <span
+                      class="ed-popular-variant"
+                      style="background: {{ section.settings.popular_variants_badge }}; color: {{ section.settings.popular_variants_badge_color }}"
+                    >
+                      {{- section.settings.popular_variants_text -}}
+                    </span>
+                  {%- endif %}
+                  <input
+                    class="block-swatch__radio visually-hidden"
+                    type="radio"
+                    name="option{{ option.position }}"
+                    form="{{ product_form_id }}"
+                    id="{{ option_id }}-{{ forloop.index }}"
+                    value="{{ value | escape }}"
+                    {% if value == option.selected_value %}
+                      checked="checked"
+                    {% endif %}
+                    data-bind-value="{{ option_id }}-value"
+                  >
+                  <label class="block-swatch__item" for="{{ option_id }}-{{ forloop.index }}">{{ value }}</label>
+                </div>
+              {%- endfor -%}
+            </div>
+
+          {%- when 'dropdown' -%}
+            <div class="select-wrapper">
+              <combo-box
+                initial-focus-selector="[aria-selected='true']"
+                id="{{ option_id }}-combo-box"
+                class="combo-box"
+              >
+                <span class="combo-box__overlay"></span>
+
+                <header class="combo-box__header">
+                  <p class="combo-box__title heading h6">{{ option.name }}</p>
+
+                  <button
+                    type="button"
+                    class="combo-box__close-button tap-area"
+                    data-action="close"
+                    title="{{ 'general.accessibility.close' | t | escape }}"
+                  >
+                    {%- render 'icon' with 'close' -%}
+                  </button>
+                </header>
+
+                <div class="combo-box__option-list" role="listbox">
+                  {%- for value in option.values -%}
+                    <button
+                      type="button"
+                      role="option"
+                      class="combo-box__option-item"
+                      value="{{ value | escape }}"
+                      aria-selected="{% if value == option.selected_value %}true{% else %}false{% endif %}"
+                    >
+                      {{ value }}
+                    </button>
+                  {%- endfor -%}
+                </div>
+
+                <select
+                  class="visually-hidden"
+                  name="option{{ option.position }}"
+                  form="{{ product_form_id }}"
+                  data-bind-value="{{ option_id }}-value"
+                  aria-label="{{ option.name | escape }}"
+                >
+                  {%- for value in option.values -%}
+                    <option
+                      value="{{ value | escape }}"
+                      {% if value == option.selected_value %}
+                        selected
+                      {% endif %}
+                    >
+                      {{ value }}
+                    </option>
+                  {%- endfor -%}
+                </select>
+              </combo-box>
+
+              <button
+                type="button"
+                is="toggle-button"
+                class="select"
+                aria-expanded="false"
+                aria-haspopup="listbox"
+                aria-controls="{{ option_id }}-combo-box"
+              >
+                <span id="{{ option_id }}-value" class="select__selected-value">{{ option.selected_value }}</span>
+                {%- render 'icon' with 'chevron' -%}
+              </button>
+            </div>
+        {%- endcase -%}
+        {% if option.name == 'Größe' %}
+          {% if product.metafields.custom.grosenhinweis_pdp != blank %}
+            <div class="grosenhinweis_pdp">
+              <span class="grosenhinweis_pdp_icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 1.5C6.71442 1.5 5.45772 1.88122 4.3888 2.59545C3.31988 3.30968 2.48676 4.32484 1.99479 5.51256C1.50282 6.70028 1.37409 8.00721 1.6249 9.26809C1.8757 10.529 2.49477 11.6872 3.40381 12.5962C4.31285 13.5052 5.47104 14.1243 6.73192 14.3751C7.99279 14.6259 9.29973 14.4972 10.4874 14.0052C11.6752 13.5132 12.6903 12.6801 13.4046 11.6112C14.1188 10.5423 14.5 9.28558 14.5 8C14.4982 6.27665 13.8128 4.62441 12.5942 3.40582C11.3756 2.18722 9.72335 1.50182 8 1.5ZM8 13.5C6.91221 13.5 5.84884 13.1774 4.94437 12.5731C4.0399 11.9687 3.33495 11.1098 2.91867 10.1048C2.50238 9.09977 2.39347 7.9939 2.60568 6.927C2.8179 5.86011 3.34173 4.8801 4.11092 4.11091C4.8801 3.34172 5.86011 2.8179 6.92701 2.60568C7.9939 2.39346 9.09977 2.50238 10.1048 2.91866C11.1098 3.33494 11.9687 4.03989 12.5731 4.94436C13.1774 5.84883 13.5 6.9122 13.5 8C13.4983 9.45818 12.9184 10.8562 11.8873 11.8873C10.8562 12.9184 9.45819 13.4983 8 13.5ZM9 11C9 11.1326 8.94732 11.2598 8.85356 11.3536C8.75979 11.4473 8.63261 11.5 8.5 11.5C8.23479 11.5 7.98043 11.3946 7.7929 11.2071C7.60536 11.0196 7.5 10.7652 7.5 10.5V8C7.36739 8 7.24022 7.94732 7.14645 7.85355C7.05268 7.75979 7 7.63261 7 7.5C7 7.36739 7.05268 7.24021 7.14645 7.14645C7.24022 7.05268 7.36739 7 7.5 7C7.76522 7 8.01957 7.10536 8.20711 7.29289C8.39465 7.48043 8.5 7.73478 8.5 8V10.5C8.63261 10.5 8.75979 10.5527 8.85356 10.6464C8.94732 10.7402 9 10.8674 9 11ZM7 5.25C7 5.10166 7.04399 4.95666 7.1264 4.83332C7.20881 4.70999 7.32595 4.61386 7.46299 4.55709C7.60003 4.50032 7.75084 4.48547 7.89632 4.51441C8.04181 4.54335 8.17544 4.61478 8.28033 4.71967C8.38522 4.82456 8.45665 4.9582 8.48559 5.10368C8.51453 5.24917 8.49968 5.39997 8.44291 5.53701C8.38615 5.67406 8.29002 5.79119 8.16668 5.8736C8.04334 5.95601 7.89834 6 7.75 6C7.55109 6 7.36032 5.92098 7.21967 5.78033C7.07902 5.63968 7 5.44891 7 5.25Z" fill="#111111"/>
+                </svg>
+              </span>
+              <div class="grosenhinweis_pdp_txet">
+                {{ product.metafields.custom.grosenhinweis_pdp | metafield_tag }}
+              </div>
+            </div>
+          {% endif %}
+        {% endif %}
+      </div>
+    {%- endfor -%}
+
+    <noscript>
+      <label class="input__block-label" for="product-select-{{ section.id }}-{{ product.id }}">
+        {{- 'product.form.variant' | t -}}
+      </label>
+
+      <div class="select-wrapper">
+        <select
+          class="select"
+          autocomplete="off"
+          id="product-select-{{ section.id }}-{{ product.id }}"
+          name="id"
+          form="{{ product_form_id }}"
+        >
+          {%- for variant in product.variants -%}
+            <option
+              {% if variant == product.selected_or_first_available_variant %}
+                selected="selected"
+              {% endif %}
+              {% unless variant.available %}
+                disabled="disabled"
+              {% endunless %}
+              value="{{ variant.id }}"
+              data-sku="{{ variant.sku }}"
+            >
+              {{ variant.title }} - {{ variant.price | money }}
+            </option>
+          {%- endfor -%}
+        </select>
+
+        {%- render 'icon' with 'chevron' -%}
+      </div>
+    </noscript>
+  </product-variants>
+{%- endunless -%}
+
+{%- comment -%}
+  IMPLEMENTATION NOTE: if during the iteration of the options we have found an option matching a size chart, we add it here
+{%- endcomment -%}
+
+{%- if found_size_option and size_chart_page != blank -%}
+  {%- comment -%}Drawer is for tablet and desktop{%- endcomment -%}
+  <drawer-content
+    id="product-{{ section.id }}-{{ product.id }}-size-chart-drawer"
+    class="drawer drawer--large hidden-phone"
+  >
+    <span class="drawer__overlay"></span>
+
+    <header class="drawer__header">
+      <p class="drawer__title heading h6">{{ block.settings.size_chart_page_title }}</p>
+
+      <button
+        type="button"
+        class="drawer__close-button tap-area"
+        data-action="close"
+        title="{{ 'general.accessibility.close' | t | escape }}"
+      >
+        {%- render 'icon' with 'close' -%}
+      </button>
+    </header>
+
+    <div class="drawer__content drawer__content--padded-start">
+      <div class="rte">
+        <img class="custom-size-chart" src="{{ block.settings.size_chart_page | img_url:'master' }}">
+      </div>
+    </div>
+  </drawer-content>
+
+  {%- comment -%}Popover is for mobile{%- endcomment -%}
+  <popover-content id="product-{{ section.id }}-{{ product.id }}-size-chart-popover" class="popover hidden-lap-and-up">
+    <span class="popover__overlay"></span>
+
+    <header class="popover__header">
+      <p class="popover__title heading h6">{{ block.settings.size_chart_page_title }}</p>
+
+      <button
+        type="button"
+        class="popover__close-button tap-area tap-area--large"
+        data-action="close"
+        title="{{ 'general.accessibility.close' | t | escape }}"
+      >
+        {%- render 'icon' with 'close' -%}
+      </button>
+    </header>
+
+    <div class="popover__content">
+      <div class="rte">
+        <img class="custom-size-chart" src="{{ block.settings.size_chart_page | img_url:'master' }}">
+      </div>
+    </div>
+  </popover-content>
+{%- endif -%}
+
+{% if popular_variants %}
+  {% render 'ed-popular-variants' %}
+{% endif %}

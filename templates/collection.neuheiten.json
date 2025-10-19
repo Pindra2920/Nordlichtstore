@@ -1,0 +1,269 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "e9a05958-85a6-499e-b5cc-f909a1c8bdfb": {
+      "type": "ed-story-icon-slider",
+      "blocks": {
+        "d9ed17d9-486e-40d0-98f8-c6a993751317": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/bestseller",
+            "title": "Bestseller",
+            "icon": "shopify://shop_images/image_128_b7615e5d-21a0-4605-b459-6a6111a4613d.png",
+            "svg_story_icon": ""
+          }
+        },
+        "13f0ea2f-f97c-435b-a28e-17ea9bebcc85": {
+          "type": "story-item",
+          "disabled": true,
+          "settings": {
+            "link": "shopify://collections/neuheiten",
+            "title": "Neuheiten",
+            "icon": "shopify://shop_images/ddd.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "09ed5457-c096-4913-aa91-dcb4b0e42e8b": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kleidung",
+            "title": "Kleidung",
+            "icon": "shopify://shop_images/mara_nat_shirt.png",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_DQLLVc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/accessoires",
+            "title": "Accessoires",
+            "icon": "shopify://shop_images/strick_rot_gruen51_f34fbce8-af7f-418d-a823-3838e5c2ca17.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "7dcb39f1-ae5b-4e72-9ac6-330a1538ba88": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/taschen",
+            "title": "Taschen",
+            "icon": "shopify://shop_images/smilla_grau2.png",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MXwexU": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/geldbeutel",
+            "title": "Geldbeutel",
+            "icon": "shopify://shop_images/nachhaltige-mode-nordlicht12_1e4ddc1c-0bb2-496a-afe2-92d2a4bab8c4.jpg",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "d9ed17d9-486e-40d0-98f8-c6a993751317",
+        "13f0ea2f-f97c-435b-a28e-17ea9bebcc85",
+        "09ed5457-c096-4913-aa91-dcb4b0e42e8b",
+        "story_item_DQLLVc",
+        "7dcb39f1-ae5b-4e72-9ac6-330a1538ba88",
+        "story_item_MXwexU"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": "#f5f1e0",
+        "stories_text_color": "#1e3429"
+      }
+    },
+    "collection-banner": {
+      "type": "collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_image": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "filter_title": "Kategorie",
+        "opencat-by-default": true,
+        "burger_menu_custom": "kategorie",
+        "show_sort_by": true,
+        "products_per_page": 50,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 3,
+        "show_filters": true,
+        "show_filter_group_name": true,
+        "show_color_swatch": true,
+        "open_first_filter_group": false,
+        "filter_position": "always_visible",
+        "show_model_view": true,
+        "checkfield_color": "#dab082",
+        "text_model_view": "Modelansicht",
+        "model_view_image_order": 0,
+        "promotion_position": "top",
+        "promotion_height": "small",
+        "enable-bundle-section": false,
+        "bundle-position": 13,
+        "bg_img_desktop": "shopify://shop_images/2022_10_05_Nordlicht_024171181_2061225f-d11d-4760-b611-54848831b9ea.jpg",
+        "bg_img_mobile": "shopify://shop_images/2022_10_05_Nordlicht_024171181_2061225f-d11d-4760-b611-54848831b9ea.jpg",
+        "list-product-spotlight-2": [
+          "schal-meja-dunkelrot-aus-bio-baumwolle",
+          "stirnband-lene-dunkelrot-aus-bio-baumwolle"
+        ],
+        "spotlight-2-button-title": "JETZT ENTDECKEN",
+        "spotlight-2-link": "shopify://products/schal-meja-dunkelrot-aus-bio-baumwolle",
+        "spotlight-2-button-background": "#faf4f0",
+        "spotlight-2-button-color": "#425f49"
+      }
+    },
+    "custom_review_section_8xDaEJ": {
+      "type": "custom-review-section",
+      "blocks": {
+        "item_dNPHfL": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_NfczdM": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_xNFijr": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_PWhKWq": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_dqaQ9h": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_QVKKYN": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        }
+      },
+      "block_order": [
+        "item_dNPHfL",
+        "item_NfczdM",
+        "item_xNFijr",
+        "item_PWhKWq",
+        "item_dqaQ9h",
+        "item_QVKKYN"
+      ],
+      "disabled": true,
+      "settings": {
+        "mini-thumbnail-left": "shopify://shop_images/Group_2078_c551aeaf-04ac-4b61-857e-10cf9a4e98ba.svg",
+        "title-left": "Über 80.000+ 5 Sterne Bewertungen",
+        "content-left": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>",
+        "background": "#f5f1e0",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "homepage_text_with_icon_section_3mRYXX": {
+      "type": "Homepage_text-with-icon-section",
+      "blocks": {
+        "item_Xr6bmY": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/7e0f8f76862162146dd4c27fb79d3c5e.png",
+            "custom_icon_width": 50,
+            "title": "Zeitloses Design",
+            "content": "<p>Besondere Basics aus Naturstoffen in höchster Qualität Langlebige Qualität1</p>"
+          }
+        },
+        "item_knBPGX": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/cde31ec7b5cf8495dda3f71a99e8ab33.png",
+            "custom_icon_width": 50,
+            "title": "Langlebige Qualität",
+            "content": "<p>Besondere Basics aus Naturstoffen in höchster Qualität Langlebige Qualität2</p>"
+          }
+        },
+        "item_hrTrK7": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/Sewing.png",
+            "custom_icon_width": 50,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Besondere Basics aus Naturstoffen in höchster Qualität Langlebige Qualität3</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_Xr6bmY",
+        "item_knBPGX",
+        "item_hrTrK7"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "background-image": "#607961",
+        "text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "e9a05958-85a6-499e-b5cc-f909a1c8bdfb",
+    "collection-banner",
+    "main",
+    "custom_review_section_8xDaEJ",
+    "homepage_text_with_icon_section_3mRYXX"
+  ]
+}

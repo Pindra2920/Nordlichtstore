@@ -1,0 +1,65 @@
+.shopify-section--video header.section__header p {
+    color: #1E3429;
+    text-align: center;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    max-width: 1012px;
+    margin-inline: auto;
+}
+
+.shopify-section--video .section__header {
+    margin-bottom: 37px !important;
+}
+
+.shopify-section--video .container {
+    padding-inline: 0;
+    max-width: 100%;
+}
+
+.shopify-section--video .video-section.video-section--boxed {
+    padding-inline: 100px;
+}
+
+.shopify-section--video .video-section.video-section--boxed external-video.video-wrapper {
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.shopify-section--video section.custom-header-2.section {
+    margin-bottom: 0;
+}
+
+.shopify-section--video .section__header {
+    max-width: var(--container-max-width);
+    padding-inline: var(--container-gutter);
+}
+
+@media (max-width: 768px) {
+    .shopify-section--video .video-section.video-section--boxed {
+        padding-inline: 0;
+    }
+
+    .shopify-section--video .video-section.video-section--boxed external-video.video-wrapper {
+        border-radius: 0;
+    }
+
+    .shopify-section--video .video-section.video-section--boxed {
+        margin-bottom: 0px;
+    }
+
+    .shopify-section--video header.section__header p {
+        font-size: 14px;
+    }
+
+    .shopify-section--video .section__header {
+
+        padding-left: var(--container-gutter);
+        padding-right: var(--container-gutter);
+    }
+
+    .shopify-section--video .section__header {
+        margin-bottom: 24px !important;
+    }
+}

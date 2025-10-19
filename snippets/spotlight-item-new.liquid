@@ -1,0 +1,28 @@
+
+      
+  <div class="ed-product_is_spotlight product-item__image-wrapper  custom-class-spotlight-bg-{{ product.id }}">
+
+       <div class="custom-spotlight-1-inner">
+   
+
+<div class="unique-container">
+    <div class="unique-heading">{{ product.metafields.standard.spotlight_headline_and_subheadline.value[0].headline }}</div>
+  {% if product.metafields.standard.spotlight_headline_and_subheadline.value[0].mini-icon != blank  %}
+    <img src="{{ product.metafields.standard.spotlight_headline_and_subheadline.value[0].mini-icon  }}" class="unique-mini-image" />
+    {% endif %}
+<button class="unique-button" onclick="location.href='{{ product.url }}'">
+    {{ product.metafields.standard.spotlight_headline_and_subheadline.value[0].button-name }}
+</button>
+</div>
+
+         </div>
+  </div>
+
+
+    <style>
+      .custom-class-spotlight-bg-{{ product.id }} .unique-container {
+
+    background-image: url('{{ product.metafields.standard.spotlight_thumbnail_image | img_url:"master" }}');
+  
+}
+    </style>

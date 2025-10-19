@@ -1,0 +1,223 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_f37Rz6": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "produktion",
+        "title": "Meet the Makers – Die Menschen hinter Nordlicht",
+        "content": "<p>Im Rahmen unserer Meet the Makers-Kampagne möchten wir euch die Gesichter und Geschichten der Menschen vorstellen, die unsere Kleidung mit Leidenschaft und Hingabe fertigen. Unsere Partner in Portugal sind mehr als nur Lieferanten – sie sind erfahrene Handwerker und Handwerkerinnen, die jeden Tag mit Herz und Hand an der Qualität und Nachhaltigkeit unserer Produkte arbeiten</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_new_GHgfEh": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Georgina",
+        "description_text": "Vielleicht habt ihr sie schon auf unserer Website gesehen, denn Georgina begleitet uns schon länger. Seit über 30 Jahren arbeitet sie in der Textilbranche und bringt dabei jede Menge Erfahrung mit. Ihre große Leidenschaft? Die Qualitätskontrolle: Jedes Kleidungsstück geht durch ihre Hände, bevor es an euch rausgeht.",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/cf9668d265864e9ebe4cbe9ce9d5c886.mp4",
+        "image": "shopify://shop_images/produktion_nordlicht_588ffe58-9f69-45a0-8552-e522c0ab4d6d.jpg",
+        "disable_left_on_mobile": false
+      }
+    },
+    "video_new_xcAeYD": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Conceição",
+        "description_text": "Conceição arbeitet seit 45 Jahren in der Textilbranche, davon 8 Jahre bei unserem Partner in Portugal. Dort sorgt sie dafür, dass alles wie am Schnürchen läuft. Als Teamleiterin organisiert sie die Arbeit, unterstützt ihr Team und achtet darauf, dass die Kleidung in perfekter Qualität bei euch ankommt. Ihre größte Freude? Wenn ihr zufrieden seid!",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/8a837d5f576d42aaa3e7a9df42f21a89.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_164249.png",
+        "disable_left_on_mobile": false
+      }
+    },
+    "collection_list_eD3e7G": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_b7AUxh": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller",
+            "subheading": "Bestseller",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_zD3kVF": {
+          "type": "collection",
+          "settings": {
+            "collection": "kleidung",
+            "subheading": "Kleidung",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_84CtNf": {
+          "type": "collection",
+          "settings": {
+            "collection": "h-w-24",
+            "subheading": "neuheiten",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_b7AUxh",
+        "collection_zD3kVF",
+        "collection_84CtNf"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": false,
+        "layout": "grid",
+        "subheading": "",
+        "title": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_new_yJwntk": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Sandra",
+        "description_text": "Sandra ist unsere Näh-Expertin und bringt viel Erfahrung und Sorgfalt in ihre Arbeit ein. Mit ihrem Blick fürs Detail sorgt sie dafür, dass jedes Stück hochwertig verarbeitet ist. Ihre Leidenschaft für präzises Handwerk spiegelt sich in jedem Produkt wider.",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/d7958b9d85c44ece92634723f5ac09ed.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_173430.png",
+        "disable_left_on_mobile": false
+      }
+    },
+    "video_new_UxP4cy": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Isabel",
+        "description_text": "Isabel hat als Näherin angefangen und später ihr Studium abgeschlossen – heute ist sie das Organisationstalent im Backoffice. Mit ihrem Verständnis für die Praxis und einem geschulten Blick für Prozesse sorgt sie dafür, dass alles reibungslos läuft. Ihre Erfahrung verbindet Handwerk und Organisation auf einzigartige Weise.",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/df6cb8024e5d481896335706656cf2a0.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_174349.png",
+        "disable_left_on_mobile": false
+      }
+    },
+    "video_new_UBnePM": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Bruno",
+        "description_text": "Bruno ist Experte im Textilzuschnitt und sorgt dafür, dass jedes Stück mit höchster Präzision vorbereitet wird. Mit seiner langjährigen Erfahrung und seinem geschulten Blick bringt er die Grundlage für perfekte Passformen. Sein Handwerk ist der erste Schritt zu hochwertiger Kleidung.",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/eef2fb16edc349fda9cababe22ae15c1.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_174923.png",
+        "disable_left_on_mobile": false
+      }
+    },
+    "video_new_aCWtVA": {
+      "type": "video-new",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Maria",
+        "description_text": "Maria ist unsere Expertin für die Endverarbeitung und bringt jedes Kleidungsstück in Bestform. Mit Präzision und Sorgfalt sorgt sie dafür, dass jedes Teil makellos bei unseren Kund:innen ankommt. Ihr Feinschliff macht jedes Stück zu etwas Besonderem.",
+        "button_link": "",
+        "button_text": "",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#F7F6F1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#007aff",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/d86914768af04601961c2161981b75bc.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_175333.png",
+        "disable_left_on_mobile": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_f37Rz6",
+    "video_new_GHgfEh",
+    "video_new_xcAeYD",
+    "collection_list_eD3e7G",
+    "video_new_yJwntk",
+    "video_new_UxP4cy",
+    "video_new_UBnePM",
+    "video_new_aCWtVA"
+  ]
+}

@@ -1,0 +1,355 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "show_navigation": true,
+        "title": "",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 18,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "faq_i9hcAh": {
+      "type": "faq",
+      "blocks": {
+        "category_ThNhrQ": {
+          "type": "category",
+          "settings": {
+            "title": "SHOP & ZAHLUNG"
+          }
+        },
+        "question_KcGnwW": {
+          "type": "question",
+          "settings": {
+            "title": "Wie kann ich bei euch bezahlen?",
+            "answer": "<p>Aktuell bieten wir folgende Zahlungsmethoden an:</p><ul><li><strong>Kreditkarte</strong>  </li><li><strong>PayPal</strong>  </li><li><strong>Kauf auf Rechnung (Klarna)</strong></li><li><strong>Apple Pay</strong></li></ul><p>Falls du während des Bezahlvorgangs Probleme haben solltest, schreibe uns eine E-Mail an service@nordlichtstore.com – wir helfen dir gerne weiter!</p>"
+          }
+        },
+        "question_wcTECN": {
+          "type": "question",
+          "settings": {
+            "title": "Habt ihr einen Laden, wo ich eure Produkte anprobieren oder meine Bestellung abholen kann?",
+            "answer": "<p>Unser neuer Flagship Store in Hamburg öffnet erst wieder Anfang 2025. Bis dahin kannst du bequem online bei uns bestellen, und wir liefern dir deine Lieblingsstücke direkt nach Hause.</p>"
+          }
+        },
+        "question_M4bx3d": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Geschenkgutschein für euren Onlineshop kaufen?",
+            "answer": "<p>Ja, das kannst du! Unsere Geschenkgutscheine kannst du im Onlineshop erwerben. Du hast die Möglichkeit, den Gutschein selbst auszudrucken oder ihn direkt per E-Mail an die Person schicken zu lassen, die du beschenken möchtest.</p>"
+          }
+        },
+        "category_bL8nbg": {
+          "type": "category",
+          "settings": {
+            "title": "VERSAND & RÜCKSENDUNG"
+          }
+        },
+        "question_eMBP7n": {
+          "type": "question",
+          "settings": {
+            "title": "Wohin wird geliefert und wie hoch sind die Versandkosten?",
+            "answer": "<h4>DEUTSCHLAND</h4><ul><li>Versandkosten: 4,90 €</li><li>Die Lieferzeit beträgt 1-3 Werktage</li><li>Wir versenden klimaneutral mit DHL GoGreen und Sendungsverfolgung</li></ul><h4>Innerhalb der EU</h4><ul><li>Der Versand in Europa kostet 6,90 €</li><li>Die Lieferzeit beträgt 2-4 Werktage mit DHL Sendungsverfolgung</li></ul><h4>NON-EU</h4><ul><li>Der Versand in Nicht-EU Länder kostet 12€</li><li>Die Lieferzeit beträgt 2-4 Werktage mit DHL Sendungsverfolgung</li><li>Es können Zollgebühren anfallen</li></ul>"
+          }
+        },
+        "question_Y6R8LF": {
+          "type": "question",
+          "settings": {
+            "title": "Könnt ihr mein Paket an eine Packstation versenden?",
+            "answer": "<p>Ja. Wir versenden mit DHL GoGreen und können somit an DHL Packstationen verschicken.</p>"
+          }
+        },
+        "question_aHCJgq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich möchte ein Produkt retournieren. Was ist zu tun?",
+            "answer": "<p>Schade, dass dir dein Artikel nicht passt oder nicht gefällt. Es ist aber kein Problem, den Artikel innerhalb von 14 Tagen zu retournieren. Dafür haben wir unser <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"NORDLICHT Retourenportal\"><strong>Retourenportal</strong></a>, über das sich die Retoure ganz einfach abwickeln lässt. Hierfür benötigst du lediglich deine Bestellnummer und E-Mail-Adresse, mit der du die Bestellung getätigt hast. In unserem <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"NORDLICHT Retourenportal\">Retourenportal</a> kannst du bequem online dein Retourenlabel erstellen, die Kosten in Höhe von <strong>4,90€ </strong>werden einfach mit deiner Erstattung verrechnet. </p><p>Befolge ganz einfach die Schritte im Retourenportal und schicke den Artikel zu uns zurück. Das Versandetikett erhältst du direkt im Anschluss als QR-Code, alternativ kannst du dieses auch per Mail schicken lassen und ausdrucken.</p><p>Du liebst den Artikel, aber es sitzt nicht richtig? Kein Problem - innnerhalb Deutschands kannst du umsonst in eine andere Größe umtauschen. Melde den Umtausch einfach über das <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"Nordlicht Retourenportal\">Retourenportal</a> an.</p><p>Du erhältst eine E-Mail von uns, sobald deine Retoure in unserem Lager angekommen ist. Nachdem deine Retoure geprüft ist, erstatten wir dir den Betrag über die Zahlungsweise, mit der du auch bezahlt hast.</p>"
+          }
+        },
+        "question_UVtJUQ": {
+          "type": "question",
+          "settings": {
+            "title": "Warum fallen Versand- und Rücksendekosten an?",
+            "answer": "<p>Wir möchten offen und transparent mit unseren Kosten umgehen. Anstatt die Versandkosten in den Produktpreis einzurechnen, zeigen wir dir, was der Versand tatsächlich kostet. Ab einem Bestellwert von 150 € übernehmen wir jedoch die Versandkosten innerhalb Deutschlands – das ist unser kleines Dankeschön für deine Unterstützung!<br/><br/>Wir hoffen auf dein Verständnis &lt;3</p>"
+          }
+        },
+        "question_izgQbV": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe kein Rücksendeformular erhalten – was kann ich tun?",
+            "answer": "<p>Kein Problem! Du kannst deine Rücksendung einfach und bequem über unser <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"Nordlicht Retourenportal\">Retourenportal</a> abwickeln. Solltest du Unterstützung benötigen, schreib uns einfach an <a>service@nordlichtstore.com</a>, und wir helfen dir gerne weiter.</p>"
+          }
+        },
+        "question_iJpiLi": {
+          "type": "question",
+          "settings": {
+            "title": "Wann erfahre ich, dass meine Retoure angekommen ist?",
+            "answer": "<p>Sobald deine Retoure bei uns eingetroffen und bearbeitet wurde, bekommst du eine Bestätigung per E-Mail. Wir bearbeiten Rücksendungen in der Regel sehr schnell, damit du deine Erstattung so bald wie möglich erhältst.</p>"
+          }
+        },
+        "question_LGgdP6": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe meine Retoure bereits abgeschickt, aber noch keine Rückerstattung erhalten. Was soll ich tun?",
+            "answer": "<p>Du erhältst eine E-Mail, sobald deine Retoure in unserem Lager angekommen ist. Danach bearbeiten wir diese schnellstmöglich - dies beansprucht in der Regel 3-4 Werktage. Bitte beachte, dass die Retoure aber auch bis zu 14 Tage in Anspruch nehmen kann. Sobald deine Retoure geprüft und bearbeitet wurde, erstatten wir dir das Geld auf dem Weg, wie du auch bezahlt hast.</p>"
+          }
+        },
+        "question_bP6NMM": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe ein Produkt von Nordlicht bei Avocadostore gekauft und möchte es zurückgeben – wie gehe ich vor?",
+            "answer": "<p>Auch wenn du über Avocadostore bestellt hast, kannst du deine Retoure direkt über unser Nordlicht-Retourenportal anmelden – das geht ganz unkompliziert:</p><p>👉 Hier geht’s direkt zum Portal: <a href=\"https://nordlichtstore.returnsportal.online\">Retoureportal</a></p><p>Melde dich dort einfach mit deiner Bestellnummer (wichtig: nicht die Bestellnummer von Avocadostore sondern unsere Auftragsnummer verwenden, du findest sie auf dem Lieferschein im Paket) und deiner Postleitzahl an. Dann kannst du den Rücksendegrund angeben, dein Rücksendeetikett erstellen und das Paket zurückschicken 📦</p><p>Wenn du irgendwo nicht weiterkommst, sag gern Bescheid – wir sind jederzeit für dich da 💚</p>"
+          }
+        },
+        "category_d6PMgj": {
+          "type": "category",
+          "settings": {
+            "title": "BESTELLUNG"
+          }
+        },
+        "question_E4TnxC": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe ein Teil meiner Bestellung nicht erhalten – was soll ich tun?",
+            "answer": "<p>Das tut uns wirklich leid! Bitte melde dich einfach bei uns unter <a>service@nordlichtstore.com</a>, und wir klären das sofort für dich.</p>"
+          }
+        },
+        "question_tqfJt9": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe einen falschen Artikel bekommen. Was jetzt?",
+            "answer": "<p>Falls dir versehentlich der falsche Artikel zugeschickt wurde, tut uns das sehr leid. Schreib uns schnell eine E-Mail an <a>service@nordlichtstore.com</a>, und wir kümmern uns darum.</p>"
+          }
+        },
+        "question_67Xfrr": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel in eine andere Größe umtauschen?",
+            "answer": "<p>Ja, das ist jetzt möglich – und das Beste: Es ist kostenlos! Besuche einfach unser <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"NORDLICHT Retourenportal\">Retourenportal</a> und sende den Artikel, der nicht passt, an uns zurück. Während du die Retoure erstellst, kannst du auch gleich die neue Größe auswählen, die wir dir zuschicken sollen. Aktuell bieten wir nur den Umtausch in eine andere Größe an, aber wir arbeiten daran, auch bald andere Farben und Styles anzubieten. Bleib gespannt!</p><p>Für das <a href=\"https://nordlichtstore.returnsportal.online/\" target=\"_blank\" title=\"NORDLICHT Retourenportal\">Retourenportal</a> benötigst du deine Bestellnummer und die E-Mail-Adresse, mit der du bestellt hast. Folge einfach den Schritten, und schon bald ist dein neues Teil auf dem Weg zu dir! Bitte beachte, dass der Umtausch momentan nur innerhalb Deutschlands möglich ist.</p><p>Solltest du noch Fragen haben, schreib uns einfach eine E-Mail an <a>service@nordlichtstore.com</a>.</p>"
+          }
+        },
+        "question_4kUDef": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe einen defekten Artikel erhalten – wie gehe ich vor?",
+            "answer": "<p>Das sollte natürlich nicht passieren! Bitte schicke uns eine E-Mail mit einem Foto des defekten Artikels an <a>service@nordlichtstore.com</a>, und wir finden eine Lösung für dich.</p>"
+          }
+        },
+        "question_KNhVHQ": {
+          "type": "question",
+          "settings": {
+            "title": "Wie kann ich meine Lieferadresse nach der Bestellung ändern?",
+            "answer": "<p>Wenn du deine Lieferadresse nachträglich ändern möchtest, schreib uns bitte sofort eine Nachricht an <a>service@nordlichtstore.com</a>. Falls die Bestellung noch nicht verschickt wurde, ändern wir die Adresse gerne für dich.</p>"
+          }
+        },
+        "question_P9gj8x": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich meine Bestellung stornieren?",
+            "answer": "<p>Ja, solange deine Bestellung noch nicht versandt wurde, kannst du sie problemlos stornieren. Kontaktiere uns dafür so schnell wie möglich per E-Mail.</p>"
+          }
+        },
+        "category_QWdPrp": {
+          "type": "category",
+          "settings": {
+            "title": "PRODUKT"
+          }
+        },
+        "question_rPzAp8": {
+          "type": "question",
+          "settings": {
+            "title": "Wie finde ich die passende Größe?",
+            "answer": "<p>Unsere Größentabelle hilft dir dabei, die richtige Größe zu finden. Wenn du dir unsicher bist oder Fragen hast, schreib uns gerne eine E-Mail – wir beraten dich und sorgen dafür, dass du die perfekte Passform findest.</p>"
+          }
+        },
+        "question_jRrEn3": {
+          "type": "question",
+          "settings": {
+            "title": "Was mache ich, wenn mein Lieblingsteil ausverkauft ist?",
+            "answer": "<p>Das kann leider passieren. Wenn du auf ein bestimmtes Produkt wartest, kannst du auf der Produktseite auswählen, dass du eine E-Mail erhältst, sobald es wieder vorrätig ist.</p>"
+          }
+        },
+        "question_D6i3Uf": {
+          "type": "question",
+          "settings": {
+            "title": "Wie pflege ich meine Nordlicht-Kleidung am besten?",
+            "answer": "<p>Damit du lange Freude an deiner Kleidung hast, empfehlen wir, bei niedrigen Temperaturen zu waschen und den Trockner zu vermeiden. Achte bitte auf das Pflegeetikett (Care Label) am Produkt für detaillierte Pflegehinweise.</p>"
+          }
+        },
+        "category_8B7pb4": {
+          "type": "category",
+          "settings": {
+            "title": "NACHHALTIGKEIT"
+          }
+        },
+        "question_GXPVgE": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Materialien verwendet ihr für eure Produkte?",
+            "answer": "<p>Transparenz liegt uns sehr am Herzen. Daher informieren wir euch so umfassend wie möglich über die von uns verwendeten Materialien. Wir sind stets auf der Suche nach neuen, nachhaltigen und innovativen Alternativen. Werfe einen Blick auf unser <a href=\"https://8213d2-5d.myshopify.com/pages/materialien\" target=\"_blank\" title=\"Nordlicht Materialien\">Materialportfolio</a>, um mehr über unsere Stoffe und deren Eigenschaften zu erfahren.</p>"
+          }
+        },
+        "question_i44PVL": {
+          "type": "question",
+          "settings": {
+            "title": "Wo wird eure Kleidung hergestellt?",
+            "answer": "<p>Unser Motto: Nähe schafft Vertrauen. Wir arbeiten seit vielen Jahren mit den gleichen Produktionspartnern zusammen und haben enge, freundschaftliche Beziehungen aufgebaut. Unsere Produktionspartner befinden sich in Europa, vor allem in Portugal, wo faire Arbeitsbedingungen herrschen. Zudem arbeiten wir mit Partnern in Deutschland, Italien und der Türkei zusammen.</p>"
+          }
+        },
+        "question_XVGWaJ": {
+          "type": "question",
+          "settings": {
+            "title": "Wie oft besucht ihr eure Produktionspartner?",
+            "answer": "<p>Unser Ziel ist es, unsere Partner mindestens einmal im Jahr zu besuchen, um gemeinsam an neuen Kollektionen zu arbeiten und sicherzustellen, dass unsere hohen Standards eingehalten werden.</p>"
+          }
+        },
+        "question_bqkJQg": {
+          "type": "question",
+          "settings": {
+            "title": "Seid ihr oder eure Produkte zertifiziert?",
+            "answer": "<p>Ja, wir sind stolz darauf, dass Nordlicht <strong>GOTS-zertifiziert </strong>ist<strong>. </strong>Damit stellen wir sicher,  dass unsere Produkte den höchsten sozialen und ökologischen Standards entsprechen. Für mehr Informationen über unsere Zertifikate und Nachhaltigkeit klicke <a href=\"https://nordlichtstore.com/pages/zertifikate\" target=\"_blank\" title=\"https://nordlichtstore.com/pages/zertifikate\">hier</a>.</p>"
+          }
+        },
+        "category_7CtUay": {
+          "type": "category",
+          "settings": {
+            "title": "ALLGEMEINES"
+          }
+        },
+        "question_68DnFA": {
+          "type": "question",
+          "settings": {
+            "title": "Wofür steht der Name Nordlicht?",
+            "answer": "<p>NORDLICHT steht für besondere Basics aus hochwertigen Naturmaterialien. Unsere Kollektion vereint Nachhaltigkeit, Fairness und einen nordischen, minimalistischen Stil, um Kleidungsstücke zu schaffen, die nicht nur zeitlos schön, sondern auch im Einklang mit der Natur gefertigt sind und ein gutes Gefühl hinterlassen.</p>"
+          }
+        },
+        "question_Lh8Y6K": {
+          "type": "question",
+          "settings": {
+            "title": "Ich würde gerne mit euch arbeiten! Geht das?",
+            "answer": "<p>Vielen Dank für dein Interesse an Nordlicht! Schau' doch mal auf unserer Karriereseite vorbei, um aktuelle Jobangebote zu sehen. Wenn du Händler bist und Interesse an unseren Produkten hast, besuche unsere B2B-Kontaktseite.</p>"
+          }
+        },
+        "question_UbfnB9": {
+          "type": "question",
+          "settings": {
+            "title": "Ich bin Student/in und würde für eine Recherche gerne jemanden aus eurem Team interviewen. Ist das möglich?",
+            "answer": "<p>Wie schön, dass du an uns denkst! Leider bekommen wir viele Interviewanfragen und können nicht auf alle eingehen. Wir hoffen, du verstehst, dass wir aufgrund unserer Kapazitäten nicht jede Anfrage annehmen können.</p>"
+          }
+        },
+        "category_aQQfHh": {
+          "type": "category",
+          "settings": {
+            "title": "KONTAKT"
+          }
+        },
+        "question_LxC6Yz": {
+          "type": "question",
+          "settings": {
+            "title": "Wie kann ich mit euch Kontakt aufnehmen?",
+            "answer": "<p>Du erreichst uns jederzeit per E-Mail unter <a>service@nordlichtstore.com</a>. Wir freuen uns darauf, dir bei all deinen Fragen weiterzuhelfen. Oder schreib uns gerne auch auf Instagram – wir freuen uns, wenn du uns auf deinen Outfit-Fotos markierst!</p>"
+          }
+        },
+        "question_8qycmq": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich euch auch telefonisch erreichen?",
+            "answer": "<p>Aktuell bieten wir keinen telefonischen Support an, aber per E-Mail sind wir immer für dich da und bemühen uns, schnell auf deine Anfragen zu antworten.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_ThNhrQ",
+        "question_KcGnwW",
+        "question_wcTECN",
+        "question_M4bx3d",
+        "category_bL8nbg",
+        "question_eMBP7n",
+        "question_Y6R8LF",
+        "question_aHCJgq",
+        "question_UVtJUQ",
+        "question_izgQbV",
+        "question_iJpiLi",
+        "question_LGgdP6",
+        "question_bP6NMM",
+        "category_d6PMgj",
+        "question_E4TnxC",
+        "question_tqfJt9",
+        "question_67Xfrr",
+        "question_4kUDef",
+        "question_KNhVHQ",
+        "question_P9gj8x",
+        "category_QWdPrp",
+        "question_rPzAp8",
+        "question_jRrEn3",
+        "question_D6i3Uf",
+        "category_8B7pb4",
+        "question_GXPVgE",
+        "question_i44PVL",
+        "question_XVGWaJ",
+        "question_bqkJQg",
+        "category_7CtUay",
+        "question_68DnFA",
+        "question_Lh8Y6K",
+        "question_UbfnB9",
+        "category_aQQfHh",
+        "question_LxC6Yz",
+        "question_8qycmq"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "title": "Was du vielleicht wissen möchtest",
+        "content": "<p><strong>Schau doch kurz, ob deine Frage bereits in unseren Antworten dabei ist. Falls nicht, melde dich gerne bei uns.</strong></p>",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq",
+    "faq_i9hcAh"
+  ]
+}

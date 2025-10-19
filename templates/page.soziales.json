@@ -1,0 +1,242 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "ed_image_with_text_fxLTCW": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_KaN7Ka": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Neuer_Hintergrund.png",
+            "tab_label": "Item",
+            "subheading": "VERANTWORTUNG",
+            "title": "Soziales Unternehmertum",
+            "content": "<p>Aus Verantwortung gegenüber Mensch & Natur. Wir wollen aus eigener Initiative, freiwillig und über die gesetzlichen Bestimmungen hinaus dem nachhaltigen Wirtschaften verpflichtet sein. Finde hier mehr Informationen zu den Projekten, die wir unterstützen, um unserer Verantwortung gegenüber Menschen & Umwelt gerecht zu werden.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_KaN7Ka"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_iefaWw": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_f4bhWE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Email-Header-1000x1000pxoes.webp",
+            "tab_label": "Item",
+            "subheading": "Gemeinwohlökonomie",
+            "title": "Mit Zukunft",
+            "content": "<p>NORDLICHT setzt auf ein Wirtschaftsmodell, das Mensch und Natur in den Fokus rückt. Die Gemeinwohl-Ökonomie ist ein alternatives Wirtschaftsmodell, das statt Profit und Wachstum ein gutes Leben für alle Menschen anstrebt. Wir haben uns 2022 der GWÖ angeschlossen, damit unser Beitrag zum Gemeinwohl noch transparenter und messbarer wird – für noch mehr Vertrauen und Klarheit in unser nachhaltiges Handeln. Die Werte der Gemeinwohl-Ökonomie basieren auf Menschenwürde, Solidarität, Nachhaltigkeit und Transparenz. Der Erfolg eines Unternehmens wird nicht nur am Gewinn, sondern am Beitrag zum Gemeinwohl gemessen.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_f4bhWE"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_ACLiQR": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_eBB8qz": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/eded.png",
+            "tab_label": "Item",
+            "subheading": "soziales",
+            "title": "Wir unterstützen die Ukraine.",
+            "content": "<p>Auf der Suche nach einem Weg, wie wir die Menschen in der Ukraine unterstützen können, sind wir auf Dmitry gestoßen. Seit 2022 arbeiten wir nun eng mit seiner Fabrik in der Ukraine zusammen und produzieren dort unsere Geldbeutel. Um nicht nur einzelnen Menschen zu helfen, sondern einer größeren Gruppe, haben wir uns entschlossen 1 € pro verkauftem Produkt aus der Ukraine an eine Organisation vor Ort zu spenden. Die Hilfsorganisation “Rescue Now” wurde uns von Dmitry empfohlen da hier unter anderem sein Cousin arbeitet. “Rescue Now” hilft bei der Evakuierung, kauft Essen & Medizin und kümmert sich um hilfsbedürftige Menschen. Viele Unternehmen haben ihre Aufträge zurückgezogen aufgrund der unsicheren Wirtschaftslage im Land. Aber wir denken, dass gerade jetzt jede Unterstützung zählt, und haben uns aktiv für eine Partnerschaft mit Dmitry und der Ukraine entschieden.<br/><br/>Durch den Kauf der Produkte aus der ukrainischen Manufaktur unterstützt jede Nordlicht Kundin ein Stück Normalität für die ukrainischen Mitarbeiter und spendet, um hilfsbedürftigen Menschen zu helfen.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_eBB8qz"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_nbPnEm": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_4EDqCn": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/lk.png",
+            "tab_label": "Item",
+            "subheading": "spenden",
+            "title": "Viva con Agua",
+            "content": "<p>Wir unterstützen monatlich Viva con Agua mit einem Festbetrag. Denn Wasser ist Leben. Sauberes Trinkwasser verbessert und schützt die Gesundheit, gibt Kindern die Möglichkeit dauerhaft zur Schule zu gehen, ermächtigt Frauen, stärkt die lokale Wirtschaft und ermöglicht eine bessere Zukunft. Dennoch haben viele Menschen weltweit keinen gesicherten Zugang zu diesem kostbaren Gut.<br/></p><p>Viva con Agua setzt sich für den Zugang zu sauberem Trinkwasser, Sanitärversorgung und Hygiene ein. Dabei wird auf positiven Aktivismus gesetzt und nutzen die universellen Sprachen Musik, Sport und Kunst bei der Arbeit und Projekten im In- und Ausland. Wir unterstützen mit monatlichen Spenden die Vision „Wasser für alle – alle für Wasser“, denn Wasser ist Leben.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_4EDqCn"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_wwU4mr": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_HBTnKU": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/rii.png",
+            "tab_label": "Item",
+            "subheading": "Spenden",
+            "title": "In & Out",
+            "content": "<p>Wir bei Nordlicht kümmern uns um Nachhaltigkeit und ressourcenschonende Designs, aber in dieser Welt gibt es so viele andere wichtige Themen, die uns im Alltag begleiten. Wir unterstützen regelmäßig die In & Out Organisation für die LGBTQI+ Community.<br/><br/>In&Out bietet bundesweit Beratung für junge LGBTQI+ Menschen an. Durch Jugendtreffs und Workshops erleichtern sie jungen queeren Menschen das Kennenlernen und den Austausch untereinander. Verschiedene DIY-Projekte stärken das Selbstbewusstsein und machen es leichter, die eigene Stimme zu erheben. Auch politisch setzen sie sich auf Bundes- und Landesebene für LGBTQI+  Interessen ein</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_HBTnKU"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 32,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ed_image_with_text_fxLTCW",
+    "ed_image_with_text_iefaWw",
+    "ed_image_with_text_ACLiQR",
+    "ed_image_with_text_nbPnEm",
+    "ed_image_with_text_wwU4mr"
+  ]
+}

@@ -1,0 +1,204 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_9.png",
+        "subheading": "Produktionspartner",
+        "title": "Musselin & Leinen",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Braga & Barcelos, Nordportugal<br/><strong>Mitarbeitende:</strong> 400<br/><strong>Gründung:</strong> 1981<br/><strong>Produkte:</strong> Musselin & Leinen<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2024</p><h2><strong>Ein Blick hinter die Kulissen</strong></h2><p>In Braga und Barcelos, im Norden Portugals, sitzt einer unserer langjährigsten Partnerbetriebe. Seit über 40 Jahren entstehen hier hochwertige Kleidungsstücke – mit modernster Technik, viel Know-how und dem festen Willen, Mode besser zu machen.</p><p>Wo Hightech auf Handwerk trifft, entsteht eine besondere Mischung: Dieser Betrieb verbindet automatisierte Prozesse und Industrie-4.0-Technologie mit familiärem Miteinander. In der Näherei arbeiten 91 Frauen und 12 Männer – viele von ihnen seit vielen Jahren im Team. Hier kennt man sich, schätzt sich – und das sieht man jedem fertigen Stück an.</p><h3><strong>Was diesen Partner besonders macht</strong></h3><p>Der Betrieb begleitet die komplette Textilfertigung unter einem Dach: von der ersten Designidee über Zuschnitt, Nähen, Färben und Finish bis zur Endkontrolle. Dabei werden sowohl Maschen- als auch Webstoffe verarbeitet – zuverlässig, flexibel und mit höchstem Anspruch an Qualität und Verantwortung.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "hb_text_with_image_ttwi6x": {
+      "type": "hb-text-with-image",
+      "disabled": true,
+      "name": "HB Text With Image",
+      "settings": {
+        "title": "",
+        "description": "<p><strong>Standort:</strong> Portugal<br/><strong>Mitarbeiter*innen: </strong>400<br/><strong>Gründungsjahr:</strong> 1981<br/><strong>Produkte:</strong> Musselin & Leinen<br/><strong>Letzter Besuch unseres Teams:</strong> 2024</p><p><strong>Ein moderner Textilpartner mit Weitblick – aus Nordportugal</strong></p><p>In Braga und Barcelos, im Norden Portugals, sitzt einer unserer erfahrensten Fertigungspartner. Seit 1981 entstehen hier Kleidungsstücke mit höchstem Qualitätsanspruch – gefertigt mit modernster Technik, unter fairen Arbeitsbedingungen und mit einem klaren Fokus auf Nachhaltigkeit.</p><p><strong>Was macht diesen Partner besonders?</strong></p><p>Der Betrieb ist ein vertikal integriertes Textilunternehmen mit sechs Standorten und über 400 Mitarbeitenden. In der Näherei arbeiten 91 Frauen und 12 Männer – viele davon seit Jahren im Unternehmen. Produziert wird in familiärer Atmosphäre, gestützt von moderner Industrie-4.0-Technologie und automatisierten Nähsystemen.</p><p>Begleitet wird der gesamte Entwicklungsprozess: von der ersten Designidee über Zuschnitt, Nähen,<br/>Färben und Finish bis zur Endkontrolle. Dabei werden sowohl Maschen- als auch<br/>Webstoffe verarbeitet – flexibel, zuverlässig und immer mit Blick auf höchste Standards.</p><p><strong>Nachhaltigkeit in der Praxis</strong></p><p>Der Betrieb geht in vielen Bereichen weit über gesetzliche Anforderungen hinaus. Er ist <strong>GOTS-, OEKO-TEX®, OCS-, GRS-, BCI-, BSCI-</strong> und <strong>HIGG FEM-zertifiziert</strong> und setzt folgende Maßnahmen um:</p><p><strong>Energieeffizienz:</strong> Umstieg auf LED-Beleuchtung, Solaranlagen und stromsparende Maschinen.</p><p><strong>Ressourcenschonung:</strong> Ersatz von Gas- durch Elektroboiler, Umstieg auf E-Fahrzeuge.</p><p><strong>Abfallvermeidung:</strong> Strikte Mülltrennung, Recycling von Textilien, plastikfreie Produktion bis 2025 als Ziel.</p><p><strong>Digitale Prozesse:</strong> Einführung papierfreier Dokumentation durch Softwarelösungen.</p><p><strong>Materialwahl:</strong> Verwendung von recycelten,<br/>FSC-zertifizierten und PVC-freien Verpackungen.</p><p><strong>Gemeinschaft & Umwelt:</strong> Baumpflanzaktionen, Clean-Up-Days und lokale Sponsoring-Initiativen.</p><p> </p><p><strong>Was dort gefertigt wird</strong></p><p>Für Nordlicht werden dort Kleidungsstücke aus Jersey und gewebten Stoffen gefertigt – darunter Shirts, Hosen, Blusen, Leggings, Activewear, Nachtwäsche und mehr. Verarbeitet werden hochwertige Stoffe wie <strong>Musselin, Flanell, Cord, Jersey oder Interlock</strong> – auf Wunsch mit <strong>GOTS-Zertifikat</strong>. Jede Bestellung wird sorgfältig geprüft und umweltfreundlich verpackt.</p><p><strong>Warum wir zusammenarbeiten</strong></p><p>Was diesen Partner für uns besonders macht, ist die Kombination aus technologischem Fortschritt, Erfahrung und Haltung. Hier wird Qualität mit Verantwortung verbunden – gegenüber Mensch, Umwelt und Gemeinschaft. Genau das ist uns wichtig: eine faire, zukunftsfähige Textilproduktion, auf die wir uns verlassen können.</p>"
+      }
+    },
+    "hb_text_with_image_HJNxwC": {
+      "type": "hb-text-with-image",
+      "disabled": true,
+      "name": "HB Text With Image",
+      "settings": {
+        "image": "shopify://shop_images/1600x1600_8.png",
+        "title": "",
+        "description": "<p><strong>Standort:</strong> Portugal<br/><strong>Mitarbeiter*innen: </strong>400<br/><strong>Gründungsjahr:</strong> 1981<br/><strong>Produkte:</strong> Musselin & Leinen<br/><strong>Letzter Besuch unseres Teams:</strong> 2024</p><p><strong>Ein moderner Textilpartner mit Weitblick – aus Nordportugal</strong></p><p>In Braga und Barcelos, im Norden Portugals, sitzt einer unserer erfahrensten Fertigungspartner. Seit 1981 entstehen hier Kleidungsstücke mit höchstem Qualitätsanspruch – gefertigt mit modernster Technik, unter fairen Arbeitsbedingungen und mit einem klaren Fokus auf Nachhaltigkeit.</p><p><strong>Was macht diesen Partner besonders?</strong></p><p>Der Betrieb ist ein vertikal integriertes Textilunternehmen mit sechs Standorten und über 400 Mitarbeitenden. In der Näherei arbeiten 91 Frauen und 12 Männer – viele davon seit Jahren im Unternehmen. Produziert wird in familiärer Atmosphäre, gestützt von moderner Industrie-4.0-Technologie und automatisierten Nähsystemen.</p><p>Begleitet wird der gesamte Entwicklungsprozess: von der ersten Designidee über Zuschnitt, Nähen,<br/>Färben und Finish bis zur Endkontrolle. Dabei werden sowohl Maschen- als auch<br/>Webstoffe verarbeitet – flexibel, zuverlässig und immer mit Blick auf höchste Standards.</p><p><strong>Nachhaltigkeit in der Praxis</strong></p><p>Der Betrieb geht in vielen Bereichen weit über gesetzliche Anforderungen hinaus. Er ist <strong>GOTS-, OEKO-TEX®, OCS-, GRS-, BCI-, BSCI-</strong> und <strong>HIGG FEM-zertifiziert</strong> und setzt folgende Maßnahmen um:</p><p><strong>Energieeffizienz:</strong> Umstieg auf LED-Beleuchtung, Solaranlagen und stromsparende Maschinen.</p><p><strong>Ressourcenschonung:</strong> Ersatz von Gas- durch Elektroboiler, Umstieg auf E-Fahrzeuge.</p><p><strong>Abfallvermeidung:</strong> Strikte Mülltrennung, Recycling von Textilien, plastikfreie Produktion bis 2025 als Ziel.</p><p><strong>Digitale Prozesse:</strong> Einführung papierfreier Dokumentation durch Softwarelösungen.</p><p><strong>Materialwahl:</strong> Verwendung von recycelten,<br/>FSC-zertifizierten und PVC-freien Verpackungen.</p><p><strong>Gemeinschaft & Umwelt:</strong> Baumpflanzaktionen, Clean-Up-Days und lokale Sponsoring-Initiativen.</p><p> </p><p><strong>Was dort gefertigt wird</strong></p><p>Für Nordlicht werden dort Kleidungsstücke aus Jersey und gewebten Stoffen gefertigt – darunter Shirts, Hosen, Blusen, Leggings, Activewear, Nachtwäsche und mehr. Verarbeitet werden hochwertige Stoffe wie <strong>Musselin, Flanell, Cord, Jersey oder Interlock</strong> – auf Wunsch mit <strong>GOTS-Zertifikat</strong>. Jede Bestellung wird sorgfältig geprüft und umweltfreundlich verpackt.</p><p><strong>Warum wir zusammenarbeiten</strong></p><p>Was diesen Partner für uns besonders macht, ist die Kombination aus technologischem Fortschritt, Erfahrung und Haltung. Hier wird Qualität mit Verantwortung verbunden – gegenüber Mensch, Umwelt und Gemeinschaft. Genau das ist uns wichtig: eine faire, zukunftsfähige Textilproduktion, auf die wir uns verlassen können.</p>"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_kwTwgW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_15.png",
+            "caption": ""
+          }
+        },
+        "image_gP8eHr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_14.png",
+            "caption": ""
+          }
+        },
+        "image_tV3GAW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp-Image-2022-04-28-at-12.06.50-PM-1024x768.webp",
+            "caption": ""
+          }
+        },
+        "image_xVtAcQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_23.png",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_12.png",
+            "caption": ""
+          }
+        },
+        "image_469X9T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp-Image-2022-04-28-at-12.11.26-PM-1-768x1024.webp",
+            "caption": ""
+          }
+        },
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_13.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_kwTwgW",
+        "image_gP8eHr",
+        "image_tV3GAW",
+        "image_xVtAcQ",
+        "image_7zegTh",
+        "image_469X9T",
+        "image_bcGPU3"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BJPiJn": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>Nachhaltigkeit – kein Versprechen, sondern Praxis</strong></h2><p>Dieser Partnerbetrieb lebt Nachhaltigkeit ganzheitlich – und geht in vielen Bereichen weit über gesetzliche Anforderungen hinaus:</p><ul><li><strong>Zertifizierungen:</strong> GOTS, OEKO-TEX®, OCS, GRS, BCI, BSCI, HIGG FEM</li><li><strong>Energieeffizienz:</strong> LED-Beleuchtung, Solaranlagen, moderne stromsparende Maschinen</li><li><strong>Ressourcenschonung:</strong> Umstieg auf Elektroboiler, E-Fahrzeuge in der Logistik</li><li><strong>Abfallvermeidung:</strong> Textilrecycling, strikte Mülltrennung, plastikfreie Produktion bis 2025 als Ziel</li><li><strong>Digitale Prozesse:</strong> Papierfreie Fertigung dank intelligenter Softwarelösungen</li><li><strong>Engagement:</strong> Baumpflanzaktionen, Clean-Up-Days, lokale Projekte und Sponsoring</li></ul><h3><strong>Was dort für Nordlicht entsteht</strong></h3><p>Für Nordlicht werden dort Kleidungsstücke aus gewebten Stoffen gefertigt – darunter Blusen, Hosen, Shorts, Kleider, Röcke, Tops und Longsleeves. Besonders beliebt: unser weicher Musselin und robuster Leinen. Jede Bestellung wird sorgfältig geprüft und umweltfreundlich verpackt.</p><h3><strong>Warum wir diesen Partner gewählt haben</strong></h3><p>Weil wir hier alles finden, was wir suchen: Präzision, Fortschritt – und Haltung. In diesem Betrieb wird Mode mit Substanz gemacht – verantwortungsvoll, zukunftsfähig und mit einem echten Gespür für Materialien. Gemeinsam arbeiten wir an einer Vision: Kleidung, die fair entsteht, gut aussieht – und lange begleitet.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_new_q6UwRb": {
+      "type": "video-new",
+      "name": "Advanced Section Video",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Conceição",
+        "description_text": "Conceição arbeitet seit 45 Jahren in der Textilbranche, davon 8 Jahre bei unserem Partner in Portugal. Dort sorgt sie dafür, dass alles wie am Schnürchen läuft. Als Teamleiterin organisiert sie die Arbeit, unterstützt ihr Team und achtet darauf, dass die Kleidung in perfekter Qualität bei euch ankommt. Ihre größte Freude? Wenn ihr zufrieden seid!",
+        "button_link": "https://nordlichtstore.com/pages/meet-the-makers",
+        "button_text": "MEET THE MAKERS",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#f7f6f1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#425f49",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/8a837d5f576d42aaa3e7a9df42f21a89.mp4",
+        "image": "shopify://shop_images/Screenshot_2024-12-16_164249.png",
+        "disable_left_on_mobile": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "hb_text_with_image_ttwi6x",
+    "hb_text_with_image_HJNxwC",
+    "gallery_X7iMab",
+    "rich_text_BJPiJn",
+    "video_new_q6UwRb"
+  ]
+}

@@ -1,0 +1,163 @@
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: {{section.settings.text_color -}};
+    background: {{section.settings.background -}};
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+<div class="{% unless section.settings.include_horizontal_margins %}container{% endunless %}">
+  {%- for block in section.blocks -%}
+    {%- render block -%}
+  {%- endfor -%}
+</div>
+
+{% schema %}
+{
+  "name": "Apps",
+  "class": "shopify-section--apps",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Appearance"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text"
+    },
+    {
+      "type": "checkbox",
+      "id": "include_horizontal_margins",
+      "label": "Full-width",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Apps"
+    }
+  ]
+}
+{% endschema %}

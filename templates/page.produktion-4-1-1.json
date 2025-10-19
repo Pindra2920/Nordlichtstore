@@ -1,0 +1,69 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_19.png",
+        "subheading": "Produktionspartner",
+        "title": "Print",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Türkei<br/><strong>Mitarbeitende:</strong> Über 100<br/><strong>Gründung:</strong> 1997<br/><strong>Produkte:</strong> Premium-Wovenwear für Damen, Herren</p><h2>Ein Blick hinter die Kulissen</h2><p>Seit 1997 entstehen in diesem familiengeführten Betrieb hochwertige gewebte Kleidungsstücke – mit technischem Know-how, modernen Produktionsverfahren und einer klaren Haltung: Mode soll nicht nur gut aussehen, sondern auch unter fairen Bedingungen entstehen.</p><p>Mit über 100 Mitarbeitenden – der Großteil davon Frauen – wird hier mit Präzision und Verantwortung produziert. Im Fokus: <strong>Premium-Wovenwear und anspruchsvolle Styles mit Liebe zum Detail</strong>, darunter auch aufwendige Schnitte und <strong>tailorierte Silhouetten</strong>, die ein besonderes Maß an Handwerk und Genauigkeit erfordern. Gefertigt wird im Cut-Sew-Trim-Verfahren, unterstützt durch digitale Modellierung und effiziente Prozesssteuerung.</p><p>Was den Betrieb besonders macht: Arbeit bedeutet hier mehr als nur Produktion. Durch gewählte Vertreter:innen, Weiterbildungen und klare Standards entstehen Beteiligung, Perspektiven und Mitgestaltung.<br/></p><h2>Nachhaltigkeit, die mitgedacht wird – in jedem Schritt</h2><p>Der gesamte Betrieb ist auf Ressourcenschonung und Umweltverantwortung ausgerichtet – von der Stoffauswahl bis zur Energieversorgung:<br/></p><ul><li>Bio-Baumwolle, Zellulosefasern</li><li>GOTS, BSCI</li><li>Sorgfältig ausgewählte Partner entlang der gesamten Produktion</li></ul><h2>Faire Arbeitsbedingungen & soziale Innovation</h2><p>Dieser Partner ist Mitglied der Fair Wear Foundation und setzt neue Standards in Sachen Gleichstellung und Mitbestimmung: Kollektiv finanzierte faire Löhne – direkt an die Mitarbeitenden ausgezahlt.</p><h3>Technologischer Fortschritt mit Verantwortung</h3><p>Das firmeneigene MIST-System bringt Digitalisierung auf ein neues Niveau:<br/><br/>Mit RFID-Technologie, Echtzeitanalyse und voll integrierter Produktionsüberwachung wird Effizienz, Qualität und Transparenz gewährleistet – ohne menschliche Überlastung.</p><h3>Warum wir diesen Partner gewählt haben</h3><p>Dieser Betrieb vereint alles, was uns wichtig ist: faire Bedingungen, smarte Prozesse und ein echtes Gespür für komplexe Designs. Besonders bei <strong>tailorierten Schnitten und detailreichen Styles</strong> zeigt sich die handwerkliche Stärke – präzise, hochwertig und zuverlässig umgesetzt.</p><p><strong>Gleichzeitig stoßen wir in Portugal bei besonders aufwendigen Styles preislich an Grenzen</strong>, da wir bezahlbare Preise für unsere Kunden anbieten möchten. Deshalb lassen wir vereinzelt aufwendigere Designs in einem Partnerbetrieb in der Türkei fertigen – unter ebenso hohen sozialen und ökologischen Standards.</p><p>So bleiben wir unserem Anspruch treu: verantwortungsvoll produzierte Kleidung aus Europa, die hochwertig verarbeitet und bezahlbar bleibt.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd"
+  ]
+}

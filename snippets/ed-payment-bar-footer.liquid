@@ -1,0 +1,58 @@
+<div class="footer-payemnt-bar payment-methods-list payment-methods-list--auto">
+    {% if section.settings.show_paypal %}
+        {% render 'icon' with 'paypal' %}
+    {% endif %}
+    {% if section.settings.show_visa %}
+        {% render 'icon' with 'visa' %}
+    {% endif %}
+    {% if section.settings.show_amazone %}
+        {% render 'icon' with 'amazone' %}
+    {% endif %}
+  
+   {% if section.settings.show_klarna %}
+        {% render 'icon' with 'klarna' %}
+    {% endif %}
+   {% if section.settings.show_google_pay %}
+        {% render 'icon' with 'google_pay' %}
+    {% endif %}
+    {% if section.settings.show_master %}
+        {% render 'icon' with 'master' %}
+    {% endif %}
+    {% if section.settings.show_Maestro %}
+       {% render 'icon' with 'maestro' %}
+    {% endif %}
+    {% if section.settings.show_apple_pay %}
+        {% render 'icon' with 'apple_pay' %}
+    {% endif %}
+  
+    {% if section.settings.show_amex %}
+        {{ 'american_express' | payment_type_svg_tag }}
+    {% endif %}
+   
+  
+    {% if section.settings.show_klarna-pay-later %}
+        {{ 'klarna-pay-later' | payment_type_svg_tag }}
+    {% endif %}
+    {% if section.settings.show_sofort %}
+        {{ 'sofort' | payment_type_svg_tag }}
+    {% endif %}
+    {% if section.settings.show_bitcoin %}
+        {{ 'bitcoin' | payment_type_svg_tag }}
+    {% endif %}
+    {% if section.settings.show_shopify_pay %}
+        {{ 'shopify_pay' | payment_type_svg_tag }}
+    {% endif %}
+</div>
+
+<style>
+
+    .footer-payemnt-bar.payment-methods-list svg {
+    {% if section.settings.payment_style == 'grayscale' %}
+        filter: grayscale(1) !important;
+    {% elsif section.settings.payment_style == 'colorful' %}
+        filter: none !important;
+    {% endif %}
+
+    }
+
+</style>

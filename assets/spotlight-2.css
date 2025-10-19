@@ -1,0 +1,257 @@
+
+  .spotlight-custom-col span.for-design-sold-out-badge-unique {
+    color: #000;
+}
+  
+  .spotlight-custom-col .title-wrap-upsell-unique {
+    color: #000;
+}
+  .spotlight-custom-col .product-item-unique.slide-unique {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+  .spotlight-custom-col .product-grid-unique {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+  }
+  .spotlight-custom-col .product-item-unique {
+    border: 1px solid #ddd;
+    overflow: hidden;
+    width: calc(100% - 20px); 
+    padding: 16px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+  }
+  .spotlight-custom-col .product-form-unique select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    color: #000;
+}
+  .spotlight-custom-col form.add-to-cart-form-unique {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+  .spotlight-custom-col .product-image-unique img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  .spotlight-custom-col .product-info-unique {
+    padding: 10px 0;
+  }
+  .spotlight-custom-col .product-info-unique h2 {
+    font-size: 1.2em;
+    margin: 0 0 10px;
+    font-weight: 600;
+  }
+  .spotlight-custom-col .price-unique {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  .spotlight-custom-col .product-form-unique {
+    margin-top: 10px;
+  }
+  .spotlight-custom-col .product-form-unique label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  .spotlight-custom-col .product-form-unique select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+  }
+  .spotlight-custom-col .product-form-unique input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 1em;
+  }
+  .spotlight-custom-col .product-form-unique button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  .spotlight-custom-col .product-form-unique button:hover {
+    background-color: #0056b3;
+  }
+.spotight-2-outer-custom {
+  grid-column:span 2;
+}
+
+
+
+
+
+.spotight-2-outer-custom {
+    position: relative;
+}
+.spotight-2-outer-custom .spotlight-container>a {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    display: flex;
+    /* width: 132px; */
+    padding-inline: 19px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 23px;
+    text-transform: uppercase;
+    border-radius: 3px;
+}
+.spotight-2-outer-custom .spotlight-custom-col.slider-container-unique {
+    max-width: 304px;
+    margin: auto 0px auto auto;
+}
+.spotight-2-outer-custom section.spotlight-container {
+    height: 100%;
+    border-radius: 3px;
+    background: #fff;
+}
+.spotight-2-outer-custom .spotlight-products {
+    height: 100%;
+    align-content: center;
+    min-height: 639px;
+    background-position: center;
+}
+.spotight-2-outer-custom .spotlight-custom-col .spotlight-custom-col.product-item-unique {
+    padding: 8px;
+    background: #fff;
+    border: none;
+    margin-block: 16px;
+    border-radius: 3px;
+}
+.spotight-2-outer-custom .spotlight-custom-col.product-image-unique.left-part-custom-unique img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+.spotight-2-outer-custom .spotlight-custom-col .product-item-unique.slide-unique {
+    gap: 16px;
+}
+.spotight-2-outer-custom .spotlight-custom-col form.add-to-cart-form-unique .spotlight-custom-col.custom-select-atc-unique>label {
+    display: none;
+}
+.spotight-2-outer-custom .spotlight-custom-col.product-info-unique {
+    padding: 0;
+}
+.spotight-2-outer-custom .spotlight-custom-col .product-form-unique select {
+    width: 100%;
+    padding: 1px 4px;
+    margin: 0;
+    border-radius: 4px;
+    border: 1px solid #E6E6E6;
+    color: #1E3429;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+}
+.spotight-2-outer-custom .spotlight-custom-col form.add-to-cart-form-unique {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    justify-content: end;
+    margin-top: 4px;
+}
+.spotight-2-outer-custom .spotlight-custom-col .product-info-unique h2 {
+    overflow: hidden;
+    color: #1e3429;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 16px;
+  text-transform:uppercase;
+    white-space: wrap;
+    -webkit-line-clamp: 1;
+}
+.spotight-2-outer-custom .spotlight-custom-col form.add-to-cart-form-unique .spotlight-custom-col.custom-flex-scroll-button-unique button {
+    background: transparent;
+    padding: 0;
+}
+.spotight-2-outer-custom .spotlight-custom-col .product-form-unique {
+    margin-top: 4px;
+}
+.spotight-2-outer-custom .spotlight-products {
+    background-size: cover;
+}
+.spotight-2-outer-custom .spotlight-custom-col form.add-to-cart-form-unique .spotlight-custom-col.custom-select-atc-unique {
+    width: 100%;
+}
+.spotlight-custom-col.product-info-unique {
+    width: calc(100% - 96px);
+}
+
+
+@media (max-width: 740px) {
+    .spotight-2-outer-custom .spotlight-container>a {
+        display: none;
+    }
+    .spotight-2-outer-custom .spotlight-custom-col.slider-container-unique {
+        margin: auto auto 16px auto;
+    }
+    .spotight-2-outer-custom .spotlight-products {
+        align-content: flex-end;
+    }
+    .spotight-2-outer-custom .spotlight-custom-col .product-item-unique.slide-unique {
+        width: 100%;
+    }
+    .spotight-2-outer-custom .spotlight-container>a {
+        padding-inline: 10px;
+        width: auto;
+    }
+    .spotight-2-outer-custom .spotlight-custom-col.slider-container-unique {
+        max-width: calc(100% - 32px);
+    }
+    .spotight-2-outer-custom .spotlight-custom-col.product-info-unique {
+        width: calc(100% - 96px);
+    }
+}
+
+
+
+.spotight-2-outer-custom {
+    grid-column: span 2;
+    max-width: 100% !important;
+    min-width: 100% !important;
+    overflow: hidden !important;
+    width: 100% !important;
+}
+.product-facet__main.anchor {
+  overflow:hidden !important;
+}
+
+
+
+
+
+
+
+

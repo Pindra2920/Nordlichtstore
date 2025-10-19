@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-not-found",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "collection_list_fi4abE": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_CMiVce": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller",
+            "subheading": "",
+            "title": "Bestseller",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_BRd8T3": {
+          "type": "collection",
+          "settings": {
+            "collection": "neuheiten",
+            "subheading": "",
+            "title": "Neuheiten",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_3LtwbX": {
+          "type": "collection",
+          "settings": {
+            "collection": "kleidung",
+            "image": "shopify://shop_images/Musselin_Bluse_Natur.jpg",
+            "subheading": "",
+            "title": "Bekleidung",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_CMiVce",
+        "collection_BRd8T3",
+        "collection_3LtwbX"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": false,
+        "layout": "grid",
+        "subheading": "entdecken",
+        "title": "Eure Bestseller",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_list_fi4abE"
+  ]
+}

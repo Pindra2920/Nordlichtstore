@@ -1,0 +1,61 @@
+.shopify-section--slideshow h3.heading.heading--large {
+    font-size: 72px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 80px;
+    margin-bottom: 0px;
+      font-family: 'Clash Display medium';
+}
+.shopify-section--slideshow h2.heading.heading--small {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    margin-bottom: 75px;
+    text-transform: unset;
+    margin-block: 30px;
+}
+.shopify-section--slideshow .custom-button-wrapper a {
+    /* display: flex; */
+    min-width: 260px;
+    /* height: 50px; */
+    padding: 9px 32px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px!important;
+    /* font-style: normal; */
+    /* font-weight: 500; */
+    line-height: 28px;
+    text-transform: uppercase;
+    letter-spacing: normal;
+    border-radius: 3px;
+}
+@media (min-width: 768px) {
+  .shopify-section--tab-section-hp .tabs-container .tabs-content {
+      transform: translateY(20px);
+  }
+}
+@media (max-width: 767px) {
+  .shopify-section--slideshow h3.heading.heading--large {
+      font-size: 36px;
+      line-height: 44px;
+  }
+  .shopify-section--slideshow h2.heading.heading--small {
+      font-size: 14px;
+      /* margin-bottom: 37px; */
+  }
+  .shopify-section--slideshow .custom-button-wrapper a {
+      min-width: 184px;
+      font-size: 14px !important;
+  }
+  .shopify-section--slideshow .content-box--medium {
+      margin-inline: 0;
+      /* text-align: left; */
+  }
+}
+
+
+
+
+
+

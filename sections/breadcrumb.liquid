@@ -1,0 +1,207 @@
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: {{section.settings.text_color -}};
+    background: {{section.settings.background -}};
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+  }
+  .shopify-section--breadcrumb .breadcrumb {
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+{%- liquid
+  assign selected_menu = section.settings.selected_menu
+  assign home_image = section.settings.home_image
+-%}
+
+{%- unless template == 'index' or template == 'cart' -%}
+  {%- if request.page_type == 'product' -%}
+    {%- style -%}
+      {% if show_breadcrumb == false %}
+          .shopify-section--breadcrumb {
+          display: none;
+      }
+      {%- endif -%}
+
+       .shopify-section--breadcrumb .breadcrumb {
+         align-items: flex-end;
+         color: rgb({{section.settings.text_color.rgb -}});
+         display: flex;
+         font-size: 13px;
+         gap: 10px;
+         line-height: 1;
+       }
+
+       .shopify-section--breadcrumb .breadcrumb span:last-child {
+         white-space: nowrap;
+         overflow: hidden;
+         text-overflow: ellipsis;
+       }
+    {%- endstyle -%}
+    {%- liquid
+      for collection in product.collections
+        for link in selected_menu.links
+          if link.title == collection.title
+            assign path_1 = link.title
+            assign path_1_url = link.url
+          endif
+        endfor
+      endfor
+    -%}
+
+    <nav
+      class="breadcrumb container text--xsmall text--subdued "
+      role="navigation"
+      aria-label="breadcrumbs"
+    >
+      {%- if path_1 -%}
+        <span aria-hidden="true">›</span>
+        <a href="{{ path_1_url }}">{{ path_1 }}</a>
+      {%- endif -%}
+      <span aria-hidden="true">›</span>
+      {{ product.title }}
+    </nav>
+  {%- endif -%}
+{%- endunless -%}
+{% schema %}
+{
+  "name": "Breadcrumb",
+  "class": "shopify-section--breadcrumb",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -50,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -50,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 26
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 26
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -25,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -25,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 26
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 26
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    },
+    {
+      "type": "link_list",
+      "id": "selected_menu",
+      "label": "Breadcrumb Menu"
+    },
+    {
+      "type": "header",
+      "content": "Appearance"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,148 @@
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: rgb(var(--text-color));
+    background: rgb(var(--section-background));
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+<section class="">
+  <div class="section__color-wrapper">
+    <div class="empty-state">
+      <span class="empty-state__background-text">404</span>
+
+      <div class="text-container">
+        <h3 class="heading h3">{{ '404.general.title' | t }}</h3>
+        <p>{{ '404.general.description' | t }}</p>
+
+        <div class="button-wrapper">
+          <a href="{{ routes.root_url }}" class="button button--primary">{{ '404.general.back_to_home' | t }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "404",
+  "class": "shopify-section--404",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    }
+  ]
+}
+{% endschema %}

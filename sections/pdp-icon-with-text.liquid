@@ -1,0 +1,382 @@
+<link rel="stylesheet" href="{{ 'homepage_text_with_icon.css' | asset_url }}">
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: rgb(var(--text-color));
+    background: rgb(var(--section-background));
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+<style>
+  #shopify-section-{{ section.id }} {
+    {%- if section.settings.background == 'rgba(0,0,0,0)' -%}
+      {%- assign section_background = settings.background -%}
+    {%- else -%}
+      {%- assign section_background = section.settings.background -%}
+    {%- endif -%}
+
+    {%- if section.settings.text_color == 'rgba(0,0,0,0)' -%}
+      {%- assign heading_color = settings.heading_color -%}
+      {%- assign text_color = settings.text_color -%}
+    {%- else -%}
+      {%- assign heading_color = section.settings.text_color -%}
+      {%- assign text_color = section.settings.text_color -%}
+    {%- endif -%}
+
+    --heading-color: {{ heading_color.red }}, {{ heading_color.green }}, {{ heading_color.blue }};
+    --text-color: {{ text_color.red }}, {{ text_color.green }}, {{ text_color.blue }};
+    --section-background: {{ section_background.red }}, {{ section_background.green }}, {{ section_background.blue }};
+    --vertical-breather: 40px;
+  }
+</style>
+
+<section class="custom-ed-text-with-icon ed_section">
+  <div class="section__color-wrapper">
+    <div class="container">
+      <div class="text-with-icons">
+        <div class="text-with-icons__list">
+          <!-- Static Block 1 -->
+          <div triggerdata=".trigger-cl1" id="block-{{ section.id }}-1" class="active custom-text-with-icons__item">
+            <div class="text-with-icons__icon-wrapper">
+              <img
+                class="text-with-icons__custom-icon"
+                src="
+                  {% if product.metafields.custom.shop_benefits_icon_1 != blank %}
+                    {{ product.metafields.custom.shop_benefits_icon_1 | img_url: '100x100' }}
+                  {% else %}
+                    {{ section.settings.icon_1 | img_url: '100x100' }}
+                  {% endif %}
+                "
+                alt="Icon 1"
+                style="max-width: {{ section.settings.icon_1_width }}px;"
+                width="{{ section.settings.icon_1_width }}"
+                height="50"
+              >
+            </div>
+            <div class="text-with-icons__content-wrapper">
+              <p class="heading heading--small">
+                {% if product.metafields.custom.shop_benefits_headline_1 != blank %}
+                  {{ product.metafields.custom.shop_benefits_headline_1 | escape }}
+                {% else %}
+                  {{ section.settings.title_1 | escape }}
+                {% endif %}
+              </p>
+              <div class="content-main-custom-sec-desktop">
+                {% if product.metafields.custom.shop_benefits_text_1 != blank %}
+                  {{ product.metafields.custom.shop_benefits_text_1 }}
+                {% else %}
+                  {{ section.settings.content_1 }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+          <!-- Static Block 2 -->
+          <div triggerdata=".trigger-cl2" id="block-{{ section.id }}-2" class="custom-text-with-icons__item">
+            <div class="text-with-icons__icon-wrapper">
+              <img
+                class="text-with-icons__custom-icon"
+                src="
+                  {% if product.metafields.custom.shop_benefits_icon_2 != blank %}
+                    {{ product.metafields.custom.shop_benefits_icon_2 | img_url: '100x100' }}
+                  {% else %}
+                    {{ section.settings.icon_2 | img_url: '100x100' }}
+                  {% endif %}
+                "
+                alt="Icon 2"
+                style="max-width: {{ section.settings.icon_2_width }}px;"
+                width="{{ section.settings.icon_2_width }}"
+                height="50"
+              >
+            </div>
+            <div class="text-with-icons__content-wrapper">
+              <p class="heading heading--small">
+                {% if product.metafields.custom.shop_benefits_headline_2 != blank %}
+                  {{ product.metafields.custom.shop_benefits_headline_2 | escape }}
+                {% else %}
+                  {{ section.settings.title_2 | escape }}
+                {% endif %}
+              </p>
+              <div class="content-main-custom-sec-desktop">
+                {% if product.metafields.custom.shop_benefits_text_2 != blank %}
+                  {{ product.metafields.custom.shop_benefits_text_2 }}
+                {% else %}
+                  {{ section.settings.content_2 }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+          <!-- Static Block 3 -->
+          <div triggerdata=".trigger-cl3" id="block-{{ section.id }}-3" class="custom-text-with-icons__item">
+            <div class="text-with-icons__icon-wrapper">
+              <img
+                class="text-with-icons__custom-icon"
+                src="
+                  {% if product.metafields.custom.shop_benefits_icon_3 != blank %}
+                    {{ product.metafields.custom.shop_benefits_icon_3 | img_url: '100x100' }}
+                  {% else %}
+                    {{ section.settings.icon_3 | img_url: '100x100' }}
+                  {% endif %}
+                "
+                alt="Icon 3"
+                style="max-width: {{ section.settings.icon_3_width }}px;"
+                width="{{ section.settings.icon_3_width }}"
+                height="50"
+              >
+            </div>
+            <div class="text-with-icons__content-wrapper">
+              <p class="heading heading--small">
+                {% if product.metafields.custom.shop_benefits_headline_3 != blank %}
+                  {{ product.metafields.custom.shop_benefits_headline_3 | escape }}
+                {% else %}
+                  {{ section.settings.title_3 | escape }}
+                {% endif %}
+              </p>
+              <div class="content-main-custom-sec-desktop">
+                {% if product.metafields.custom.shop_benefits_text_3 != blank %}
+                  {{ product.metafields.custom.shop_benefits_text_3 }}
+                {% else %}
+                  {{ section.settings.content_3 }}
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile only blocks -->
+        <div class="mobile-only-block-custom">
+          <div class="trigger-cl1 content-main-custom-sec active">
+            {% if product.metafields.custom.shop_benefits_text_1 != blank %}
+              {{ product.metafields.custom.shop_benefits_text_1 }}
+            {% else %}
+              {{ section.settings.content_1 }}
+            {% endif %}
+          </div>
+          <div class="trigger-cl2 content-main-custom-sec">
+            {% if product.metafields.custom.shop_benefits_text_2 != blank %}
+              {{ product.metafields.custom.shop_benefits_text_2 }}
+            {% else %}
+              {{ section.settings.content_2 }}
+            {% endif %}
+          </div>
+          <div class="trigger-cl3 content-main-custom-sec">
+            {% if product.metafields.custom.shop_benefits_text_3 != blank %}
+              {{ product.metafields.custom.shop_benefits_text_3 }}
+            {% else %}
+              {{ section.settings.content_3 }}
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  $(document).ready(function () {
+    $('.custom-text-with-icons__item').click(function () {
+      $('.custom-text-with-icons__item').removeClass('active');
+      $(this).addClass('active');
+      $('.content-main-custom-sec').removeClass('active');
+      var datatrigger = $(this).attr('triggerdata');
+      $(datatrigger).addClass('active');
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Text with icons pdp",
+  "class": "shopify-section--text-with-icons hp-custom-icon",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "icon_1",
+      "label": "Icon 1"
+    },
+    {
+      "type": "text",
+      "id": "title_1",
+      "label": "Title 1",
+      "default": "Product 1"
+    },
+    {
+      "type": "richtext",
+      "id": "content_1",
+      "label": "Content 1",
+      "default": "<p>Description of Product 1</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_2",
+      "label": "Icon 2"
+    },
+    {
+      "type": "text",
+      "id": "title_2",
+      "label": "Title 2",
+      "default": "Product 2"
+    },
+    {
+      "type": "richtext",
+      "id": "content_2",
+      "label": "Content 2",
+      "default": "<p>Description of Product 2</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "icon_3",
+      "label": "Icon 3"
+    },
+    {
+      "type": "text",
+      "id": "title_3",
+      "label": "Title 3",
+      "default": "Product 3"
+    },
+    {
+      "type": "richtext",
+      "id": "content_3",
+      "label": "Content 3",
+      "default": "<p>Description of Product 3</p>"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "color",
+      "id": "background-image",
+      "label": "Background image"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Text with icons pdp"
+    }
+  ]
+}
+{% endschema %}

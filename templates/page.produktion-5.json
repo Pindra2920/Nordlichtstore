@@ -1,0 +1,117 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_15.png",
+        "subheading": "Produktionspartner",
+        "title": "Taschen",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Florenz, Italien<br/><strong>Produkte:</strong> Taschen & Accessoires aus Naturmaterialien<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2022</p><h2>Ein Blick hinter die Kulissen</h2><p>In einer Manufaktur in Florenz entstehen Taschen, die mehr sind als nur funktional – sie vereinen traditionelles Handwerk, feine Materialien und eine klare Haltung. Gefertigt wird in kleinen Stückzahlen, mit viel Sorgfalt, Fingerspitzengefühl und einem hohen Anspruch an Qualität.</p><p>Die Mitarbeitenden – ein eingespieltes Team aus erfahrenen Näher:innen und Zuschnittprofis – begleiten jede Tasche vom ersten Entwurf bis zum letzten Stich. Produziert wird in familiärer Atmosphäre, mit Liebe zum Detail und handwerklicher Präzision.</p><h2>Nachhaltigkeit</h2><p>Gefertigt wird aus ausgewählten Naturmaterialien – darunter robuster Baumwollcanvas oder Cord aus 100% Bio Baumwolle. Die kurzen Transportwege innerhalb Europas und die bewusste Entscheidung gegen Massenproduktion machen diesen Betrieb zu einem authentischen Partner für verantwortungsvoll gefertigte Accessoires.</p><h2>Was dort für Nordlicht entsteht</h2><p>In Florenz entstehen für Nordlicht Taschen mit klarer Formsprache und durchdachter Funktion – ob Bauchtasche, Shopper oder Accessoire. Das Design ist reduziert, die Verarbeitung hochwertig, die Materialien bewusst gewählt. Jedes Stück ist ein praktisches Alltagsprodukt mit Haltung.</p><h2>Warum wir diesen Partner gewählt haben</h2><p>Dieser Betrieb steht für ehrliches Handwerk, natürliche Materialien und eine faire Produktionsweise. Hier entstehen Produkte mit Charakter – tragbar, langlebig und verantwortungsvoll gefertigt. Genau das passt zu Nordlicht. Deshalb arbeiten wir eng zusammen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_EThQYP": {
+      "type": "gallery",
+      "blocks": {
+        "image_kefwdg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/28_5aee2dd3-fdf4-4786-a048-06808ac0d2b6.png",
+            "caption": ""
+          }
+        },
+        "image_zQegYq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/prod.png",
+            "caption": ""
+          }
+        },
+        "image_TJb7em": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/27_1159b427-440f-4069-b876-c51aeee99642.png",
+            "caption": ""
+          }
+        },
+        "image_3BQW7q": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/30_889f36a8-498f-404f-88dc-a4f44a64c4f4.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_kefwdg",
+        "image_zQegYq",
+        "image_TJb7em",
+        "image_3BQW7q"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_EThQYP"
+  ]
+}

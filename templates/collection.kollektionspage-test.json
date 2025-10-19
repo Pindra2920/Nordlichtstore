@@ -1,0 +1,282 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "e9a05958-85a6-499e-b5cc-f909a1c8bdfb": {
+      "type": "ed-story-icon-slider",
+      "blocks": {
+        "d9ed17d9-486e-40d0-98f8-c6a993751317": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/bestseller",
+            "title": "Bestseller",
+            "icon": "shopify://shop_images/image_128_9723b568-1ebf-46c4-a27d-fc0022e9bc36.png",
+            "svg_story_icon": ""
+          }
+        },
+        "13f0ea2f-f97c-435b-a28e-17ea9bebcc85": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/h-w-24",
+            "title": "Neuheiten",
+            "icon": "shopify://shop_images/ddd.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "09ed5457-c096-4913-aa91-dcb4b0e42e8b": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kleidung",
+            "title": "Kleidung",
+            "icon": "shopify://shop_images/mara_rostbraun1.jpg",
+            "svg_story_icon": ""
+          }
+        },
+        "7dcb39f1-ae5b-4e72-9ac6-330a1538ba88": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/taschen",
+            "title": "Taschen",
+            "icon": "shopify://shop_images/smilla_grau2.png",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MXwexU": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/geldbeutel",
+            "title": "Geldbeutel",
+            "icon": "shopify://shop_images/nachhaltige-mode-nordlicht12_1e4ddc1c-0bb2-496a-afe2-92d2a4bab8c4.jpg",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "d9ed17d9-486e-40d0-98f8-c6a993751317",
+        "13f0ea2f-f97c-435b-a28e-17ea9bebcc85",
+        "09ed5457-c096-4913-aa91-dcb4b0e42e8b",
+        "7dcb39f1-ae5b-4e72-9ac6-330a1538ba88",
+        "story_item_MXwexU"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": "#f5f1e0",
+        "stories_text_color": "#1e3429"
+      }
+    },
+    "collection-banner": {
+      "type": "collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_image": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "image_with_text_overlay_DBDfge": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "large",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_bb67fc52-c22a-4fca-a32b-579ae6450fec.png",
+        "subheading": "H/W24",
+        "title": "Cordgeflüster",
+        "content": "<p>Tauche ein in die herbstliche Gemütlichkeit! Inspiriert von den warmen Farben der Natur, vereint diese Linie zeitlose Cord-Designs und kuschelige Strickpullover. Perfekt für goldene Herbsttage. </p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "filter_title": "kategorie",
+        "opencat-by-default": false,
+        "burger_menu_custom": "kategorie",
+        "show_sort_by": true,
+        "products_per_page": 50,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 3,
+        "show_filters": true,
+        "show_filter_group_name": true,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "always_visible",
+        "show_model_view": true,
+        "checkfield_color": "#dab082",
+        "text_model_view": "Modelansicht",
+        "model_view_image_order": 0,
+        "promotion_position": "top",
+        "promotion_height": "small",
+        "enable-bundle-section": true,
+        "bundle-position": 13,
+        "bg_img_desktop": "shopify://shop_images/nordlicht_nachhaltige_mode69_0ff41004-6e8d-4769-ab14-358f3b4affb4.jpg",
+        "bg_img_mobile": "shopify://shop_images/nordlicht_nachhaltige_mode69_0ff41004-6e8d-4769-ab14-358f3b4affb4.jpg",
+        "list-product-spotlight-2": [
+          "rundhals-rippshirt-lica-natur",
+          "cord-latzkleid-mika-rostbraun"
+        ],
+        "spotlight-2-button-title": "JETZT ENTDECKEN",
+        "spotlight-2-link": "shopify://collections",
+        "spotlight-2-button-background": "#f5f1e0",
+        "spotlight-2-button-color": "#425f49"
+      }
+    },
+    "custom_review_section_8xDaEJ": {
+      "type": "custom-review-section",
+      "blocks": {
+        "item_dNPHfL": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_NfczdM": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_xNFijr": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_PWhKWq": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_dqaQ9h": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        },
+        "item_QVKKYN": {
+          "type": "item",
+          "settings": {
+            "review-image": "shopify://shop_images/image_127.png",
+            "title": "LINJA TROUSERS LINJA",
+            "name": "Johanna",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>",
+            "bottom-title": "🖤 Produkt wird weiter empfohlen"
+          }
+        }
+      },
+      "block_order": [
+        "item_dNPHfL",
+        "item_NfczdM",
+        "item_xNFijr",
+        "item_PWhKWq",
+        "item_dqaQ9h",
+        "item_QVKKYN"
+      ],
+      "disabled": true,
+      "settings": {
+        "mini-thumbnail-left": "shopify://shop_images/Group_2078_c551aeaf-04ac-4b61-857e-10cf9a4e98ba.svg",
+        "title-left": "Über 1500+ positive Bewertungen",
+        "content-left": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>",
+        "background": "#f5f1e0",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "homepage_text_with_icon_section_3mRYXX": {
+      "type": "Homepage_text-with-icon-section",
+      "blocks": {
+        "item_Xr6bmY": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/6_b8ef14d1-053e-4d57-9782-98b8c349185f.svg",
+            "custom_icon_width": 50,
+            "title": "Zeitloses Design",
+            "content": "<p>Hochwertige Basics aus natürlichen Materialien – zeitloses Design, das in jeder Saison und über Jahre hinweg begeistert.</p>"
+          }
+        },
+        "item_knBPGX": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/7_e8616e4b-6895-43ee-8a8f-73e5f86fac63.svg",
+            "custom_icon_width": 50,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Naturstoffe, umweltbewusste Produktion & <br/>klimaneutraler Versand – nachhaltige Mode, die aktiv zu einer besseren <br/>Zukunft beiträgt.</p>"
+          }
+        },
+        "item_hrTrK7": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/8_733dc8da-c642-4d4b-9462-36b0ec870809.svg",
+            "custom_icon_width": 50,
+            "title": "Langlebige Qualität",
+            "content": "<p>Unsere Kleidung wird hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_Xr6bmY",
+        "item_knBPGX",
+        "item_hrTrK7"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "background-image": "#607961",
+        "text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "e9a05958-85a6-499e-b5cc-f909a1c8bdfb",
+    "collection-banner",
+    "image_with_text_overlay_DBDfge",
+    "main",
+    "custom_review_section_8xDaEJ",
+    "homepage_text_with_icon_section_3mRYXX"
+  ]
+}

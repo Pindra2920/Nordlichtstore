@@ -1,0 +1,335 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#FFFFFF",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#FFFFFF",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": false,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)",
+            "show_qty_discount": false,
+            "qty_discount_title": "Menge auswählen:",
+            "qty_discount_badge_color": "",
+            "qty_discount_font_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker",
+        "buy_buttons"
+      ],
+      "settings": {
+        "show_vendor": true,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_sticky_add_to_cart": true,
+        "show_title_sticky_add_to_cart": false,
+        "show_variant_selection_sticky_add_to_cart": false,
+        "show_price_sticky_add_to_cart": false,
+        "show_share_buttons": true,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": true,
+        "enable_image_zoom_click": false,
+        "color_video_story": "#ffffff",
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#FFFFFF",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": "",
+        "enable_social_proof": true,
+        "social_proof_background": "#ffffff",
+        "social_proof_text": "#000000",
+        "social_proof_box_style": "0",
+        "ppl_social_proof": "",
+        "enable_insta_checkmark": false,
+        "text_social_proof": "Nordlicht wird von  78.000+ gerne getragen",
+        "enable_text_bold": false,
+        "enable_popular_variants": false,
+        "popular_variants_badge": "#000000",
+        "popular_variants_badge_color": "#FFFFFF",
+        "popular_variants_text": "Bestseller",
+        "enable_buy_box": true,
+        "buy_box_border_color": "",
+        "buy_box_bg_color": "",
+        "buy_box_border_radius": 3
+      }
+    },
+    "product-content": {
+      "type": "product-content",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {
+            "close_description_tab": true
+          }
+        },
+        "content_4HpKVG": {
+          "type": "content",
+          "settings": {
+            "title": "Details",
+            "content": "<p>{{ product.metafields.standars.details | metafield_tag }}<\/p>",
+            "page": ""
+          }
+        },
+        "content_nF96Yt": {
+          "type": "content",
+          "settings": {
+            "title": "Material & Pflege",
+            "content": "<p>{{ product.metafields.standard.material_pflege | metafield_tag }}<\/p>",
+            "page": ""
+          }
+        },
+        "content_WLBXkE": {
+          "type": "content",
+          "settings": {
+            "title": "Transparenz",
+            "content": "<p>{{ product.metafields.standard.transparenz | metafield_tag }}<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "description",
+        "content_4HpKVG",
+        "content_nF96Yt",
+        "content_WLBXkE"
+      ],
+      "settings": {
+        "enable_desktop_accordion": true
+      }
+    },
+    "press_xrxigK": {
+      "type": "press",
+      "blocks": {
+        "item_eabLAL": {
+          "type": "item",
+          "settings": {
+            "logo_width": 100,
+            "content": "Nordlicht wird von über 78.000+ Kund*innen mit 5 Sternen bewertet"
+          }
+        }
+      },
+      "block_order": [
+        "item_eabLAL"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background": "#f5f1e0",
+        "text_color": "#a1a1a1"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "subheading": "",
+        "title": "You may also like",
+        "recommendations_count": 4,
+        "products": [],
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_text_with_icons_gtdkya": {
+      "type": "ed-text-with-icons",
+      "blocks": {
+        "item_KPbqMy": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon_width": 50,
+            "title": "ZEITLOSES DESIGN",
+            "content": "<p>Besondere Basics aus Naturstoffen in höchster Qualität<\/p>"
+          }
+        },
+        "item_DyhiGb": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon_width": 50,
+            "title": "Customer service",
+            "content": "<p>We are available from monday to friday to answer your questions.<\/p>"
+          }
+        },
+        "item_C7b34N": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon_width": 50,
+            "title": "Secure payment",
+            "content": "<p>Your payment information is processed securely.<\/p>"
+          }
+        },
+        "item_LCFUXK": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon_width": 50,
+            "title": "Contact us",
+            "content": "<p>Need to contact us ? Just send us an e-mail at info@yourstore.com<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_KPbqMy",
+        "item_DyhiGb",
+        "item_C7b34N",
+        "item_LCFUXK"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "text_color": "#ffffff"
+      }
+    },
+    "ed_image_with_text_X4DwYY": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_DT4yX6": {
+          "type": "item",
+          "settings": {
+            "tab_label": "Item",
+            "subheading": "Subheading",
+            "title": "Kostentransparenz",
+            "content": "<p>Use image with text to give your customers insight into your brand. Select imagery and text that relates to your style and story.<\/p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_DT4yX6"
+      ],
+      "settings": {
+        "reveal_on_scroll": false,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_pRGkMA": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_TEPpmQ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_110_1.png",
+            "image_mobile": "shopify:\/\/shop_images\/image_110_1_c2479c11-e76e-4e9c-9fcc-8b479c0df98f.png",
+            "tab_label": "Item",
+            "subheading": "Subheading",
+            "title": "Nachhaltigkeit",
+            "content": "<p>Use image with text to give your customers insight into your brand. Select imagery and text that relates to your style and story.<\/p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_TEPpmQ"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_PirxwG": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_jCFiVU": {
+          "type": "look",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_128_ec43d216-74e2-4c61-b79d-4b0260135697.png",
+            "dot_type": "inverted",
+            "product_1": "",
+            "product_1_horizontal_position": 41,
+            "product_1_vertical_position": 41,
+            "product_1_horizontal_position_mobile": 30,
+            "product_1_vertical_position_mobile": 30,
+            "product_2": "",
+            "product_2_horizontal_position": 46,
+            "product_2_vertical_position": 64,
+            "product_2_horizontal_position_mobile": 50,
+            "product_2_vertical_position_mobile": 50,
+            "product_3": "",
+            "product_3_horizontal_position": 62,
+            "product_3_vertical_position": 50,
+            "product_3_horizontal_position_mobile": 70,
+            "product_3_vertical_position_mobile": 70
+          }
+        }
+      },
+      "block_order": [
+        "look_jCFiVU"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-content",
+    "press_xrxigK",
+    "product-recommendations",
+    "ed_text_with_icons_gtdkya",
+    "ed_image_with_text_X4DwYY",
+    "ed_image_with_text_pRGkMA",
+    "shop_the_look_PirxwG"
+  ]
+}

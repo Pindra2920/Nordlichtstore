@@ -1,0 +1,127 @@
+.shopify-section--announcement-bar .announcement-bar__list {
+    width: 100%;
+}
+.shopify-section--announcement-bar .announcement-bar__list *:not(.fa) {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+}
+.shopify-section--announcement-bar .announcement-bar__list .widget-wrapper.text--small {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.shopify-section--announcement-bar .announcement-bar__list .widget-wrapper.text--small > img {
+    height: auto !important;
+}
+.shopify-section--announcement-bar .announcement-bar__list i.fa.fa-star {
+    font-size: 11px;
+    margin-right: 1px;
+}
+.shopify-section--announcement-bar .announcement-bar__list i.fa.fa-star {
+    transform: translateY(-2px);
+}
+.shopify-section--announcement-bar  span.svg-custom-review-io {
+    display: flex;
+}
+.ed-additional-announcement-bar .ed-announcement-bar-list {
+    padding-top: 3px;
+    padding-bottom: 3px;
+    font-size: 15px;
+}
+
+@media (min-width: 767px) {
+announcement-bar.announcement-bar.announcement-bar--multiple {
+   
+    min-height: 32px;
+}
+.announcement-bar__list>div:first-child#text-banner-widget {
+    height: 23px;
+}
+  announcement-bar announcement-bar-item .ed-announcement-bar__message {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    line-height:1.714285713;
+}
+  .shopify-section--announcement-bar .announcement-bar__list *:not(.fa) {
+    line-height:1.714285713;
+}
+  .shopify-section--announcement-bar .widget-wrapper.text--small {
+    min-width: 270px;
+}
+  announcement-bar announcement-bar-item .ed-announcement-bar__message {
+     padding-block: 0px !important; 
+}
+  }
+
+@media (max-width: 1600px) {
+  .shopify-section--announcement-bar .announcement-bar__list {
+      padding-inline: 0;
+  }
+}
+@media (max-width: 1280px) {
+  .shopify-section--announcement-bar .announcement-bar__list *:not(.fa) {
+      font-size: 15px;
+  }
+  .shopify-section--announcement-bar .announcement-bar__list i.fa.fa-star {
+      font-size: 10px;
+  }
+}
+@media (max-width: 1024px) {
+  .shopify-section--announcement-bar .announcement-bar__list *:not(.fa) {
+      font-size: 12px;
+  }
+  .shopify-section--announcement-bar .announcement-bar__list i.fa.fa-star {
+      font-size: 8px;
+  }
+  .shopify-section--announcement-bar .announcement-bar__list .widget-wrapper.text--small>img {
+      margin-left: 0 !important;
+  }
+  announcement-bar announcement-bar-item .ed-announcement-bar__message {
+      padding-block: 0px !important;
+  }
+}
+@media (max-width: 768px) {
+  .shopify-section--announcement-bar .announcement-bar__list div#text-banner-widget {
+      padding-inline: 0 !important;
+      padding-bottom: 0 !important;
+      height: auto;
+      padding-top: 3px;
+  }
+  .shopify-section--announcement-bar announcement-bar .announcement-bar__list announcement-bar-item[hidden] {
+      flex: 0 0 100%;
+  }
+  .shopify-section--announcement-bar announcement-bar {
+      padding-inline: 0 !important;
+  }
+  .shopify-section--announcement-bar .announcement-bar__list {
+      padding-top: 0;
+  }
+  .shopify-section--announcement-bar .announcement-bar__list announcement-bar-item .announcement-bar__message {
+      padding-top: 3px !important;
+      padding-bottom: 5px !important;
+  }
+  .shopify-section--announcement-bar span.svg-custom-review-io {
+      display: flex;
+      height: 17px;
+      width: 17px;
+  }
+  .ed-additional-announcement-bar .ed-announcement-bar-list .ed-announcement-bar-item p, .ed-additional-announcement-bar .ed-announcement-bar-list .ed-announcement-bar-item a {
+      font-size: 12px;
+  }
+  .ed-additional-announcement-bar .ed-announcement-bar-list {
+      font-size: 12px;
+  }
+}
+
+
+span.custom-pad-review-w {
+    margin-left: 2p;
+    margin-left: 5px;
+}
+
+announcement-bar.announcement-bar.announcement-bar--multiple {
+    padding-block: 0;
+}
+

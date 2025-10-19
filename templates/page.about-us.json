@@ -1,0 +1,246 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hb-about-banner": {
+      "type": "hb-about-banner",
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "image": "shopify://shop_images/Shopify_2000x980_Page_Header_1500_x_600_px.png",
+        "image_mobile": "shopify://shop_images/Shopify_2000x980_Page_Header_2.png",
+        "title": "Über Uns",
+        "content": "NORDLICHT steht für besondere Basics aus hochwertigen Naturstoffen. Für Kleidung, die sich einfach besser anfühlt."
+      }
+    },
+    "rich_text_mDW6N8": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "nachhaltig & Fair",
+        "title": "Unsere Mission",
+        "content": "<p>Unsere Kleidung wird zertifiziert nachhaltig und fair in Portugal hergestellt. Natürliche Materialien und Designs werden dabei sorgsam ausgewählt, um höchsten Ansprüchen gerecht zu werden. Das Resultat? Eine bewusste Wahl für dich und die Umwelt. </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "hb-text-with-image": {
+      "type": "hb-text-with-image",
+      "blocks": {
+        "content_block_kYCRCn": {
+          "type": "content_block",
+          "settings": {
+            "content_image": "shopify://shop_images/icon-leave.svg",
+            "content_title": "Gut für die Umwelt",
+            "content_para": "<p>Wir sind zertifiziert nachhaltig und stehen für natürliche Materialien & GOTS zertifizierte Produkte.</p>"
+          }
+        },
+        "content_block_dEHPTG": {
+          "type": "content_block",
+          "settings": {
+            "content_image": "shopify://shop_images/icon-shirt.svg",
+            "content_title": "Zeitloses Design",
+            "content_para": "<p>Zeitlose Schnitte, Farben und weiche Naturstoffe, die du lange und gerne tragen wirst.</p>"
+          }
+        },
+        "content_block_3cG8Ki": {
+          "type": "content_block",
+          "settings": {
+            "content_image": "shopify://shop_images/icon-heart.svg",
+            "content_title": "Langlebige Qualität",
+            "content_para": "<p>Kleidung, hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_block_kYCRCn",
+        "content_block_dEHPTG",
+        "content_block_3cG8Ki"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/nordlicht_bluse_hose369.jpg",
+        "image_mobile": "shopify://shop_images/nordlicht_bluse_hose369.jpg",
+        "title": "Unsere Mission",
+        "description": "<p>Natürliche Qualität zum Wohlfühlen. Unsere Kollektion verbindet Nachhaltigkeit und Fairness in der Produktion, um Kleidungsstücke zu schaffen, die nicht nur schön sind, sondern auch ein gutes Gefühl vermitteln. Mit Nordlicht triffst du eine nachhaltige Wahl für dich und die Umwelt.</p><p>Unsere Kleidung wird zertifiziert nachhaltig und fair in Portugal hergestellt. Natürliche Materialien und Designs werden dabei sorgsam ausgewählt, um höchsten Ansprüchen gerecht zu werden. </p>",
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "hb_about_section_EdXeDG": {
+      "type": "hb-about-section",
+      "blocks": {
+        "block_GCJAXT": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/Team_Nordlicht_Cafe.jpg",
+            "image_title": "maritta & NIco",
+            "pre_title": "Gründer"
+          }
+        },
+        "block_aVTQHn": {
+          "type": "block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/unsplash_HXbdghd1jJA.png",
+            "image_title": "Vorname Name",
+            "pre_title": "Jobtitel"
+          }
+        }
+      },
+      "block_order": [
+        "block_GCJAXT",
+        "block_aVTQHn"
+      ],
+      "settings": {
+        "text_title": "Wer steckt dahinter",
+        "texts": "<p>Maritta und Nico – die beiden Freunde und kreativen Köpfe hinter Nordlicht kennen sich seit dem gemeinsamen Studium. Nach zahlreichen Reisen haben beide in Süddeutschland Fuß gefasst und arbeiten gemeinsam mit ihrem Team an der Vision faire und zertifiziert nachhaltige Mode aus Naturstoffen für mehr Menschen zugänglich zu machen.</p><p>Du hast Fragen an uns?<br/>Wir freuen uns über deine Nachricht.</p><p>nico@nordlichtstore.com<br/>maritta@nordlichtstore.com<strong><br/></strong>Kundenservice: service@nordlichtstore.com<strong><br/></strong></p><p>Liebe Grüsse<br/>Maritta und Nico</p>",
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 94,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "video_custom_3pGRxb": {
+      "type": "video-custom",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 48,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "title-left": "Über 80.000+ 5 Sterne Bewertungen",
+        "content-left": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>",
+        "background": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "hb_about_newsletter_Rg3hyK": {
+      "type": "hb-about-newsletter",
+      "blocks": {
+        "block_6gQ97N": {
+          "type": "block",
+          "settings": {
+            "text": "Über Uns",
+            "url": "shopify://pages/about-us"
+          }
+        },
+        "block_qV4L64": {
+          "type": "block",
+          "settings": {
+            "text": "Produktion",
+            "url": "shopify://pages/produktion"
+          }
+        },
+        "block_cg3Yar": {
+          "type": "block",
+          "settings": {
+            "text": "Umwelt",
+            "url": "shopify://pages/sustainability"
+          }
+        },
+        "block_4BKH6x": {
+          "type": "block",
+          "settings": {
+            "text": "Soziales",
+            "url": "shopify://pages/soziales"
+          }
+        }
+      },
+      "block_order": [
+        "block_6gQ97N",
+        "block_qV4L64",
+        "block_cg3Yar",
+        "block_4BKH6x"
+      ],
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "hb_newsletter_UUEa4i": {
+      "type": "hb-newsletter",
+      "settings": {
+        "title": "Made with love",
+        "description": "<p>hohe qualität handgefertigt in kleinen manufakturen</p>",
+        "btn_text": "ZUM Shop",
+        "btn_url": "shopify://collections/all",
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    }
+  },
+  "order": [
+    "hb-about-banner",
+    "rich_text_mDW6N8",
+    "hb-text-with-image",
+    "hb_about_section_EdXeDG",
+    "video_custom_3pGRxb",
+    "hb_about_newsletter_Rg3hyK",
+    "hb_newsletter_UUEa4i"
+  ]
+}

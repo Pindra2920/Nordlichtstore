@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_overlay_QrR38C": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "section_height": "large",
+        "image": "shopify://shop_images/slow_fashion.jpg",
+        "subheading": "pflege",
+        "title": "Care Guide",
+        "content": "<p>Danke, dass du dich für unsere nachhaltigen Produkte entschieden hast. Hier sind einige Tipps, wie du deine neuen Lieblingsstücke optimal pflegen kannst.</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_96Jwey": {
+      "type": "rich-text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Kleidung",
+        "content": "<p>Für unsere Kleidung aus Naturstoffen gilt das CARE-Prinzip für Kleidung: <strong>C</strong>old Wash,<strong> A</strong>ir Dry,<strong> R</strong>educe, Reuse, Recycle,<strong> E</strong>njoy!</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_text_with_icons_9rFP4z": {
+      "type": "ed-text-with-icons",
+      "blocks": {
+        "item_mEfKNG": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/1_15a034e0-b85f-4850-a94c-4f2c0e0a649d.png",
+            "custom_icon_width": 50,
+            "title": "Cold Wash",
+            "content": "<p>Wasche die Kleidung bei niedrigen Temperaturen – 30°C bis 40°C reichen völlig aus, um sie sauber zu bekommen. So sparst du Energie und schonst die Fasern.</p>"
+          }
+        },
+        "item_8pXJe3": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/2_be0f8c62-8b82-4471-9936-d80ed3df09e6.png",
+            "custom_icon_width": 50,
+            "title": "Air Dry",
+            "content": "<p>Lass die Kleidung einfach an der Luft trocknen und schone damit die Materialien.</p>"
+          }
+        },
+        "item_UiYJT6": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/3_da0a2160-b4fb-4d98-8bb6-4726fe146b7f.png",
+            "custom_icon_width": 50,
+            "title": "Reduce, Reuse, Recycle",
+            "content": "<p>Verlängere den Lebenszyklus der Kleidung: Repariere kleine Schäden selbst oder lass sie professionell flicken. Wenn du sie nicht mehr brauchst, gib sie weiter an jemanden, der sie gerne trägt.<br/></p>"
+          }
+        },
+        "item_4A4afn": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/4_a30e032e-000c-4f12-80ba-ff4c5f0bfb79.png",
+            "custom_icon_width": 50,
+            "title": "Enjoy!",
+            "content": "<p>Genieße die Zeit mit deiner Kleidung! Erlebt gemeinsam viele schöne Momente und Abenteuer.<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_mEfKNG",
+        "item_8pXJe3",
+        "item_UiYJT6",
+        "item_4A4afn"
+      ],
+      "settings": {
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "ed_image_with_text_z9bXVA": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_QgxQ6C": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/6_8d009fde-a6f4-4812-b9de-d9f1995dbd0b.png",
+            "tab_label": "Item",
+            "subheading": "kreislaufwirtschaft",
+            "title": "Produkt Philosophie",
+            "content": "<p>Funktion. Ästhetik. Und Voraussicht. Schon beim Design achten wir darauf, dass unsere Produkte lange halten, zeitlos aussehen und sich gut reparieren lassen. Unsere Produkte sind dazu gemacht, lange genutzt zu werden. Wir helfen dir dabei, sie richtig zu pflegen. </p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_QgxQ6C"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "faq_xqyzaG": {
+      "type": "faq",
+      "blocks": {
+        "question_j6d3Qw": {
+          "type": "question",
+          "settings": {
+            "title": "Reinigen",
+            "answer": "<p>Von Zeit zu Zeit solltest du den Segeltuch-Stoff und das Leder mit dem NORDLICHT Reiniger sanft reinigen, damit sich nicht dauerhaft Schmutz im Gewebe festsetzen kann. Leichte Verschmutzungen kannst Du mit dem Schwamm aus dem Pflegeset entfernen. Bei stärkeren Flecken kannst du den Reiniger mit einer Bürste auftragen. Anschließend solltest du das gereinigte Produkt imprägnieren um den Schutz aufrecht zu erhalten. Unsere Produkte sind nicht für die Waschmaschine geeignet.</p><p><strong>Ökologische Pflege |</strong> Der NORDLICHT Reiniger für Leder & Segeltuch besteht aus 100% natürlichen Inhaltsstoffen. Hergestellt in einer kleinen Bio-Manufaktur in Deutschland.</p>"
+          }
+        },
+        "question_bKXFWP": {
+          "type": "question",
+          "settings": {
+            "title": "Imprägnieren",
+            "answer": "<p>Wir empfehlen das Leder & Segeltuch mit dem NORDLICHT <br/>Imprägnierer regelmäßig zu imprägnieren. Um einen dauerhaften Schutz zu <br/>gewährleisten, empfehlen wir die Imprägnierung von Anfang an alle sechs bis acht Wochen aufzufrischen. Darüber hinaus solltest du dein Produkt <br/>keinen extremen Licht- oder Wärmequellen aussetzen und es vor <br/>Quetschungen und Reibungen schützen. Positiver Nebeneffekt: <br/>Imprägnier-Spray schützt auch vor leichten Verschmutzungen und sogar vor<br/> der Sonne: Das Ausbleichen der Tasche durch UV-Strahlen verhinderst du <br/>ebenfalls durch das Imprägnieren. So bleibt die Farbe der Tasche noch <br/>länger erhalten. Wir empfehlen den NORDLICHT Imprägnierer aus dem <br/>Pflegeset.</p><p><strong>Ökologische Pflege |</strong> Der NORDLICHT Reiniger für <br/>Leder & Segeltuch besteht aus 100% natürlichen Inhaltsstoffen. <br/>Hergestellt in einer kleinen Bio-Manufaktur in Deutschland.</p>"
+          }
+        },
+        "question_PttCxq": {
+          "type": "question",
+          "settings": {
+            "title": "Trocknen lassen",
+            "answer": "<p>Kommst du mit deiner Tasche oder deinem Rucksack in einen Regenschauer ist das gar kein Problem, jedoch solltest du deinen Begleiter beispielsweise nicht auf eine Heizung zum Trocknen legen. Dies macht das Leder spröde. Wische die Regentropfen besser mit einem weichen Tuch ab und stelle die Tasche oder den Rucksack in einen warmen Raum.</p>"
+          }
+        },
+        "question_jLmAJb": {
+          "type": "question",
+          "settings": {
+            "title": "Kratzer entfernen",
+            "answer": "<p>Jedes Lederteil ist ein individuelles Naturprodukt und kann daher Spuren oder auch kleinere Kratzer aufweisen. Besonders nach einer anspruchsvollen Reise bietet es sich an das Leder etwas zu pflegen. Nimm dazu einfach das NORDLICHT Lederfett. Es macht beanspruchtes Leder wieder weich und geschmeidig und Kratzer verschwinden. Einfach mit einem Baumwolltuch in das zuvor gereinigte Leder einmassieren. Die Pflege mit dem Lederfett verstärkt gleichzeitig auch den individuellen Look und die Patina.</p>"
+          }
+        },
+        "question_nWWj9f": {
+          "type": "question",
+          "settings": {
+            "title": "Falten entfernen",
+            "answer": "<p>Wenn sich größere Falten auf dem Segeltuch gebildet haben, kannst du diese bequem ausbügeln. Lege idealerweise ein Stück Papier oder Stoff zwischen das Bügeleisen und dein Nordlicht Produkt, um das Segeltuch nicht zu beschädigen. Befeuchte das Segeltuch etwas vor dem Bügeln und stelle das Bügeleisen nicht zu heiß ein.</p>"
+          }
+        },
+        "question_9DgjyA": {
+          "type": "question",
+          "settings": {
+            "title": "Faden abschneiden",
+            "answer": "<p>Unsere Produkte werden alle in Handarbeit gefertigt. Da kann es vereinzelt vorkommen, dass ein Faden an den Nähten übersehen wurde nicht abgeschnitten ist. Dies bedeutet jedoch nicht, dass dein Produkt kaputt ist. Auch hier heißt die einfachste Möglichkeit: Selbst ist die Frau! (Oder der Mann!). Schnappt euch einfach eure Nagelschere aus dem Bad und schneidet vorsichtig den Faden ab.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_j6d3Qw",
+        "question_bKXFWP",
+        "question_PttCxq",
+        "question_jLmAJb",
+        "question_nWWj9f",
+        "question_9DgjyA"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "title": "Accessoires",
+        "content": "<p>Wenn du eine Tasche oder einen Geldbeutel von uns hast, reinige sie mit einem ökologischen Pflegemittel und imprägniere sie regelmäßig, um sie vor Schmutz und Wasser zu schützen.</p>",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_QrR38C",
+    "rich_text_96Jwey",
+    "ed_text_with_icons_9rFP4z",
+    "ed_image_with_text_z9bXVA",
+    "faq_xqyzaG"
+  ]
+}

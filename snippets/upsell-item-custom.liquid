@@ -1,0 +1,92 @@
+<div class="custom-outer-cl-upsell slider-container">
+  <div class="slider" id="slider">
+    <div class="product-item slide">
+      <div class="product-image left-part-custom-dev">
+        <!-- Display the featured image or variant image if available -->
+        <a href="{{ product.url }}">
+          <img
+            id="product-image-{{ product.id }}"
+            src="{{ product.featured_image | img_url: 'medium' }}"
+            alt="{{ product.title }}"
+          >
+        </a>
+      </div>
+      <div class="product-info">
+        <div class="title-wrap-upsell">
+          <a href="{{ product.url }}">
+            <h2>{{ product.title | truncate: 25 }}</h2>
+          </a>
+        </div>
+
+        <!-- Check if more than one variant is available -->
+        {% if product.variants.size > 1 %}
+          <div class="product-form" data-product-json="{{ product | json | escape }}">
+            {%- capture form_id -%}product_form_{{ section.id }}_{{ product.id }}_{% increment product_form_index %}{%- endcapture -%}
+            {%- form 'product', product, is: 'product-form', id: form_id, class: 'add-to-cart-form' -%}
+              <div class="custom-select-atc">
+                <!-- Loop through each option and create a select element -->
+                {% assign first_available_variant_id = '' %}
+                {% assign first_available_variant_found = false %}
+                {% for variant in product.variants %}
+                  {% if variant.available and first_available_variant_found == false %}
+                    {% assign first_available_variant_id = variant.id %}
+                    {% assign first_available_variant_found = true %}
+                  {% endif %}
+                {% endfor %}
+
+                {% for option in product.options %}
+                  <!-- <label for="option-{{ forloop.index0 }}-{{ product.id }}">{{ option }}:</label> -->
+                  <select
+                    onchange="myFunction(this)"
+                    id="option-{{ forloop.index0 }}-{{ product.id }}"
+                    name="option-{{ forloop.index0 }}"
+                  >
+                    {% for value in product.options_with_values[forloop.index0].values %}
+                      {% assign is_selected = false %}
+                      {% for variant in product.variants %}
+                        {% if variant.options contains value and variant.id == first_available_variant_id %}
+                          {% assign is_selected = true %}
+                        {% endif %}
+                      {% endfor %}
+                      <option
+                        value="{{ value }}"
+                        {% if is_selected %}
+                          selected
+                        {% endif %}
+                      >
+                        {{ option }}: {{ value }}
+                      </option>
+                    {% endfor %}
+                  </select>
+                {% endfor %}
+
+                <!-- Set the initial variant ID using Liquid -->
+                <input type="hidden" name="id" class="variant-id" value="{{ first_available_variant_id }}">
+                <input type="hidden" name="quantity" value="1" min="1">
+              </div>
+              <div class="custom-flex-scroll-button">
+                <button type="submit" class="add-to-cart-button">{% render 'icon' with 'icon-upsell-plus' %}</button>
+              </div>
+            {%- endform -%}
+            <span class="for-design-sold-out-badge sold-out-badge" style="display: none;">Sold Out</span>
+          </div>
+
+        {% else %}
+          <!-- Only show the add to cart button if there's only one variant -->
+
+          {%- capture form_id -%}product_form_{{ section.id }}_{{ product.id }}_{% increment product_form_index %}{%- endcapture -%}
+          {%- form 'product', product, is: 'product-form', id: form_id, class: 'add-to-cart-form' -%}
+            <input type="hidden" name="id" value="{{ product.first_available_variant.id }}">
+            <input type="hidden" name="quantity" value="1" min="1">
+            <div class="custom-flex-scroll-button">
+              <button type="submit" class="add-to-cart-button">{% render 'icon' with 'icon-upsell-plus' %}</button>
+            </div>
+          {%- endform -%}
+          {% unless product.available %}
+            <span class="for-design-sold-out-badge">Sold Out</span>
+          {% endunless %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>

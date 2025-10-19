@@ -1,0 +1,44 @@
+
+
+.hb_about_newsletter .page-width {
+    max-width: 1608px;
+    width: 100%;
+    padding: 0 40px;
+    margin: 0 auto;   
+}
+.hb_about_newsletter__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 59px;
+    padding: 100px 0;
+    border-top: 1px solid #A1A1A1;
+}
+.hb_about_newsletter__text {
+    font-family: DM Sans;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-transform: capitalize;
+    color: #A1A1A1;
+    display: block;
+}
+.hb_about_newsletter__text:hover,
+.hb_about_newsletter__text.is-active {
+    color: #1E3429;
+}
+
+@media screen and (max-width : 767px) {
+    .hb_about_newsletter .page-width {
+        padding: 0 18px;
+    }
+    .hb_about_newsletter__wrapper {
+        column-gap: 25px;
+        padding: 70px 0;
+        flex-wrap: wrap;
+        grid-row-gap: 12px;
+    }
+    .hb_about_newsletter__text {
+        font-size: 16px;
+    }
+}

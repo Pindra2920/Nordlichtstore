@@ -1,0 +1,278 @@
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: rgb(var(--text-color));
+    background: rgb(var(--section-background));
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+{%- capture video_content -%}
+    <div class="video-section video-section--{% if section.section.settings.background_type == 'boxed' %}boxed{% else %}full{% endif %} video-section--{{ section.section.settings.video_size }}">
+      <external-video {% if section.section.settings.autoplay %}autoplay{% endif %} provider="{{ section.settings.video_url.type | escape }}" class="video-wrapper {% if section.section.settings.autoplay %}video-wrapper--inert{% endif %} {% if section.section.settings.background_type == 'full_width' and section.section.settings.video_size != 'auto' %}video-wrapper--cover{% endif %}">
+        <div class="video-wrapper__poster">
+          {%- if section.settings.image != blank -%}
+            <img class="video-wrapper__poster-image" loading="lazy" sizes="(max-width: 740px) calc(100vw - 24px * 2), var(--container-max-width)" {% render 'image-attributes', image: section.settings.image, sizes: '400,500,600,700,800,900,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800' %}>
+          {%- else -%}
+            {{- 'lifestyle-1' | placeholder_svg_tag: 'video-wrapper__poster-image placeholder-background' -}}
+          {%- endif -%}
+
+          <div class="video-wrapper__poster-content {% if section.section.settings.background_type != 'boxed' %}content-box content-box--large content-box--text-center{% endif %}">
+            {%- unless section.section.settings.autoplay -%}
+              <button type="button" class="video-wrapper__play-button video-wrapper__play-button--large video-wrapper__play-button--ripple" title="{{ 'general.accessibility.play_video' | t | escape }}">
+                {%- render 'icon' with 'play', width: 72, height: 72 -%}
+              </button>
+            {%- endunless -%}
+
+            {%- if section.section.settings.background_type != 'boxed' -%}
+              {{- section_header -}}
+            {%- endif -%}
+          </div>
+        </div>
+
+            <template>
+          <video style="width:100%;position:absolute;" title="{{ section.settings.title | escape }}" controls {% if section.settings.autoplay %}autoplay{% endif %} muted loop>
+        <source src="{{ section.settings.video_url }}" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+        </template>
+      </external-video>
+    </div>
+{%- endcapture -%}
+
+<div class="{% unless section.settings.show_mobile %}hidden-phone {% endunless %} {% unless section.settings.show_desktop %} hidden-tablet-and-up {% endunless %} custom-section-video">
+  <div
+    class="container content-container"
+    style="--left-width: {{ section.settings.left_width }}%; background-color: {{ section.settings.left_bg_color }};"
+  >
+    {% unless section.settings.disable_left_on_mobile and request.device_type == 'mobile' %}
+      <div class="left-content">
+        <h2 style="color: {{ section.settings.text_color }}">{{ section.settings.heading_text }}</h2>
+        <p style="color: {{ section.settings.text_color }}">{{ section.settings.description_text }}</p>
+        {% if section.settings.button_text != blank %}
+          <a
+            href="{{ section.settings.button_link }}"
+            class="btn"
+            style="color: {{ section.settings.button_color }}; background-color: {{ section.settings.button_bg_color }}"
+          >
+            {{- section.settings.button_text -}}
+          </a>
+        {% endif %}
+      </div>
+    {% endunless %}
+    <div class="right-content">
+      {{- video_content -}}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Advanced Section Video",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_desktop",
+      "label": "show desktop",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_mobile",
+      "label": "show mobile",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "heading_text",
+      "label": "Heading Text",
+      "default": "Your Heading Here"
+    },
+    {
+      "type": "textarea",
+      "id": "description_text",
+      "label": "Description Text",
+      "default": "This is the description text. Customize it in the section section.settings."
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Learn More"
+    },
+
+    {
+      "type": "color",
+      "id": "left_bg_color",
+      "label": "Left Side Background Color",
+      "default": "#f9f9f9"
+    },
+    {
+      "type": "color",
+      "id": "right_bg_color",
+      "label": "right Side Background Color",
+      "default": "#F7F6F1"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button Background Color",
+      "default": "#007aff"
+    },
+    {
+      "type": "url",
+      "id": "video_url",
+
+      "label": "Video"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Cover image",
+      "info": "2000 x 1125px .jpg recommended. Required if you turn off autoplay."
+    },
+    {
+      "type": "checkbox",
+      "id": "disable_left_on_mobile",
+      "label": "Disable Left Side on Mobile",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Advanced Section Video"
+    }
+  ]
+}
+{% endschema %}

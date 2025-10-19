@@ -1,0 +1,573 @@
+.shopify-section--custom-upsell .container.vertical-breather {
+    padding: 0;
+    max-width: unset;
+}
+.shopify-section--custom-upsell .shop-the-look-main-inner {
+    display: grid ;
+    grid-template-columns: auto auto;
+    gap: 0;
+    background: #F7F6F1;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right h3.title-shop-the-look {
+    color: #1E3429;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 54px;
+    width: 100%;
+    margin-bottom: 0px;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right {
+    padding: 69px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 39px;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+    display: grid;
+    width: 100%;
+    margin: 0;
+    gap: 16px;
+    max-width: 485px;
+    grid-template-columns: 170px calc(100% - 187px);
+}
+.shopify-section--custom-upsell .shop-the-look-main-inner .shop-the-look-main-left img.custom-main-image-upsell-pdp {
+    height: 100%;
+  /* height: auto; */
+    object-fit: cover;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-image.left-part-custom-dev {
+    flex: unset;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info {
+    flex: unset;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell {
+    flex-direction: column;
+    justify-content: unset;
+    align-items: unset;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell h2 {
+    color: #1E3429;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 22px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell .product__teaser {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 1;
+    max-height: 21px;
+    color: #A1A1A1;
+  margin-bottom:0px;
+}
+.shopify-section--custom-upsell .custom-select-atc > .option-group > label {
+    display: none;
+}
+.custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button {
+    width: 43px;
+    height: 43px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid transparent;
+    padding: 0px !important;
+    background: transparent;
+}
+.custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button.selected {
+    border: 2px solid #425F49;
+}
+.custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button label.color-swatch__item {
+    border: none;
+    margin: 0px;
+    padding: 0px;
+    width: 35px;
+    height: 35px;
+}
+.custom-select-atc > .option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button > label.color-swatch__item span.for-mobile-only-lavel, 
+.custom-select-atc > .option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button > label.color-swatch__item::before,
+.custom-select-atc > .option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button > label.color-swatch__item::after {
+    display: none;
+}
+
+.shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.shopify-section--custom-upsell .custom-select-atc .option-group:first-child .custom-dropdown-data {
+  gap: 6px !important;
+}
+.shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data button.option-button {
+    border-radius: 3px;
+    border: 1px solid #FFF;
+    background: #FFF;
+    min-width: 35px;
+    height: 35px;
+    color: #1E3429;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    padding: 0 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.5px;
+}
+.shopify-section--custom-upsell .custom-select-atc .option-buttons {
+    display: block;
+    position: relative;
+}
+.shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data button.option-button.selected {
+    border: 1px solid #1E342A;
+    font-weight: 700;
+}
+
+custom-select-atc .option-buttons {
+    display: block;
+    position: relative;
+}
+.custom-select-atc .custom-dropdown-data button.option-button.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+    display: grid;
+    gap: 20px;
+    width: calc(50% - 10px);
+    margin: 0;
+    gap: 16px;
+    max-width: 485px;
+    grid-template-columns: 170px calc(100% - 187px);
+}
+.shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+    position: relative;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .custom-flex-scroll-button {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: none;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .custom-flex-scroll-button button.add-to-cart-button {
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #425f49;
+    border-radius: 3px;
+}
+.shopify-section--custom-upsell .custom-product-count-2 .shop-the-look-main-right {
+    display: block;
+}
+.shopify-section--custom-upsell .custom-product-count-2 .shop-the-look-main-right .product-item-upsell {
+    margin-top: 35px;
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info span.sold-out-badge {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: #DAB082;
+    color: #fff;
+    padding: 2px 10px;
+    line-height: normal;
+    border-radius: 3px;
+    text-transform: uppercase;
+    box-shadow: 4px 4px 5px 0px rgba(0, 0, 0, 0.4);
+}
+.shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-image.left-part-custom-dev button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #425f49;
+    border-radius: 3px;
+    color: #FFF;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 23px;
+    text-transform: uppercase;
+    height: 50px;
+}
+.shopify-section--custom-upsell .custom-product-count-2 .shop-the-look-main-right {
+    display: flex;
+    max-width: 50%;
+    justify-content: center;
+}
+.custom-product-count-2 .shop-the-look-main-right h3.title-shop-the-look {
+    max-width: 485px;
+}
+.shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom button.product-form__option-link.link {
+    color: #1E3429;
+}
+.custom-select-atc>.option-group .select-for-mobile-only-custom, .shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom button.product-form__option-link.link, .shopify-section--custom-upsell .price-info {
+    font-size: 14px;
+}
+.shopify-section--custom-upsell .product-price {
+    font-weight: 400 !important;
+    font-size: 18px;
+}
+.shopify-section--custom-upsell .product-save {
+    color: #425F49;
+    font-weight: 700;
+    font-size: 18px;
+}
+.shopify-section--custom-upsell .price-info {
+    gap: 5px;
+}
+.slick-slider-mobileshop-the-look {
+    display: flex;
+    gap: 32px;
+  flex-wrap:wrap;
+  
+}
+
+@media (min-width: 1601px) {
+  .morethantwoslide    .slick-slider-mobileshop-the-look > div {
+      width: 48%;
+  }
+}
+@media (max-width: 1600px) {
+  .morethantwoslide .slick-slider-mobileshop-the-look > div {
+      width: 46%;
+  }
+  .shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom {
+      right: -30px; 
+  }
+}
+@media (max-width: 1366px) {
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+    max-width: 380px;
+  }
+   .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell h2 {
+      line-height: 18px;
+      white-space: normal;
+  }
+  .custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button label.color-swatch__item {
+      width: 24px;
+      height: 24px;
+  }
+  .custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button {
+      width: 25px;
+      height: 25px;
+  }
+  .shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data button.option-button {
+      width: 30px;
+      height: 30px;
+      font-size: 14px;
+  }
+  .custom-select-atc> .option-group {
+      margin-bottom: 5px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell .product__teaser {
+      font-size: 14px;
+      margin-top: 4px;
+  }
+}
+@media (max-width: 1366px) {
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+        padding: 30px 40px;
+        row-gap: 35px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right h3.title-shop-the-look {
+      font-size: 38px;
+      line-height: 44px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+      grid-template-columns: 140px calc(100% - 157px);
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+      max-width: 370px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .custom-flex-scroll-button button.add-to-cart-button {
+      width: 140px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner {
+      grid-template-columns: 1fr 2fr;
+  }
+}
+@media (max-width: 1280px) {
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      flex-direction: column;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner {
+      grid-template-columns: 1fr 1fr;
+  }
+  .shopify-section--product-content {
+      overflow: hidden;
+  }
+}
+.shopify-section--custom-upsell .shop-the-look-main-left h3.title-shop-the-look.for-mobile-title-shop-th {
+    display: none;
+}
+@media (max-width: 767px) {
+  .shopify-section--custom-upsell .shop-the-look-main-left h3.title-shop-the-look.for-mobile-title-shop-th {
+    display: block;
+}
+  .shopify-section--custom-upsell .option-group .option-buttons .custom-dropdown-data button.option-button {
+      display: block;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner {
+      grid-template-columns: 1fr;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      padding: 32px 16px;
+      row-gap: 35px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+      max-width: unset;
+      grid-template-columns: 170px calc(100% - 187px);
+  }
+  .shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data {
+      position: relative !important;
+      background: #fff !important;
+      border: none !important;
+      padding: 4px !important;
+      border-radius: 3px !important;
+      display: flex !important;
+      flex-direction: column;
+      width: 100% !important;
+  }
+  .shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom {
+      display: none;
+  }
+  .custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button>label.color-swatch__item span.for-mobile-only-lavel {
+      display: block;
+      left: 30px;
+      position: absolute;
+  }
+  .shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data button:not(.selected) {
+      display: none !important;
+  }
+  .shopify-section--custom-upsell .option-group .option-buttons .select-for-mobile-only-custom.active .custom-dropdown-data button {
+      display: block !important;
+  }
+  .custom-select-atc>.option-group .option-buttons .custom-dropdown-data button.color_swatch_icon.option-button {
+      width: 24px;
+      height: 24px;
+  }
+  .shopify-section--custom-upsell .option-group .option-buttons .custom-dropdown-data button.option-button {
+      border: none !important;
+  }
+  .shopify-section--custom-upsell .option-group .option-buttons .custom-dropdown-data button.option-button {
+      border: none !important;
+      padding: 0px 4px !important;
+  }
+  .shopify-section--custom-upsell .option-group .option-buttons .custom-dropdown-data::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: transparent;
+      border-bottom: 1px solid #425f49;
+      border-right: 1px solid #425f49;
+      position: absolute;
+      top: 11px;
+      right: 14px;
+      transform: rotate(45deg);
+  }
+  .shopify-section--custom-upsell .custom-select-atc .custom-dropdown-data button.option-button {
+      height: auto;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell .product-info .title-wrap-upsell .product__teaser {
+      line-height: normal;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      flex: unset;
+  }
+      .shopify-section--custom-upsell .price-info {
+        column-gap: 10px !important;
+        flex-wrap: wrap;
+        row-gap: 0 !important;
+    }
+  .shopify-section--custom-upsell .shop-the-look-main-right h3.title-shop-the-look {
+      font-size: 36px;
+      line-height: 1;
+  }
+    .shopify-section--custom-upsell.shop-the-look-main-right {
+        max-width: 100%;
+        padding-top: 0;
+    }
+  .shopify-section--custom-upsell .shop-the-look-main-right h3.title-shop-the-look {
+      display: none;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner .shop-the-look-main-left {
+      padding: 32px 16px 0;
+    height:fit-content;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner .shop-the-look-main-left h3.title-shop-the-look.for-mobile-title-shop-th {
+      color: #1E3429;
+      font-size: 36px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 44px;
+      margin-bottom: 17px;
+      font-family: 'Clash Display medium';
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner .shop-the-look-main-left img.custom-main-image-upsell-pdp {
+      border-radius: 3px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner {
+      flex-direction: column;
+      gap: 32px !important;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      gap: 0;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+      margin-top: 0;
+      grid-template-columns: 1fr;
+  }
+    .shopify-section--custom-upsell .shop-the-look-main-right {
+        gap: 10px;
+        flex-wrap: nowrap;
+        display: flex;
+        flex-direction: row;
+    }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      max-width: 100% !important;
+      justify-content: flex-start !important;
+      overflow: auto;
+      align-items: flex-start !important;
+  }
+      .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+        margin-top: 0 !important;
+        width: 160px !important;
+        min-width: 160px;
+        padding-top: 0 !important;
+        display: flex !important;
+        flex-direction: column;
+    }
+    .shopify-section--custom-upsell .price-info {
+        min-height: 48px;
+    }
+    .shopify-section--custom-upsell .shop-the-look-main-right {
+        padding-top: 0 !important;
+    }
+  /* feedback 1 */
+  .custom-product-count-2 .shop-the-look-main-right {
+      flex-direction: column;
+      gap: 32px;
+  }
+  .custom-product-count-2 .shop-the-look-main-right .product-item-upsell {
+      width: 100% !important;
+      display: grid !important;
+      grid-template-columns: 170px calc(100% - 187px);
+  }
+  .shopify-section--custom-upsell .product-price, .shopify-section--custom-upsell .product-save {
+      font-size: 14px;
+  }
+  
+  .slick-slider-mobileshop-the-look .slick-slide {
+      width: auto !important;
+      margin-right: 15px;
+  }
+    .slick-slider-mobileshop-the-look .slick-next, .slick-slider-mobileshop-the-look .slick-prev {
+        top: auto;
+        bottom: -40px;
+        left: 0;
+        z-index: 19;
+    }
+  .slick-slider-mobileshop-the-look .slick-arrow::before {
+      display: none
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      padding-top: 0 !important;
+  }
+  .slick-slider-mobileshop-the-look {
+      gap: 8px !important;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-right {
+      padding-bottom: 90px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner {
+      position: relative;
+  }
+  .shop-the-look-main-inner > button.shopi-the-slider__arrow {
+      background: transparent;
+      border: none;
+      padding: 0;
+      position: absolute;
+      bottom: 5px;
+      top: auto;
+      left: 16px;
+  }
+  .shop-the-look-main-inner > button.shopi-the-slider__arrow.shopi-the-slider__right-arrow {
+      left: 68px;
+  }
+    .slick-slider-mobileshop-the-look {
+        /* overflow: hidden !important; */
+        scrollbar-color: transparent transparent !important;
+    }
+  .shop-the-look-main-inner>button.shopi-the-slider__arrow {
+      -webkit-tap-highlight-color: transparent;
+  }
+  .shop-the-look-main-right .ruk_rating_snippet .ruk-rating-snippet-count{
+    font-size:14px;
+  }
+  .shopify-section--custom-upsell .shop-the-look-main-inner .shop-the-look-main-left img.custom-main-image-upsell-pdp {
+    /* height: 100%; */
+  height: auto;
+    object-fit: cover;
+}
+ .morethantwoslide .shop-the-look-main-inner .slick-slider-mobileshop-the-look>div {
+        width: 100%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1600px) {
+  .shopify-section--custom-upsell .shop-the-look-main-right .product-item-upsell {
+      /* max-width: 480px; */
+      max-width: 420px
+  }
+}
+
+
+
+
+
+
+.product-item-upsell .price-info {
+    visibility: hidden;
+}
+
+.custom-rating-outer-shopthelook {
+    margin-top: 20px;
+}
+
+.custom-product-count-2 .slick-slider-mobileshop-the-look > div {
+    width: 100%;
+}
+
+
+
+
+
+
+@media (max-width: 1000px){
+  .shopify-section--custom-upsell .custom-select-atc .option-buttons span.size-char-custom{
+    display: none; 
+  }
+} 
+
+.custom-rating-outer-shopthelook .ruk_rating_snippet .ruk-rating-snippet-count{
+  color: #a1a1a1!important;
+}
+
+
+
+
+
+

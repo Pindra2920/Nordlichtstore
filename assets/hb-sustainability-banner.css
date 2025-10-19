@@ -1,0 +1,93 @@
+.hb_sustainability__banner {
+    position: relative;
+    width: 100%;
+}
+.hb_sustainability__banner img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.hb_sustainability__banner--image {
+    width: 100%;
+    aspect-ratio: 1 / 0.22512;
+}
+.hb_sustainability__banner--mobile-image {
+    display: none;
+    width: 100%;
+}
+.hb_sustainability__banner--wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%,-50%);
+    max-width: 521px;
+    margin: 15px auto 0px;
+}
+.hb_sustainability__banner--title {
+    font-family: 'Clash Display medium';
+    font-size: 72px;
+    font-weight: 500;
+    line-height: 1.11;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 0 0 16px;
+    letter-spacing: 0;
+    color: #1E3429;
+}
+.hb_sustainability__banner--description {
+    font-family: "DM Sans";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    color: #1E3429;
+    letter-spacing: 0px;
+}
+.hb_sustainability__banner--description p{
+   margin: 0 0 12px;
+}
+.hb_sustainability__banner--description p:last-child{
+   margin: 0;
+}
+@media screen and (max-width:1289px) {
+    .hb_sustainability__banner--image {
+        aspect-ratio: 1/0.28;
+    }
+}
+@media screen and (max-width:990px) {
+    .hb_sustainability__banner--image {
+        aspect-ratio: 1/0.3;
+    }
+    .hb_sustainability__banner--title {
+        font-size: 56px;
+    }
+    .hb_sustainability__banner--description {
+        font-size: 13px;
+    }
+    .hb_sustainability__banner--wrapper {
+        max-width: 500px;
+    }
+}
+@media screen and (max-width:767px) {
+    .hb_sustainability__banner--image {
+        display: none;
+    }
+    .hb_sustainability__banner--mobile-image {
+        display: block;
+        aspect-ratio: 1/0.6231;
+    }
+    .hb_sustainability__banner--wrapper {
+        top: 50%;
+        max-width: 70.26%;
+    }
+    .hb_sustainability__banner--title {
+        font-size: 36px;
+        margin: 0 0 8px;
+        line-height: 1.22;
+    }
+    .hb_sustainability__banner--description {
+        font-size: 14px;
+    }
+}

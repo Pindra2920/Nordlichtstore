@@ -1,0 +1,321 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_new2_BcUDNg": {
+      "type": "image-with-text-new2",
+      "blocks": {
+        "item_WELzDP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Design_ohne_Titel_20.png",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Nordlicht Herren",
+            "content": "<p>Neu bei Nordlicht: Die erste Kollektion für Herren.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_WELzDP"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "section-bg-color": "#1e3429",
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_featured_collections_new_AHhFAV": {
+      "type": "section-featured-collections-new",
+      "blocks": {
+        "collection_8HfeeR": {
+          "type": "collection",
+          "settings": {
+            "collection": "bekleidung-herren",
+            "cfb-title": "Für Ihn.",
+            "cfb-text": "",
+            "cfb-btntext": "Jetzt entdecken",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_8HfeeR"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 24,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": true,
+        "title": "Aus Naturstoffen",
+        "subheading": "",
+        "content": "<p>Besondere Basics aus hochwertigen Naturstoffen – fair produziert in Portugal.</p>",
+        "products_count": 3,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_nnwCin": {
+      "type": "rich-text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 36,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Trend: Musselin",
+        "content": "<p>Leichte Stoffe, angenehme Strukturen und vielseitige Schnitte schaffen Kleidungsstücke zum Wohlfühlen. Mit dabei: <strong>Musselin</strong> – unser Lieblingsstoff im Sommer. Weich, atmungsaktiv und das beste - Musselin knittert nicht. Für alle, die bewusst auswählen: fair produziert in Portugal, GOTS-zertifiziert und aus Naturstoffen gefertigt. Weniger von allem. Mehr Qualität.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_shop_the_look_new_RKcWxe": {
+      "type": "section-shop-the-look-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/nordlichtblusehosebio137.jpg",
+        "title": "Hemden aus Musselin",
+        "shop_the_look_products": [
+          "herren-musselin-hemd-lias-hellgruen-aus-100-bio-baumwolle",
+          "herren-musselin-hemd-lars-natur-aus-100-bio-baumwolle"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": false,
+        "c_box_heading": "",
+        "c_box_text": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_rich_text_new_f7CyeB": {
+      "type": "section-rich-text-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "mini-thumbnail-left": "shopify://shop_images/cotton_142a6f69-3338-42b7-9422-aff04a0f0d1a.png",
+        "subheading": "",
+        "title": "Made in Portugal",
+        "content": "<p>Wir sind GOTS-zertifziert und produzieren unter fairen & sozialen Bedingungen in Portugal.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "#425f49",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_text_with_icons_new_9fHzWF": {
+      "type": "section-text-with-icons-new",
+      "blocks": {
+        "item_nYefCi": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-01.png",
+            "custom_icon_width": 62,
+            "title": "Zeitloses Design",
+            "content": "<p>Hochwertige Basics aus natürlichen Materialien – zeitloses Design, das in jeder Saison und über Jahre hinweg begeistert.</p>"
+          }
+        },
+        "item_km6qJr": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-02.png",
+            "custom_icon_width": 62,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Naturstoffe, umweltbewusste Produktion & klimaneutraler Versand – nachhaltige Mode, die aktiv zu einer besseren Zukunft beiträgt.</p>"
+          }
+        },
+        "item_jyH7dQ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-03.png",
+            "custom_icon_width": 62,
+            "title": "Langlebige Qualität",
+            "content": "<p>Unsere Kleidung wird hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_nYefCi",
+        "item_km6qJr",
+        "item_jyH7dQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "background": "#425f49",
+        "text_color": "#ffffff",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "section_shop_the_look_new_8EnezQ": {
+      "type": "section-shop-the-look-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 0,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/Design_ohne_Titel_17_c2bd82cd-da99-4ced-8e7e-d5965ee0dabf.png",
+        "title": "Heavy T-Shirt",
+        "shop_the_look_products": [
+          "herren-heavy-t-shirt-jarne-sand",
+          "herren-heavy-t-shirt-jarne-naturweiss"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": false,
+        "c_box_heading": "Besonderes Basic",
+        "c_box_text": "<p>Aktuell im Trend: Oversize Schnitt mit schwerem Stoff</p>",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_shop_the_look_new_mkXTej": {
+      "type": "section-shop-the-look-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 36,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/Design_ohne_Titel_26.png",
+        "title": "Shorts",
+        "shop_the_look_products": [
+          "herren-chino-shorts-mikke-hellgruen-aus-100-baumwolle",
+          "herren-chino-shorts-mikke-dunkelblau-aus-100-baumwolle"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": true,
+        "c_box_heading": "zum wohlfühlen",
+        "c_box_text": "<p>Shorts mit Gummizug – perfekt für warme Tage.</p>",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_new2_BcUDNg",
+    "section_featured_collections_new_AHhFAV",
+    "rich_text_nnwCin",
+    "section_shop_the_look_new_RKcWxe",
+    "section_rich_text_new_f7CyeB",
+    "section_text_with_icons_new_9fHzWF",
+    "section_shop_the_look_new_8EnezQ",
+    "section_shop_the_look_new_mkXTej"
+  ]
+}

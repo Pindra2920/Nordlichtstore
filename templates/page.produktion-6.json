@@ -1,0 +1,130 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_16.png",
+        "subheading": "Produktionspartner",
+        "title": "Geldbeutel",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Bohodukhiv, Region Charkiw, Ukraine<br/><strong>Mitarbeitende:</strong> 48<br/><strong>Gründung:</strong> 2018<br/><strong>Produkte:</strong> Geldbeutel & Lederaccessoires</p><h3><strong>Ein Blick hinter die Kulissen</strong></h3><p>In Bohodukhiv entsteht seit 2018 feines Lederhandwerk – durchdacht im Design, funktional im Alltag und gefertigt mit Respekt für Mensch und Material. Was als kleine Werkstatt begann, ist heute eine moderne Manufaktur, die traditionelle Handarbeit mit technischer Unterstützung verbindet – vom Zuschnitt über Gravur bis zur individuellen Personalisierung.</p><p>48 Mitarbeitende – darunter 33 Frauen – arbeiten hier in einem kreativen Umfeld, in dem Wertschätzung und handwerkliches Können im Mittelpunkt stehen.</p><p></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/28_2d54c6b3-ce4c-4e06-ae60-e9e72514f594.png",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/27_00dab96e-98c7-43c5-8974-2f96c12afb35.png",
+            "caption": ""
+          }
+        },
+        "image_bC7y38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/26_5ecf7636-cc03-4244-8b60-9e3c746eca88.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bcGPU3",
+        "image_7zegTh",
+        "image_bC7y38"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BJPiJn": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h3><strong>Nachhaltigkeit von Anfang an</strong></h3><p>Nachhaltigkeit beginnt hier im Designprozess. Produziert wird ausschließlich auf Bestellung – das vermeidet Überproduktion. Lederreste werden weiterverarbeitet.</p><p><strong>Maßnahmen & Standards:</strong></p><ul><li> LWG-zertifiziertes Leder (Leather<br/>     Working Group)</li><li>ECO-Verpackungen für alle Bestellungen</li><li>Wiederverwertung von Restmaterialien</li><li>Digitaler Produktentwurf statt physischer Muster</li></ul><h3><strong>Was dort gefertigt wird</strong></h3><p>Für Nordlicht entstehen hier langlebige Lederaccessoires, wie unsere Geldbeutel in kleinen bis mittleren Auflagen.</p><h3><strong>Warum wir zusammenarbeiten</strong></h3><p>Dieser Partner verbindet Kreativität, Widerstandskraft und echtes Engagement. Selbst in herausfordernden Zeiten entsteht hier hochwertige, verantwortungsvoll produzierte Ware. Die Werkstatt schafft nicht nur sichere Arbeitsplätze, sondern auch Perspektiven – durch faire Löhne, Wissensweitergabe und Förderung junger Talente.</p><p><strong>Mit jedem Kauf unterstützen wir die Ukraine:</strong><br/><br/>Seit 2022 arbeiten wir mit der Manufaktur in Bohodukhiv zusammen – aus Überzeugung. Pro verkauftem Produkt aus der Ukraine spenden wir 1 € an die Hilfsorganisation <em>Rescue Now</em>, die vor Ort unter anderem mit Evakuierungen, medizinischer Hilfe und Lebensmitteln unterstützt. Jede Bestellung hilft – doppelt.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_X7iMab",
+    "rich_text_BJPiJn"
+  ]
+}

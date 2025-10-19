@@ -1,0 +1,73 @@
+<div class="pdp-payemnt-bar payment-methods-list payment-methods-list--auto">
+    {% if block.settings.show_paypal %}
+        {% render 'icon' with 'paypal-pdp' %}
+    {% endif %}
+     {% if block.settings.show_amazone %}
+        {% render 'icon' with 'amazone-pdp' %}
+    {% endif %}
+   {% if block.settings.show_master %}
+        {% render 'icon' with 'master-pdp' %}
+    {% endif %}
+    {% if block.settings.show_visa %}
+        {% render 'icon' with 'visa-pdp' %}
+    {% endif %}
+  {% if block.settings.show_amex %}
+             {% render 'icon' with 'amex-pdp' %}
+    {% endif %}
+  
+   {% if block.settings.show_klarna %}
+        {% render 'icon' with 'klarna-pdp' %}
+    {% endif %}
+     {% if block.settings.show_apple_pay %}
+        {% render 'icon' with 'apple_pay-pdp' %}
+    {% endif %}
+  
+   {% if block.settings.show_google_pay %}
+        {% render 'icon' with 'google_pay' %}
+    {% endif %}
+   
+    {% if block.settings.show_Maestro %}
+       {% render 'icon' with 'maestro' %}
+    {% endif %}
+ 
+   
+   
+  
+    {% if block.settings.show_klarna-pay-later %}
+        {{ 'klarna-pay-later' | payment_type_svg_tag }}
+    {% endif %}
+    {% if block.settings.show_sofort %}
+        {{ 'sofort' | payment_type_svg_tag }}
+    {% endif %}
+    {% if block.settings.show_bitcoin %}
+        {{ 'bitcoin' | payment_type_svg_tag }}
+    {% endif %}
+    {% if block.settings.show_shopify_pay %}
+        {{ 'shopify_pay' | payment_type_svg_tag }}
+    {% endif %}
+    {% if block.settings.show_rate_payment_cart  %}
+          <div class="inner">
+  <span>{{ block.settings.text_rate_payment }}</span>
+        {% if block.settings.rate_payment_method == 'klarna' %}
+             {% render 'icon' with 'klarna2-pdp' %}
+        {% else %}
+            <img src="{{ 'paypal' | payment_type_img_url }}" alt="{{ type }}"/>
+        {% endif %}
+
+      
+    </div>
+        {% endif %}
+</div>
+
+<style>
+
+    .pdp-payemnt-bar.payment-methods-list svg {
+    {% if block.settings.payment_style == 'grayscale' %}
+        filter: grayscale(1) !important;
+    {% elsif block.settings.payment_style == 'colorful' %}
+        filter: none !important;
+    {% endif %}
+
+    }
+
+</style>

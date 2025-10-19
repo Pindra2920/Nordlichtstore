@@ -1,0 +1,92 @@
+.hp-custom-icon .vertical-breather {
+    padding-block: 56px;
+}
+.hp-custom-icon img.text-with-icons__custom-icon {
+    max-width: 62px !important;
+    border-radius: 100px;
+    width: 100%;
+}
+.hp-custom-icon p.heading.heading--small {
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+   font-family: 'Clash Display medium';
+    font-weight: 500;
+    line-height: 28px;
+    margin-bottom: 12px;
+    text-transform: unset;
+    letter-spacing: normal;
+}
+.hp-custom-icon .content-main-custom-sec-desktop p {
+    text-align: center;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+}
+.custom--page-sustainability .hp-custom-icon .content-main-custom-sec-desktop p{
+  font-size: 14px;
+}
+.hp-custom-icon .text-with-icons__list {
+    gap: 90px;
+    grid-auto-columns: minmax(320px, 370px);
+}
+.content-main-custom-sec {
+    display:none;
+}
+@media (max-width:1024px){
+    .text-with-icons__list {
+        gap: 20px !important;
+        padding-inline: 30px;
+    }
+    .hp-custom-icon p.heading.heading--small {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+    .hp-custom-icon .content-main-custom-sec-desktop p {
+        font-size: 16px;
+        line-height: normal;
+    }
+}
+@media (max-width:768px){
+    .content-main-custom-sec ,.content-main-custom-sec-desktop {
+        display:none;
+    }
+    .content-main-custom-sec.active {
+        display:block;
+    }
+    .hp-custom-icon p.heading.heading--small {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .hp-custom-icon .text-with-icons__list {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 18px;
+        width: 100%;
+        margin-inline: auto;
+        margin-bottom: 10px;
+    }
+    .hp-custom-icon .content-main-custom-sec {
+        text-align: center;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 23px;
+    }
+    .hp-custom-icon .vertical-breather {
+        padding-block: 24px;
+        padding-inline: 16px;
+    }
+    .text-with-icons__icon-wrapper {
+        margin-bottom: 8px;
+    }
+    .hp-custom-icon .text-with-icons__list .custom-text-with-icons__item img.text-with-icons__custom-icon {
+        border: 2px solid #425f49;
+    }
+    .hp-custom-icon .text-with-icons__list .custom-text-with-icons__item.active img.text-with-icons__custom-icon {
+          border: 2px solid #fff;
+    }
+}
+
+

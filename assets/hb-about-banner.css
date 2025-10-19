@@ -1,0 +1,113 @@
+
+.hb_about_banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.hb_about_banner .page-width {
+    max-width: 1608px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+.hb_about_banner {
+    position: relative;
+    width: 100%;
+}
+.hb_about_banner::after{
+    content: "";
+    position: absolute;
+    max-width: 613px;
+    width: 100%;
+    top: 0;
+    height: 100%;
+    z-index: 1;
+    background: linear-gradient(270deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.31) 100%);
+}
+.hb_about_banner__image.mobile {
+    display: none;
+}
+.hb_about_banner__wrapper {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    z-index: 2;
+}
+.hb_about_banner__texts--wrap {
+    max-width: 521px;
+}
+.hb_about_banner__title {
+    font-family: 'Clash Display medium';
+    font-size: 72px;
+    font-weight: 500;
+    line-height: 1.11;
+    text-align: center;
+    margin: 0 0 16px 0;
+    color: #FFFFFF;
+    padding-top: 6px;
+}
+.hb_about_banner__content {
+    font-family: "DM Sans";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.64;
+    text-align: center;
+    margin: 0;
+    color: #FFFFFF;
+}
+.custom--page-about-us .hb_about_banner__content{
+  font-size:14px;
+}
+@media screen and (max-width : 1279px) {
+    .hb_about_banner__texts--wrap {
+        max-width: 400px;
+    }
+    .hb_about_banner__title {
+        padding: 0;
+        font-size: 46px;
+    }
+}
+@media screen and (max-width : 991px) {
+    .hb_about_banner__texts--wrap {
+        max-width: 320px;
+    }
+    .hb_about_banner__title {
+        font-size: 38px;
+        margin-bottom: 10px;
+    }
+    .hb_about_banner__content {
+        font-size: 12px;
+    }
+}
+@media screen and (max-width : 767px) {
+    .hb_about_banner::after{
+        max-width: 151px;
+    }
+    .hb_about_banner__image.desktop {
+        display: none;
+    }
+    .hb_about_banner__image.mobile {
+        display: block;
+        aspect-ratio: 1.6;
+    }
+    .hb_about_banner .page-width {
+        padding: 0 15px;
+    }
+    .hb_about_banner__texts--wrap {
+        max-width: 162px;
+    }
+    .hb_about_banner__title {
+        font-size: 36px;
+        padding-top: 0;
+        line-height: 1.223;
+        text-align: left;
+        margin-bottom: 8px;
+    }
+    .hb_about_banner__content {
+        font-size: 14px;
+        text-align: left;
+        line-height: 1.334;
+    }
+}

@@ -1,0 +1,281 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hb_sustainability_banner_x9f8Jq": {
+      "type": "hb-sustainability-banner",
+      "settings": {
+        "image": "shopify://shop_images/Section.png",
+        "mobile_image": "shopify://shop_images/Image_75dd0418-ed46-482a-8038-65d28066872b.png",
+        "title": "Nachhaltigkeit",
+        "description": "<p>Wir wollen nachhaltig wirtschaften und faire und umweltfreundliche Produkte für dich herstellen. </p>",
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "rich_text_dWrmf3": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "Subheading",
+        "title": "Talk about your brand",
+        "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_headline_jrWen9": {
+      "type": "ed-headline",
+      "disabled": true,
+      "settings": {
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "Subheading",
+        "title": "Heading"
+      }
+    },
+    "homepage_text_with_icon_section_AaWaM3": {
+      "type": "Homepage_text-with-icon-section",
+      "blocks": {
+        "item_teyacz": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/7e0f8f76862162146dd4c27fb79d3c5e.png",
+            "custom_icon_width": 50,
+            "title": "Zeitloses Design",
+            "content": "<p>Hochwertige Basics aus natürlichen Materialien – zeitloses Design, das in jeder Saison und über Jahre hinweg begeistert.</p>"
+          }
+        },
+        "item_WAaiEm": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/cde31ec7b5cf8495dda3f71a99e8ab33.png",
+            "custom_icon_width": 50,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Naturstoffe, umweltbewusste Produktion & klimaneutraler Versand – nachhaltige Mode, die aktiv zu einer besseren Zukunft beiträgt.</p>"
+          }
+        },
+        "item_PPq8dJ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/Sewing.png",
+            "custom_icon_width": 50,
+            "title": "Langlebige Qualität",
+            "content": "<p>Unsere Kleidung wird hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_teyacz",
+        "item_WAaiEm",
+        "item_PPq8dJ"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "background-image": "#607961",
+        "text_color": "#ffffff",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36
+      }
+    },
+    "rich_text_He7riC": {
+      "type": "rich-text",
+      "custom_css": [
+        "@media (max-width: 767px) {.content-box .heading span {font-size: 36px; }}",
+        ".content-box .heading span {font-weight: 500;}"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 90,
+        "padding_bottom": 90,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "mini-thumbnail-left": "shopify://shop_images/Vector.svg",
+        "subheading": "",
+        "title": "Wir spenden",
+        "content": "<p>Mit jedem Kauf unserer Geldbeutel unterstützt du nicht nur faire Produktion, sondern auch wichtige Hilfsprojekte. Seit 2022 spenden wir 5 % des Erlöses der Produkte, die in der Ukraine hergestellt werden, an die Organisation „<a href=\"https://rescuenow.ngo\" title=\"https://rescuenow.ngo\">Rescue Now</a>“, die Menschen vor Ort mit lebenswichtigen Gütern versorgt. Danke, dass du uns dabei hilfst, einen Unterschied zu machen.</p>",
+        "button_text": "Unsere Projekte",
+        "button_link": "shopify://pages/soziales",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "#1e3429",
+        "button_background": "#ffffff",
+        "button_border": "#1e3429",
+        "button_text_color": "#1e3429"
+      }
+    },
+    "hb_image_overview_xGbRwr": {
+      "type": "hb-image-overview",
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "check_box": false,
+        "image": "shopify://shop_images/14_4c6d4bac-6a83-4435-9a65-0247157801ad.png",
+        "mob_image": "shopify://shop_images/14_4c6d4bac-6a83-4435-9a65-0247157801ad.png",
+        "title": "Materialien",
+        "content": "<p>Bei Nordlicht setzen wir auf hochwertige Naturstoffe wie Bio-Baumwolle, Leinen, Tencel oder Wolle weil sie nicht nur angenehm auf der Haut sind, sondern auch im Einklang mit der Natur stehen. Diese Materialien sind biologisch abbaubar und können am Ende ihres Lebenszyklus wieder in den natürlichen Kreislauf zurückgeführt werden. Damit tragen sie zur Kreislaufwirtschaft bei – einem System, das Ressourcen schont, Abfall reduziert und die Umwelt schützt. Unsere Naturstoffe sind langlebig und nachhaltig produziert, sodass du mit jedem Kleidungsstück eine bewusste Wahl für dich und den Planeten triffst.</p>"
+      }
+    },
+    "hb_image_overview_YVN6zq": {
+      "type": "hb-image-overview",
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "check_box": true,
+        "image": "shopify://shop_images/produktion_nordlicht_588ffe58-9f69-45a0-8552-e522c0ab4d6d.jpg",
+        "mob_image": "shopify://shop_images/produktion_nordlicht_588ffe58-9f69-45a0-8552-e522c0ab4d6d.jpg",
+        "title": "Produktion",
+        "content": "<p>Unsere Kleidung wird in Portugal unter fairen Bedingungen produziert – das ist uns besonders wichtig. Faire Produktion bedeutet, dass alle, die an der Herstellung beteiligt sind, unter guten Arbeitsbedingungen arbeiten und gerecht bezahlt werden. </p><p>Das sorgt nicht nur für ein positives Arbeitsumfeld, sondern garantiert auch, dass die Menschen hinter unseren Produkten wertgeschätzt werden. </p><p>Faire Mode ist ein Schritt zu mehr Gerechtigkeit in der Modeindustrie und unterstützt eine nachhaltige Zukunft. Indem du dich für unsere fair produzierten Kleidungsstücke entscheidest, trägst du dazu bei, faire Arbeitsbedingungen weltweit zu stärken.</p>"
+      }
+    },
+    "hb_image_overview_aVgUtr": {
+      "type": "hb-image-overview",
+      "settings": {
+        "background": "",
+        "text_color": "",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "check_box": false,
+        "image": "shopify://shop_images/nordlicht_produziert_fair169.jpg",
+        "mob_image": "shopify://shop_images/nordlicht_produziert_fair169.jpg",
+        "title": "Zertifikate",
+        "content": "<p><strong>Wir bei Nordlicht sind GOTS-zertifiziert.</strong><br/><br/>Diese internationale Zertifizierung steht für höchste ökologische und soziale Standards in der Textilproduktion. Das GOTS-Siegel garantiert, dass unsere verwendeten Naturstoffe aus kontrolliert biologischem Anbau stammen und streng auf Schadstoffe geprüft werden. Gleichzeitig stellt es faire Arbeitsbedingungen entlang der gesamten Lieferkette sicher – vom Anbau bis zur Konfektion. Für dich als Käufer bedeutet das: Mit unseren zertifizierten Produkten entscheidest du dich für Qualität, Transparenz und Nachhaltigkeit – und für Kleidung, die nicht nur gut aussieht, sondern auch Gutes bewirkt.<br/><br/></p>"
+      }
+    },
+    "video_6JBxgp": {
+      "type": "video",
+      "custom_css": [
+        "@media (max-width: 767px) {.content-box .heading span {font-size: 36px; } .section__header p {text-align: left; }}",
+        ".content-box .heading span {font-weight: 500;}"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 62,
+        "padding_bottom": 90,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "mini-thumbnail-left": "shopify://shop_images/Clip_path_group.svg",
+        "title": "Made in Portugal",
+        "content": "<p>Unsere Kleidung entsteht unter fairen Bedingungen in Portugals besten Manufakturen. Mit 100% Bio-Baumwolle und zertifizierten Produkten bieten wir dir höchste Qualität. Schau dir unser Video an und erhalte exklusive Einblicke in unsere faire Produktion.</p>",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/085c788845ea42a38fab191e45ff583b.mp4",
+        "image": "shopify://shop_images/image_137.png",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_custom_q98JHR": {
+      "type": "video-custom",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "title-left": "Über 80.000+ 5 Sterne Bewertungen",
+        "content-left": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>",
+        "background": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "hb_sustainability_banner_x9f8Jq",
+    "rich_text_dWrmf3",
+    "ed_headline_jrWen9",
+    "homepage_text_with_icon_section_AaWaM3",
+    "rich_text_He7riC",
+    "hb_image_overview_xGbRwr",
+    "hb_image_overview_YVN6zq",
+    "hb_image_overview_aVgUtr",
+    "video_6JBxgp",
+    "video_custom_q98JHR"
+  ]
+}

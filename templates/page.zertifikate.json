@@ -1,0 +1,256 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "rich_text_8LnrBY": {
+      "type": "rich-text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Unsere Zertifikate",
+        "content": "<p>Wir versprechen nicht nur “nachhaltig” zu sein sondern lassen uns unabhängig zertifizieren. Wir arbeiten mit höchsten Nachhaltigkeitsstandards. Als Innovationstreiber arbeiten wir bei  NORDLICHT kontinuierlich daran, unsere Textilien noch umwelt- und  sozialverträglicher herzustellen. Unsere GOTS-zertifizierten Produkte sind fair und ökologisch. Gut für dich – Gut für die Umwelt.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_kyA3Xr": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_RJzEcq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/2_84c39094-135d-4295-ba18-0511c3f5a373.png",
+            "tab_label": "Item",
+            "subheading": "",
+            "title": "Auf uns kannst du dich verlassen.",
+            "content": "<p>Die Begriffe Fairness, Transparenz und Nachhaltigkeit sind so eng mit unserer Unternehmensphilosophie verbunden, dass es für uns zum Selbstverständnis gehört, dir ein Produkt anzubieten, welches beste Qualität hat, unter fairen Arbeitsbedingungen sowie ressourcenschonend hergestellt wird. Trotzdem möchten wir dir deinen qualitätsbewussten Einkauf erleichtern und genau diese Werte auch durch unsere Zertifizierungen belegen.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_RJzEcq"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_7gjcWw": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_fzthyK": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1_60720344-5e80-4345-92fe-19cb37356fd9.png",
+            "tab_label": "Item",
+            "subheading": "zertifikate",
+            "title": "Wir sind GOTS zertifiziert",
+            "content": "<p>GOTS (Global Organic Textile Standard) ist ein Textil-Siegel, dass seit 2008 einen kontrollierbaren Standard hinsichtlich sozialer und ökologischer Verantwortung in der Textilproduktion definiert. Artikel mit GOTS-Zertifizierung stellen einen besonders hohen umweltverträglichen Standard unserer Kleidung und Textilien sicher – angefangen von der Gewinnung textiler Rohfasern über Färbung bis hin zur Manufaktur wird hier Vertrauen und Sicherheit entlang der ganzen textilen Produktionskette transparent abgebildet.<br/><br/>Ein weiteres wichtiges Merkmal ist das Einhalten von Mindeststandards sozialer Aspekte entlang der gesamten Textilkette. Faire Löhne und Schutz der Arbeiter*innen, keine Zwangs- oder Kinderarbeit, keine Misshandlung oder Diskriminierung sind zentrale Bestandteile der Prüfung. Weitere Informationen und eine Übersicht der wichtigsten Anforderungen sowie Umwelt- und Sozialkriterien findest du <a href=\"https://global-standard.org/the-standard\" title=\"gots\">hier</a>. Bei NORDLICHT sind alle Kleidungsstücke aus GOTS zertifizierten Materialien hergestellt. Gut für dich, gut für die Umwelt.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_fzthyK"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_cqXHcC": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_NrFNak": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/2_ca138187-97d4-4030-82b3-d05698904dbe.png",
+            "tab_label": "Item",
+            "subheading": "zertifikate",
+            "title": "Responsible Wool Standard (RWS)",
+            "content": "<p>Der Responsible Wool Standard (RWS) steht für Wolle, die nicht nur weich, sondern auch verantwortungsvoll ist. Das Siegel stellt sicher, dass Schafe artgerecht gehalten werden – ohne Mulesing und mit Rücksicht auf ihr Wohlbefinden. Gleichzeitig werden nachhaltige Weidewirtschaft und eine transparente Lieferkette gefördert. RWS-zertifizierte Wolle bedeutet Qualität mit Respekt – für die Tiere, die Natur und eine bessere Zukunft.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_NrFNak"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_Mg8JX8": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_ajLiH3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/3_2a31db65-7a64-4a94-a382-6a8d403f49b7.png",
+            "tab_label": "Item",
+            "subheading": "Zertifikate",
+            "title": "Global Recycled Standard",
+            "content": "<p>Der Global Recycled Standard (GRS) ist ein Zertifizierungssystem, das die Rückverfolgbarkeit und den Recyclinganteil von Materialien in der Textil- und Modeindustrie sicherstellt. Er fördert die Verwendung von recycelten Rohstoffen und setzt strenge Anforderungen an ökologische und soziale Standards entlang der gesamten Lieferkette. GRS-zertifizierte Produkte garantieren, dass sie aus recyceltem Material stammen, während Tierschutz, Umweltschutz und faire Arbeitsbedingungen gewährleistet sind. Mit GRS-zertifizierten Materialien setzt Nordlicht ein Zeichen für Nachhaltigkeit und Transparenz in der Produktion.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_ajLiH3"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 32,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_NTnTAi": {
+      "type": "rich-text",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "",
+        "content": "<h1>NORDLICHT steht für Naturprodukte, sozial fair und ökologisch produziert. Gut für dich – Gut für die Umwelt.</h1>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "#d8e0c1",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_8LnrBY",
+    "ed_image_with_text_kyA3Xr",
+    "ed_image_with_text_7gjcWw",
+    "ed_image_with_text_cqXHcC",
+    "ed_image_with_text_Mg8JX8",
+    "rich_text_NTnTAi"
+  ]
+}

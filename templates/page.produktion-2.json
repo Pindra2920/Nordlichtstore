@@ -1,0 +1,175 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_L9EXFJ": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Header_Startseite_Shopify_2160_x_800_px_10.png",
+        "subheading": "Produktionspartner",
+        "title": "Shirts & Sweats",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UDTRRd": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Standort:</strong> Portugal<br/><strong>Mitarbeitende:</strong> 260<br/><strong>Gründung:</strong> 1966<br/><strong>Produkte:</strong> Gewebte & gestrickte Stoffe<br/><strong>Letzter Besuch durch Nordlicht:</strong> 2024<br/></p><h2>Ein Blick hinter die Kulissen</h2><p>Seit über 55 Jahren entstehen in diesem Familienbetrieb hochwertige Kleidungsstücke – gefertigt mit technischer Präzision, modernen Fertigungslösungen und einem klaren Bekenntnis zu Verantwortung und Qualität.</p><p>Der Betrieb zählt zu unseren erfahrensten Partnern und begleitet sämtliche Schritte der Textilproduktion unter einem Dach – von der ersten Designidee bis zur Endkontrolle. Besonders die Kombination aus automatisierten Prozessen und langjährigem Know-how macht diesen Standort so wertvoll. Rund 260 Mitarbeitende – 176 Frauen und 85 Männer – arbeiten entlang der gesamten textilen Wertschöpfungskette.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_X7iMab": {
+      "type": "gallery",
+      "blocks": {
+        "image_bcGPU3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/nordlicht_produziert_fair10.jpg",
+            "caption": ""
+          }
+        },
+        "image_7zegTh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/musselin_hemd_gruen_herren36.jpg",
+            "caption": ""
+          }
+        },
+        "image_tV3GAW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_11.png",
+            "caption": ""
+          }
+        },
+        "image_bC7y38": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_16.png",
+            "caption": ""
+          }
+        },
+        "image_469X9T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/nordlicht_produziert_fair8.jpg",
+            "caption": ""
+          }
+        },
+        "image_T9Dpfi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1600x1600_10.png",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bcGPU3",
+        "image_7zegTh",
+        "image_tV3GAW",
+        "image_bC7y38",
+        "image_469X9T",
+        "image_T9Dpfi"
+      ],
+      "name": "Gallery",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BJPiJn": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2>Nachhaltigkeit – kein Versprechen, sondern Praxis</h2><p>Der Betrieb ist umfassend zertifiziert und geht in vielen Bereichen über gesetzliche Anforderungen hinaus:<br/><br/><strong>Zertifizierungen:</strong> GOTS, OCS, RCS, GRS, Regenagri, OEKO-TEX® Standard 100, OEKO-TEX® STEP, SMETA</p><ul><li>Umsetzung eines Energieeinsparplans, moderne LED-Systeme, Umstieg auf elektrische Systeme</li><li>Regelmäßige Prüfung von CO₂-Emissionen, Wasser- & Chemikalienverbrauch</li><li>Recycling, strikte Abfalltrennung, papierfreie Prozesse</li><li>Bewusstseinsschaffung und Initiativen für Mitarbeitende & lokale Gemeinschaften<br/></li></ul><h3>Was dort für Nordlicht entsteht</h3><p>In diesem Betrieb entstehen für Nordlicht Kleidungsstücke aus Web- und Maschenstoffen – darunter T-Shirts, Tops, Hosen, Kleider, Longsleeves, Sweater und Sweathosen. Besonders im Einsatz: weiche Jersey Qualitäten. Jede Bestellung wird sorgfältig geprüft und nachhaltig verpackt.</p><h3>Warum wir diesen Partner gewählt haben</h3><p>Hier treffen Erfahrung und Haltung auf Innovationskraft: Dieser Partnerbetrieb steht für faire Fertigung, technologische Weiterentwicklung und soziale Verantwortung. Gemeinsam arbeiten wir an einem Ziel – Kleidung, die nachhaltig entsteht, überzeugt und lange begleitet.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "#ffffff",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_new_q6UwRb": {
+      "type": "video-new",
+      "name": "Advanced Section Video",
+      "settings": {
+        "show_desktop": true,
+        "show_mobile": true,
+        "heading_text": "Meet Georgina",
+        "description_text": "Vielleicht habt ihr sie schon auf unserer Website gesehen, denn Georgina begleitet uns schon länger. Seit über 30 Jahren arbeitet sie in der Textilbranche und bringt dabei jede Menge Erfahrung mit. Ihre große Leidenschaft? Die Qualitätskontrolle: Jedes Kleidungsstück geht durch ihre Hände, bevor es an euch rausgeht.",
+        "button_link": "https://nordlichtstore.com/pages/meet-the-makers",
+        "button_text": "MEET THE MAKERS",
+        "left_bg_color": "#f9f9f9",
+        "right_bg_color": "#f7f6f1",
+        "text_color": "#333333",
+        "button_color": "#ffffff",
+        "button_bg_color": "#425f49",
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/cf9668d265864e9ebe4cbe9ce9d5c886.mp4",
+        "image": "shopify://shop_images/produktion_nordlicht_588ffe58-9f69-45a0-8552-e522c0ab4d6d.jpg",
+        "disable_left_on_mobile": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_L9EXFJ",
+    "rich_text_UDTRRd",
+    "gallery_X7iMab",
+    "rich_text_BJPiJn",
+    "video_new_q6UwRb"
+  ]
+}

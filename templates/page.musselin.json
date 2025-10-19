@@ -1,0 +1,574 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_new2_BcUDNg": {
+      "type": "image-with-text-new2",
+      "blocks": {
+        "item_WELzDP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nordlicht_bluse_hose369.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Musselin Kleidung",
+            "content": "<p>Musselin steht für Leichtigkeit und Komfort – weich, luftig und perfekt für jede Jahreszeit. Der Stoff ist atmungsaktiv, sanft zur Haut und sorgt für ein entspanntes Tragegefühl. Unsere Musselin-Mode aus 100 % GOTS-zertifizierter Bio-Baumwolle wird in Portugal fair und nachhaltig gefertigt. </p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_WELzDP"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "section-bg-color": "#1e342a",
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_new2_RNr7JJ": {
+      "type": "image-with-text-new2",
+      "blocks": {
+        "item_UwCfQA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Nordlicht_Hose_Lejasd.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Musselin Kleidung",
+            "content": "<p>Musselin steht für Leichtigkeit und Komfort – weich, luftig und perfekt für jede Jahreszeit. Der Stoff ist atmungsaktiv, sanft zur Haut und sorgt für ein entspanntes Tragegefühl. Ob Blusen, Hosen, Röcke oder Kleider – Musselin verleiht jedem Outfit eine natürliche, fließende Leichtigkeit.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_UwCfQA"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "section-bg-color": "#1e342a",
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_yNqwmA": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Fair & Nachhaltig",
+        "content": "<p>Kleidung, die sich so gut anfühlt wie sie aussieht – fair, nachhaltig und mit Liebe gefertigt. Unsere Musselin-Mode aus 100 % GOTS-zertifizierter Bio-Baumwolle schenkt dir ein müheloses, leichtes Tragegefühl und wird in Portugal unter höchsten Sozial- und Umweltstandards produziert. Kombiniere luftige Blusen, fließende Palazzo-Hosen oder leichte Shorts zu deinem ganz persönlichen Wohlfühl-Look – stilvoll, zeitlos und bewusst. Fühle den Unterschied!</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_shop_the_look_new_RKcWxe": {
+      "type": "section-shop-the-look-new",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/Nordlicht-Musselin-Outfitb.jpg",
+        "title": "Shop The Look",
+        "shop_the_look_products": [
+          "musselin-bluse-fenja-gruen-aus-100-bio-baumwolle",
+          "musselin-hose-leja-gruen-aus-100-bio-baumwolle"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": false,
+        "c_box_heading": "",
+        "c_box_text": "",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_N6jxFf": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_dycFKp": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-sets",
+            "label": "",
+            "button_text": "Musselin sets",
+            "button_url": "shopify://collections/musselin-sets"
+          }
+        }
+      },
+      "block_order": [
+        "collection_dycFKp"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "Musselin Sets",
+        "subheading": "MIX & MATCH",
+        "content": "<p>Stelle dein Musselin-Set individuell zusammen – mit weichen Oversize-Blusen, Shirts und Tops kombiniert mit fließenden Palazzo-Hosen, luftigen Shorts oder Röcken. Die harmonisch abgestimmten Farben und vielseitigen Schnitte bieten dir endlose Mix-&-Match-Möglichkeiten für einen entspannten, stilvollen Look.</p>",
+        "products_count": 12,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_tqRDcT": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_titEyq": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-hosen",
+            "label": "",
+            "button_text": "Musselin hosen",
+            "button_url": "shopify://collections/musselin-hosen"
+          }
+        }
+      },
+      "block_order": [
+        "collection_titEyq"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "Musselin Hosen",
+        "subheading": "MIX & MATCH",
+        "content": "<p>Stelle dein Musselin-Set individuell zusammen – mit weichen Oversize-Blusen, Shirts und Tops kombiniert mit fließenden Palazzo-Hosen, luftigen Shorts oder Röcken. Die harmonisch abgestimmten Farben und vielseitigen Schnitte bieten dir endlose Mix-&-Match-Möglichkeiten für einen entspannten, stilvollen Look.</p>",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_48JWqr": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_cQfBfW": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-blusen",
+            "label": "",
+            "button_text": "Musselin Blusen",
+            "button_url": "shopify://collections/musselin-blusen"
+          }
+        }
+      },
+      "block_order": [
+        "collection_cQfBfW"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "Musselin Blusen",
+        "subheading": "MIX & MATCH",
+        "content": "<p>Entdecke Musselin-Oberteile – von Oversize-Blusen bis Crop Tops und Shirts. Luftig, vielseitig kombinierbar und perfekt für deinen Frühlingslook!</p>",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_rich_text_new_f7CyeB": {
+      "type": "section-rich-text-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "mini-thumbnail-left": "shopify://shop_images/cotton_142a6f69-3338-42b7-9422-aff04a0f0d1a.png",
+        "subheading": "",
+        "title": "Made in Portugal",
+        "content": "<p>Unsere Musselin-Kleidung besteht aus 100% Bio-Baumwolle, wird unter fairen Bedingungen in Portugal produziert und ist GOTS-zertifiziert.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "#425f49",
+        "text_color": "#ffffff",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_featured_collections_new_AHhFAV": {
+      "type": "section-featured-collections-new",
+      "blocks": {
+        "collection_8HfeeR": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-blusen",
+            "cfb-title": "",
+            "cfb-text": "<p>Entdecke Musselin-Oberteile – von Oversize-Blusen bis Crop Tops und Shirts. Luftig, vielseitig kombinierbar und perfekt für deinen Frühlingslook!</p>",
+            "cfb-btntext": "Alle Oberteile",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_8HfeeR"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": true,
+        "title": "Musselin Sets",
+        "subheading": "MIX & MATCH",
+        "content": "<p>Stelle dein Musselin-Set individuell zusammen – mit weichen Oversize-Blusen, Shirts und Tops kombiniert mit fließenden Palazzo-Hosen, luftigen Shorts oder Röcken. Die harmonisch abgestimmten Farben und vielseitigen Schnitte bieten dir endlose Mix-&-Match-Möglichkeiten für einen entspannten, stilvollen Look.</p>",
+        "products_count": 3,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_featured_collections_new_gbM7t4": {
+      "type": "section-featured-collections-new",
+      "blocks": {
+        "collection_zU8UUU": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-hosen",
+            "cfb-title": "Musselin Hosen",
+            "cfb-text": "<p>Entdecke Musselin-Hosen – von fließenden Palazzo-Hosen bis luftigen Shorts und Culottes. Bequem, stilvoll und perfekt für jede Gelegenheit!</p>",
+            "cfb-btntext": "Alle Unterteile",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_zU8UUU"
+      ],
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "",
+        "subheading": "",
+        "content": "",
+        "products_count": 3,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_QGQBxb": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_eJ46ir": {
+          "type": "collection",
+          "settings": {
+            "collection": "musselin-kleider",
+            "label": "",
+            "button_text": "Musselin Kleider",
+            "button_url": "shopify://collections/musselin-kleider"
+          }
+        }
+      },
+      "block_order": [
+        "collection_eJ46ir"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "enable-header-style-2": false,
+        "title": "Musselin Kleider",
+        "subheading": "zum wohlfühlen",
+        "content": "<p>Entdecke Musselin-Kleider – von luftigen Maxikleidern bis hin zu verspielten Volant-Styles. Ob mit betonter Taille, praktischen Taschen oder in locker-weiten Schnitten – sie sind leicht, bequem und perfekt für warme Tage!</p>",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_shop_the_look_new_8EnezQ": {
+      "type": "section-shop-the-look-new",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/nachhaltigemusselinkleidungt112.jpg",
+        "title": "Musselin Kleider",
+        "shop_the_look_products": [
+          "musselin-kleid-alma-lang-salbei-aus-100-bio-baumwolle",
+          "musselin-kleid-elin-gruen-aus-100-bio-baumwolle"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": false,
+        "c_box_heading": "Kleider aus Bio-Musselin",
+        "c_box_text": "<p>Weich, atmungsaktiv und nachhaltig – zeitloser Stil zum Wohlfühlen 🌿</p>",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "section_text_with_icons_new_9fHzWF": {
+      "type": "section-text-with-icons-new",
+      "blocks": {
+        "item_nYefCi": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-01.png",
+            "custom_icon_width": 62,
+            "title": "Zeitloses Design",
+            "content": "<p>Hochwertige Basics aus natürlichen Materialien – zeitloses Design, das in jeder Saison und über Jahre hinweg begeistert.</p>"
+          }
+        },
+        "item_km6qJr": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-02.png",
+            "custom_icon_width": 62,
+            "title": "Gut für die Umwelt",
+            "content": "<p>Naturstoffe, umweltbewusste Produktion & klimaneutraler Versand – nachhaltige Mode, die aktiv zu einer besseren Zukunft beiträgt.</p>"
+          }
+        },
+        "item_jyH7dQ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-customer-support",
+            "custom_icon": "shopify://shop_images/c-icon-03.png",
+            "custom_icon_width": 62,
+            "title": "Langlebige Qualität",
+            "content": "<p>Unsere Kleidung wird hergestellt in Portugals besten Manufakturen – langlebige Qualität, die Generationen überdauert.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_nYefCi",
+        "item_km6qJr",
+        "item_jyH7dQ"
+      ],
+      "settings": {
+        "background": "#425f49",
+        "text_color": "#ffffff",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "section_shop_the_look_new_mkXTej": {
+      "type": "section-shop-the-look-new",
+      "disabled": true,
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "show-color-variant": true,
+        "c_image": "shopify://shop_images/small-img.png",
+        "main_image": "shopify://shop_images/nordlicht-musselin93_dbf9b0fd-d640-43c6-965e-bbbd8a237898.jpg",
+        "title": "Accessoires",
+        "shop_the_look_products": [
+          "scrunchie-flieder-aus-100-bio-baumwolle",
+          "schal-gruen-aus-100-bio-baumwolle"
+        ],
+        "add_vertical_spacing": true,
+        "block-reverse": true,
+        "c_box_heading": "Topseller: Musselin Scrunchie",
+        "c_box_text": "<p>Entdecke Musselin-Schals und Musselin-Haargummis – weich, luftig und ideal kombinierbar für einen natürlichen Look.</p>",
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "size_chart_page_title": "Size Chart",
+        "size_chart_page": "",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_new2_BcUDNg",
+    "image_with_text_new2_RNr7JJ",
+    "rich_text_yNqwmA",
+    "section_shop_the_look_new_RKcWxe",
+    "featured_collections_N6jxFf",
+    "featured_collections_tqRDcT",
+    "featured_collections_48JWqr",
+    "section_rich_text_new_f7CyeB",
+    "section_featured_collections_new_AHhFAV",
+    "section_featured_collections_new_gbM7t4",
+    "featured_collections_QGQBxb",
+    "section_shop_the_look_new_8EnezQ",
+    "section_text_with_icons_new_9fHzWF",
+    "section_shop_the_look_new_mkXTej"
+  ]
+}

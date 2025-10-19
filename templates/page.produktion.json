@@ -1,0 +1,299 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "image_with_text_overlay_new_hggFVA": {
+      "type": "image-with-text-overlay-new",
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "ov-image": "shopify://shop_images/icon-01.png",
+        "ov-subheading": "",
+        "ov-heading": "",
+        "ov-text": "<p>Wirf einen Blick hinter die Kulissen der nachhaltigen Nordlicht Welt. Erhalte Einblicke direkt aus den Produktionsstätten in Portugal. In unserem Travel Journal erlebst du die faszinierende Symbiose aus modernster Technologie und der warmen Atmosphäre eines Familienbetriebs. Reise mit uns vom Ursprung unserer Kleidung in der Fabrik bis hin zum finalen, nachhaltigen Produkt.</p>",
+        "ov-text2": "",
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/produktion-bg.png",
+        "image-m": "shopify://shop_images/mobile-bg.png",
+        "subheading": "travel journal",
+        "title": "Portugal",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "section-bg-color": "#ffffff",
+        "box-bg-color": "#607961",
+        "box-text-color": "#f1f1f1",
+        "box-heading-color": "#1e3429",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "padding_bottom": 0,
+        "padding_bottom-m": 0,
+        "box-width": "937.68",
+        "box-margin": "8.3",
+        "box-margin-mobile": "19"
+      }
+    },
+    "image_with_text_new_PwycFk": {
+      "type": "image-with-text-new",
+      "blocks": {
+        "item_TcJaxG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Hangtags_2.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Die Anreise",
+            "content": "<p>Wir besuchen unsere Lieferanten regelmäßig, um die Qualität und Passformen der Kollektion zu gewährleisten. Unsere Entdeckungsreise beginnt in der Nähe von Porto, wo uns ein herzlicher Empfang von unserem Produktionspartner erwartet. Die Vorfreude ist spürbar, als wir uns auf den Weg zu einem Familienbetrieb machen, der seit 1981 hochwertige Produkte herstellt. Hier, in Portugal, hat sich die lokale Industrie in den letzten Jahren verstärkt auf nachhaltige Praktiken konzentriert. Durch die Nutzung erneuerbarer Energiequellen und umweltfreundlicher Produktionsverfahren trägt sie aktiv dazu bei, den ökologischen Fußabdruck zu minimieren.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_TcJaxG"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 120,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "show-bottom-dot": false,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_new_9p6FMi": {
+      "type": "image-with-text-new",
+      "blocks": {
+        "item_g87BKY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Garn_Muster_1.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Handwerkliche Tradition",
+            "content": "<p>Die zweite Generation führt das Familienunternehmen, das sich der handwerklichen Tradition verpflichtet hat. In einer idyllischen Umgebung arbeiten hier engagierte Mitarbeiter:innen. Portugal, mit seiner langen Tradition in der Textilproduktion und hochqualifizierten Handwerkskunst, ermöglicht die Verbindung von Tradition und modernen Produktionsmethoden. Dies führt nicht nur zu hochwertiger, langlebiger Kleidung, sondern unterstreicht auch das Engagement für Nachhaltigkeit.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_g87BKY"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "show-bottom-dot": false,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_new_Hyj3ae": {
+      "type": "image-with-text-new",
+      "blocks": {
+        "item_Lpc3kb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Naehmaschine_2.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Zweite Produktionsstätte",
+            "content": "<p>Unsere Reise führt weiter zur zweiten Produktionsstätte, die sich auf die Herstellung von gewebten Produkten spezialisiert hat und gleichzeitig stolz auf ihre GOTS-Zertifizierung ist. Diese Zertifizierung steht für strenge ökologische und soziale Standards. Hier erleben wir nicht nur handwerkliche Kunst und Präzision, sondern auch einen Beitrag zu einer nachhaltigen und ethisch verantwortlichen Produktionskette.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_Lpc3kb"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "show-bottom-dot": false,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_new_Hq6498": {
+      "type": "image-with-text-new",
+      "blocks": {
+        "item_gJFKtG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Team_Nordlicht_5klein.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Finale Kollektion",
+            "content": "<p>Nachdem die finalen Entscheidungen für die Kollektion getroffen wurden, endet die Reise in einem inspirierenden Rundgang durch beide Produktionsstätten. Hier enthüllt sich nicht nur die kunstvolle Herstellung unserer Kollektionen, sondern auch das Engagement für Ethik und Umweltbewusstsein. Familienbetriebe in der Textilindustrie Portugals setzen nicht nur auf handwerkliches Geschick, sondern auch auf soziale Verantwortung. Die Arbeitsbedingungen sind sorgfältig kontrolliert, und die faire Entlohnung der Arbeiter:innen steht im Mittelpunkt. Dies trägt zu einer ethisch verantwortlichen Produktionskette bei. Die kurzen Lieferketten vor Ort minimieren nicht nur den Transportaufwand, sondern tragen auch zur Reduzierung des CO2-Fußabdrucks bei. Dieser Rundgang bietet somit nicht nur einen Einblick in die Welt der Modeherstellung, sondern auch in eine nachhaltige und sozial verantwortliche Zukunft der Textilindustrie.</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_gJFKtG"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "show-bottom-dot": true,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_new_tDNmDL": {
+      "type": "image-with-text-overlay-new",
+      "custom_css": [
+        "@media only screen and (max-width: 767px) {.c-text-box-overlay {padding: 48px 24px; }}"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "ov-subheading": "Portugals Modeindustrie",
+        "ov-heading": "Nachhaltigkeit und Handwerkskunst",
+        "ov-text": "<p>Portugal hat sich in der Modeindustrie auf Umweltbewusstsein und Nachhaltigkeit fokussiert, durch erneuerbare Energiequellen und umweltfreundliche Produktionsverfahren. Die Expertise hochqualifizierter Handwerker verbindet Tradition mit modernen Methoden, wodurch langlebige Kleidung entsteht und die soziale Verantwortung betont wird.</p>",
+        "ov-text2": "<p>Familienbetriebe gewährleisten kontrollierte Arbeitsbedingungen und faire Entlohnung, was zu einer ethischen und nachhaltigen Produktionskette beiträgt. Die Nähe der Produktionsstätten ermöglicht kurze Lieferketten, reduziert den CO2-Fußabdruck und fördert die Gesamtnachhaltigkeit des Produktionsprozesses.</p>",
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/Background2.png",
+        "image-m": "shopify://shop_images/Background-mobile2.png",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "section-bg-color": "#f5f1e0",
+        "box-bg-color": "#ffffff",
+        "box-text-color": "#000000",
+        "box-heading-color": "#1e3429",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "padding_bottom": 120,
+        "padding_bottom-m": 60,
+        "box-width": "1098",
+        "box-margin": "9.9",
+        "box-margin-mobile": "0.3"
+      }
+    },
+    "ed_spacing_section_KGebVC": {
+      "type": "ed-spacing-section",
+      "name": "Spacing Section",
+      "settings": {
+        "background": "#f5f1e0",
+        "text_color": "rgba(0,0,0,0)",
+        "space_top": 65,
+        "space_bottom": 65,
+        "space_top_mobile": 20,
+        "space_bottom_mobile": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_new_hggFVA",
+    "image_with_text_new_PwycFk",
+    "image_with_text_new_9p6FMi",
+    "image_with_text_new_Hyj3ae",
+    "image_with_text_new_Hq6498",
+    "image_with_text_overlay_new_tDNmDL",
+    "ed_spacing_section_KGebVC"
+  ]
+}

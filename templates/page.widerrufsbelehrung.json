@@ -1,0 +1,44 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_rRgKaA": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Widerrufsbelehrung",
+        "content": "<p>Widerrufsbelehrung & Widerrufsformular</p><p><br/><strong>Bitte melde deine Retoure über das NORDLICHT Retourenportal an</strong>: <a href=\"https://nordlichtstore.returnsportal.online/\" title=\"https://nordlichtstore.returnsportal.online/\">https://nordlichtstore.returnsportal.online/</a></p><p><br/>Verbrauchern steht ein Widerrufsrecht nach folgender Maßgabe zu, wobei Verbraucher jede natürliche Person ist, die ein Rechtsgeschäft zu Zwecken abschließt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können:<br/>A. Widerrufsbelehrung<br/>Widerrufsrecht<br/><br/>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.<br/><br/>Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die letzte Ware in Besitz genommen haben bzw. hat.<br/><br/>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Nordlicht Naturtextilien GmbH, Kienhainweg 5, 91550 Dinkelsbühl, Deutschland (dies ist nicht die Retourenadresse), Tel.: 01590 1378943, E-Mail: mail@nordlichtstore.com) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.<br/><br/>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.<br/>Folgen des Widerrufs<br/><br/>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet. Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.<br/><br/>Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns oder an Nordlicht Naturtextilien GmbH, z.Hd. STL Logistik, Am Stückelgarten 2 98617 Meiningen, Deutschland zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden.<br/><br/>Sie tragen die unmittelbaren Kosten der Rücksendung der Waren.<br/><br/>Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.<br/>Allgemeine Hinweise<br/><br/>1) Bitte vermeiden Sie Beschädigungen und Verunreinigungen der Ware. Senden Sie die Ware bitte in Originalverpackung mit sämtlichem Zubehör und mit allen Verpackungsbestandteilen an uns zurück. Verwenden Sie ggf. eine schützende Umverpackung. Wenn Sie die Originalverpackung nicht mehr besitzen, sorgen Sie bitte mit einer geeigneten Verpackung für einen ausreichenden Schutz vor Transportschäden.<br/>2) Senden Sie die Ware bitte nicht unfrei an uns zurück.<br/>3) Bitte beachten Sie, dass die vorgenannten Ziffern 1-2 nicht Voraussetzung für die wirksame Ausübung des Widerrufsrechts sind.<br/>B. Widerrufsformular<br/><br/>Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden es uns per E-Mail oder legen es der Retoure bei.<br/>E-Mail: service@nordlichtstore.com<br/><br/>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)<br/><br/>_______________________________________________________<br/><br/>_______________________________________________________<br/><br/>Bestellt am (*) ____________ / erhalten am (*) __________________<br/><br/>________________________________________________________<br/>Name des/der Verbraucher(s)<br/><br/>________________________________________________________<br/>Anschrift des/der Verbraucher(s)<br/><br/>________________________________________________________<br/>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)<br/><br/>_________________________<br/>Datum<br/><br/>(*) Unzutreffendes streichen<br/></p>",
+        "button_text": "Retourenportal",
+        "button_link": "https://nordlichtstore.returnsportal.online/",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_border": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_rRgKaA"
+  ]
+}

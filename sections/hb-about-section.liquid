@@ -1,0 +1,239 @@
+{{ 'hb-about-section.css' | asset_url | stylesheet_tag }}
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: {{section.settings.text_color -}};
+    background: {{section.settings.background -}};
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+<div class="hb_about_section">
+  <div class="page-width">
+    <div class="hb_about_section__wrapper">
+      <div class="hb_about_section__main--wrapper">
+        <div class="hb_about_section__images--alpha">
+          {% for block in section.blocks %}
+            <div class="hb_about_section__image--texts--wrap">
+              {%- if block.settings.image != blank -%}
+                <div class="hb_about_section__image">
+                  <img src="{{ block.settings.image |  image_url: width: "600x"  }}" alt="">
+                </div>
+              {%- endif -%}
+              <div class="hb_about_section__image--texts">
+                <div class="hb_about_section__border"></div>
+                {%- if block.settings.image_title != blank -%}
+                  <h3 class="hb_about_section__image--title">{{ block.settings.image_title }}</h3>
+                {%- endif -%}
+                {%- if block.settings.pre_title != blank -%}
+                  <h5 class="hb_about_section__image--pre-title">{{ block.settings.pre_title }}</h5>
+                {%- endif -%}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+        <div class="hb_about_section__texts--beta">
+          <div class="hb_about_section__icon--texts-wrap">
+            <div class="hb_about_section__text--icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                width="56"
+                height="54"
+                viewBox="0 0 56 54"
+                fill="none"
+              >
+                <rect width="56" height="54" fill="url(#pattern0_24_4686)"/>
+                <defs>
+                <pattern id="pattern0_24_4686" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_24_4686" transform="matrix(0.0166667 0 0 0.0172414 -0.3 -0.293103)"/>
+                </pattern>
+                <image id="image0_24_4686" width="122" height="93" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHoAAABdCAIAAADlkuU9AAAAAXNSR0IArs4c6QAAAERlWElmTU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAeqADAAQAAAABAAAAXQAAAADV/2VdAAAFN0lEQVR4Ae2bTUhUURTHx2hTuemDjArCjzZi00qkFiVRUUjQtIjoYyEFSeRK0p2SuwxXRhgEQkVEmxFCiorQFoW4ysRNagQVJdTKaml/uXA5cx8zXmfOPXOtM4vhvHfPnPPu75137r3nvqlYXFxM6UeKwBopR+pniYDiFo0Dxa24RQmIOtPoVtyiBESdaXQrblECos40uhW3KAFRZxrdiluUgKgzjW7FLUpA1JlGt+IWJSDqTKNbcYsSEHWm0a24RQmIOtPoVtyiBESdaXSL4l4r6i2V+v5z/tuPeRanles31O6oZjElZkQINyhnx0beTI5D4O3b/nTTyQMte3c38JoNZK0i9FtUC39+PXj2ODv6JFAHjNl0XUPbqdb4gz0sbrDuHOie/fIxKGtjvHLdhsuZ1qNNhwR8Fe0iIG5J1rb/HWevxkw8YO6+fvdGMq6Ramu278KzbwEVJ2AMmPv66cX4K9xUauFOdqh2Z3W0WSVUdCNZD2aHKAiAbsu0Vm3aSk+WLt9/+ghjA7WDe3mzvZeeiUcONe92EOAB77nYxc4aHC8cP4MEQoFOzky9+zBFz8QjB8H9PPcZx6PtEOHtP+7l+WOnqc3h1yP0MB45CO73s9O0h5gw0MMQMmIcMxNrGRN8K0clBMFNn2VQkFmDHMmdAiZH6Ri4B8FNl441UutsTHgo0IXfOTMW2lRGOQjusvQnxDjM3pF/Bzc7mhAGFXcIqnltKu68aEI0KO4QVPPaVNx50YRoUNwhqOa1GbAimNdnKoVV/tupCayADjc2O4sgLJFeToyizrevodEppeIkKl+TM9PpuvpM8wm6jCzgK6qmMuC+0tdhl3zgTivUOOx/eMsAwkJ8eGzkdme/OcRPsFNhyq0oQqGpr7032kJrvnssnUwA1LI21wS+BiK+LWuLGPpGRonRqJlDyE7R0ZyP/FsaN3JIksjs56XdNfPttFr9ZNUpecb5bYSH0rhXmnCtvhUsxOQZ2xStII0bY6PDArUOM1riO1n3sPpOwQ9GkmccyxEeSuMGU7rVAL49l7osF8iUODTtvAUbCNh+s5qQnS0F2xSzUIaZCaZ3gGUytaVpGGGmca9n0JTLscNL0wVkbL9hmEVldTW+P2U6WAbccAx2DmgakgWaVt3Mj/YLsnQycdz/b4eKW/SOK+5VjptuVKIrGPFEOxS3M/7optvw6HvVxi1xExC9On7cTikjvUrevJahzowbBVKaTLBmEZu6oUwog6wUL5y4sQZxXsOUXPjhhVgKYttm5nc/qfGiZTbcqIjiDWN6HYhrZ3+AtvLKeKRogRBPFS0G8PoqxRobbpSqaRrBurHjXM6LqaVc5bK/dZ4qWl1Z9reSCjy4MRuhwYUO4DVMsayNO+14zxxskYTo74unZmI3AYxj5BCZNILbjL8rONtD2MaMM5MADg9uZyMGh9cGuv3veXGac6gO5v5TBHbwSEmOzyu9ch7c2Bqn8zAn3FZ6TUXrgzX2i2nZtmhTgX7Ik7tlUkdhBPhLTuSscf1sf4Wi7ywU5sLeinBGAkHKZrfMbpANN64MAxf+FONMEtiv2BrEeIiNiD219TE8W/aqCgucuAt70lYQ4MnditKTgOL2BMWjprh5OHpaUdyeoHjUFDcPR08ritsTFI+a4ubh6GlFcXuC4lFT3DwcPa0obk9QPGqKm4ejpxXF7QmKR01x83D0tKK4PUHxqCluHo6eVhS3JygeNcXNw9HTiuL2BMWjprh5OHpaUdyeoHjUFDcPR08ritsTFI+a4ubh6GnlL70SfuaC/KkSAAAAAElFTkSuQmCC"/>
+                </defs>
+              </svg>
+            </div>
+            {%- if section.settings.text_title != blank -%}
+              <h2 class="hb_about_section__text--title">{{ section.settings.text_title }}</h2>
+            {%- endif -%}
+          </div>
+          {%- if section.settings.texts != blank -%}
+            <div class="hb_about_section__text--content">{{ section.settings.texts }}</div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Hb About Section",
+  "blocks": [
+    {
+      "name": "block",
+      "type": "block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "image_title",
+          "label": "Image Title"
+        },
+        {
+          "type": "text",
+          "id": "pre_title",
+          "label": "Pre Title"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "text",
+      "id": "text_title",
+      "label": "Text Title"
+    },
+    {
+      "type": "richtext",
+      "id": "texts",
+      "label": "Texts"
+    },
+    {
+      "type": "header",
+      "content": "Appearance"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text"
+    },
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hb About Section"
+    }
+  ]
+}
+{% endschema %}

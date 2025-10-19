@@ -1,0 +1,333 @@
+<link rel="stylesheet" href="{{ 'review-section.css' | asset_url }}">
+{%- if section.settings.background != settings.background and section.settings.background != 'rgba(0,0,0,0)' -%}
+  {%- assign blends_with_background = false -%}
+{%- else -%}
+  {%- assign blends_with_background = true -%}
+{%- endif -%}
+
+{%- comment -%}
+  ------------------------------------------------------------------------------------------------------------------------
+    CSS
+  ------------------------------------------------------------------------------------------------------------------------
+{%- endcomment -%}
+<style>
+  @media (min-width: 1000px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom -}}px;
+      --padding-top: {{ section.settings.padding_top -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom -}}px;
+    }
+  }
+
+  @media (max-width: 999px) {
+    #shopify-section-{{ section.id }} {
+      --margin-top: {{ section.settings.margin_top_mobile -}}px;
+      --margin-bottom: {{ section.settings.margin_bottom_mobile -}}px;
+      --padding-top: {{ section.settings.padding_top_mobile -}}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile -}}px;
+    }
+  }
+
+  #shopify-section-{{ section.id }} {
+    display: block;
+    position: relative;
+    color: rgb(var(--text-color));
+    background: rgb(var(--section-background));
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+  }
+</style>
+
+<style>
+    #shopify-section-{{ section.id }} {
+      {%- if section.settings.background == 'rgba(0,0,0,0)' -%}
+        {%- assign section_background = settings.background -%}
+      {%- else -%}
+        {%- assign section_background = section.settings.background -%}
+      {%- endif -%}
+
+      {%- if section.settings.text_color == 'rgba(0,0,0,0)' -%}
+        {%- assign heading_color = settings.heading_color -%}
+        {%- assign text_color = settings.text_color -%}
+      {%- else -%}
+        {%- assign heading_color = section.settings.text_color -%}
+        {%- assign text_color = section.settings.text_color -%}
+      {%- endif -%}
+
+      --heading-color: {{ heading_color.red }}, {{ heading_color.green }}, {{ heading_color.blue }};
+      --text-color: {{ text_color.red }}, {{ text_color.green }}, {{ text_color.blue }};
+      --section-background: {{ section_background.red }}, {{ section_background.green }}, {{ section_background.blue }};
+      --vertical-breather: 40px; /* Inner spacing is smaller on this section */
+    }
+
+  .right-part-review.slider-container {
+      display: flex;
+      overflow: hidden;
+  }
+     .right-part-review .slick-arrow.slick-disabled {
+      opacity:0.5;
+       cusrsor:auto;
+    }
+</style>
+
+<section class="custom-review-with-slider-custom ed_section">
+  <div class="section__color-wrapper">
+    <div class="container">
+      <div class="inner-flex-review-custom">
+        <div class="left-part-review">
+          {% if section.settings['mini-thumbnail-left'] %}
+            <img
+              class="mini-top-icon-review "
+              loading="lazy"
+              sizes="100vw"
+              {% render 'image-attributes', image: section.settings['mini-thumbnail-left'], sizes: '200' %}
+            >
+          {% endif %}
+          <h2 class="title-review-left">{{ section.settings['title-left'] }}</h2>
+          <div class="content-review-left">{{ section.settings['content-left'] }}</div>
+        </div>
+        <div class="right-part-review slider-container">
+          <div class="slick-slider-review">
+            <!-- Slides -->
+            {%- for block in section.blocks -%}
+              <div class="slick-slide">
+                <img
+                  class="main-review-image"
+                  loading="lazy"
+                  {% render 'image-attributes', image: block.settings['review-image'], sizes: '400' %}
+                >
+                <div class="slider-content">
+                  <h3 class="custom-review-main-title">{{ block.settings.title }}</h3>
+                  <div class="review-name-flex">
+                    <span>{{ block.settings.name }}</span> <span>{% render 'icon' with 'custom-review-stripe' %}</span>
+                  </div>
+                  <div class="review-main-content">{{ block.settings.content }}</div>
+                  <div class="last-bottom-single-line-text">{{ block.settings['bottom-title'] }}</div>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      <script>
+        $(document).ready(function () {
+          $('.slick-slider-review').slick({
+            slidesToShow: 4,
+            slidesToScroll: 1,
+            autoplay: false,
+            infinite: false,
+            prevArrow: `<button type="button" class="slick-prev">{% render 'icon' with 'arrow-new-left' %}</button>`,
+            nextArrow: `<button type="button" class="slick-next">{% render 'icon' with 'arrow-new-right' %}</button>`,
+            responsive: [
+              {
+                breakpoint: 500,
+                settings: {
+                  slidesToShow: 1.5,
+                },
+              },
+              {
+                breakpoint: 800,
+                settings: {
+                  slidesToShow: 2,
+                },
+              },
+              {
+                breakpoint: 1300,
+                settings: {
+                  slidesToShow: 3,
+                },
+              },
+              {
+                breakpoint: 1301,
+                settings: {
+                  slidesToShow: 4,
+                },
+              },
+            ],
+          });
+          $('.right-part-review.slider-container').css('display', 'block');
+          $('.right-part-review.slider-container').css('overflow', 'auto');
+        });
+      </script>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "custom review section",
+  "class": "shopify-section--review-section-custom",
+
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "review-image",
+          "label": "review main image"
+        },
+
+        {
+          "type": "text",
+          "id": "title",
+          "label": "review title",
+          "default": "LINJA TROUSERS LINJA"
+        },
+
+        {
+          "type": "text",
+          "id": "name",
+          "label": "name",
+          "default": "Johanna"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content",
+          "default": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus.</p>"
+        },
+        {
+          "type": "text",
+          "id": "bottom-title",
+          "label": "bottom single line text",
+          "default": "Produkt wird weiter empfohlen"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "header",
+      "content": "Desktop spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Top Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": -150,
+      "max": 0,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom Margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 150,
+      "step": 2,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "Mobile spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": -100,
+      "max": 0,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Margin (mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Top Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Bottom Padding (mobile)",
+      "default": 36
+    },
+    {
+      "type": "header",
+      "content": "Other settings"
+    },
+    {
+      "type": "image_picker",
+      "id": "mini-thumbnail-left",
+      "label": "mini thumbnail left"
+    },
+    {
+      "type": "text",
+      "id": "title-left",
+      "label": "title left",
+      "default": "Über 80.000+ 5 Sterne Bewertungen"
+    },
+    {
+      "type": "richtext",
+      "id": "content-left",
+      "label": "Content left",
+      "default": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus.</p>"
+    },
+
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background color"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "rgba(0,0,0,0)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom review section",
+      "blocks": []
+    }
+  ]
+}
+{% endschema %}

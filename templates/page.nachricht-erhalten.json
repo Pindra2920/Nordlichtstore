@@ -1,0 +1,158 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "ed_headline_U49dVt": {
+      "type": "ed-headline",
+      "settings": {
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "subheading": "",
+        "title": "Danke, wir haben deine Nachricht erhalten ✓"
+      }
+    },
+    "ed_image_with_text_44tkjV": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_iN7nqT": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/nachricht.jpg",
+            "tab_label": "",
+            "subheading": "EROLFGREICH VERSENDET.",
+            "title": "",
+            "content": "<p>Wir haben deine Anfrage erhalten und melden uns so schnell wie möglich bei dir. Unser Team bemüht sich, alle Nachrichten innerhalb von <strong>1–2 Werktagen</strong> zu beantworten.</p><p>In der Zwischenzeit schau doch gerne in unseren <a href=\"https://nordlichtstore.com/pages/faq\" target=\"_blank\" title=\"https://nordlichtstore.com/pages/faq\"><strong>FAQs</strong> </a>vorbei. Dort findest du Antworten auf viele häufige Fragen – vielleicht ist deine schon dabei.</p><h3><strong>Hast du Fragen zu einer Bestellung?</strong></h3><p>Wenn es um eine Bestellung geht, überprüfe gerne den Status in deinem Kundenkonto oder halte deine Bestellnummer bereit. Das hilft uns, dir noch schneller weiterzuhelfen.</p><h3><strong>Bleib mit uns in Verbindung!</strong></h3><p>Folge uns auf <a href=\"https://www.instagram.com/nordlichtstore\" target=\"_blank\" title=\"https://www.instagram.com/nordlichtstore\"><strong>Instagram</strong></a> für spannende Einblicke, neue Kollektionen und aktuelle Updates. Wir freuen uns, dich dort zu sehen!</p>",
+            "button_text": "zu den FAQs",
+            "button_link": "https://nordlichtstore.com/pages/faq"
+          }
+        }
+      },
+      "block_order": [
+        "item_iN7nqT"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "center",
+        "text_alignment_mobile": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "collection_list_eD3e7G": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_b7AUxh": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller",
+            "subheading": "Bestseller",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_zD3kVF": {
+          "type": "collection",
+          "settings": {
+            "collection": "kleidung",
+            "subheading": "Kleidung",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_84CtNf": {
+          "type": "collection",
+          "settings": {
+            "collection": "h-w-24",
+            "subheading": "neuheiten",
+            "title": "",
+            "link_text": "",
+            "link_url": "",
+            "text_color": "rgba(0,0,0,0)",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_b7AUxh",
+        "collection_zD3kVF",
+        "collection_84CtNf"
+      ],
+      "settings": {
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "padding_top_mobile": 36,
+        "padding_bottom_mobile": 36,
+        "reveal_on_scroll": false,
+        "layout": "grid",
+        "subheading": "",
+        "title": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ed_headline_U49dVt",
+    "ed_image_with_text_44tkjV",
+    "collection_list_eD3e7G"
+  ]
+}

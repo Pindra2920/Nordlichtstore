@@ -1,0 +1,214 @@
+
+
+.hb_about_section img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.hb_about_section svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.hb_about_section {
+    margin-bottom: 100px;
+}
+.hb_about_section .page-width {
+    max-width: 1608px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+.hb_about_section__main--wrapper {
+    display: flex;
+    align-items: center;
+}
+.hb_about_section__images--alpha {
+    max-width: 50.2%;
+    flex: 50.2%;
+    width: 100%;
+    display: flex;
+    column-gap: 29px;
+    aspect-ratio: 1 / 0.723;
+}
+.hb_about_section__image--texts--wrap {
+    position: relative;
+    width: 100%;
+}
+.hb_about_section__image {
+    border-radius: 4px;
+    overflow: hidden;
+    height: 100%;
+}
+.hb_about_section__image--texts {
+    max-width: 191px;
+    padding: 12px;
+    background-color: #F5F1E0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    left: -1px;
+    border-radius: 4px;
+}
+.hb_about_section__border {
+    width: 60px;
+    height: 3px;
+    background-color: #1E3429;
+    margin-bottom: 4px;
+}
+.hb_about_section__image--title {
+    font-family: DM Sans;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1;
+    text-align: left;
+    margin: 0 0 4px;
+    text-transform: uppercase;
+    color: #1E3429;
+}
+.hb_about_section__image--pre-title {
+    font-family: DM Sans;
+    font-size: var(--Paragraph);
+    font-weight: 400;
+    line-height: 1;
+    text-align: left; 
+    margin: 0;
+    color: #1E3429;
+}
+.hb_about_section__texts--beta {
+    flex: 1;
+    padding-left: 29px;
+}
+.hb_about_section__icon--texts-wrap {
+    display: flex;
+    align-items: center;
+    margin: 0 0 32px;
+}
+.hb_about_section__text--icon {
+    max-width: 56px;
+    flex: 56px;
+    height: 54px;
+}
+.hb_about_section__text--title {
+    font-family: 'Clash Display medium';
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.12;
+    text-align: left;
+    margin: 0;
+    padding-left: 16px;
+    color: #1E3429;
+}
+.hb_about_section__text--content {
+    font-family: DM Sans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.32;
+    text-align: left;
+    color: #1E3429;
+}
+.custom--page-about-us .hb_about_section__text--content{
+  font-size: 16px;
+}
+.hb_about_section__text--content p{
+    margin: 0 0 32px;
+}
+.hb_about_section__text--content p strong {
+    font-weight: 600;
+}
+.hb_about_section__text--content :nth-child(1) {
+    max-width: 716px;
+}
+.hb_about_section__text--content :nth-child(2) {
+    max-width: 597px;
+}
+.hb_about_section__text--content :nth-child(3) {
+    max-width: 308px;
+}
+.hb_about_section__text--content :nth-child(4) {
+    max-width: 592px;
+    margin: 0;
+}
+@media screen and (max-width : 1440px) {
+    .hb_about_section__text--content {
+        font-size: 12px;
+    }
+    .hb_about_section__text--content p {
+        margin: 0 0 25px;
+    }
+}
+@media screen and (max-width : 1279px) {
+    .hb_about_section__image--title {
+        font-size: 16px;
+    }
+    .hb_about_section__texts--beta {
+        padding-left: 20px;
+    }
+    .hb_about_section__text--icon {
+        max-width: 40px;
+        flex: 40px;
+        height: 38px;
+    }
+    .hb_about_section__text--title {
+        font-size: 34px;
+    }
+    .hb_about_section__icon--texts-wrap {
+        margin: 0 0 20px;
+    }
+    .hb_about_section__text--content p {
+        margin: 0 0 15px;
+    }
+}
+@media screen and (max-width : 991px) {
+    .hb_about_section__main--wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hb_about_section__images--alpha {
+        max-width: 100%;
+        flex: 100%;
+        margin: 0 0 70px;
+    }
+    .hb_about_section__texts--beta {
+        padding-left: 0;
+    }
+}
+@media screen and (max-width : 767px) {
+    .hb_about_section {
+        margin-bottom: 70px;
+    }
+    .hb_about_section .page-width {
+        padding: 0 18px;
+    }
+    .hb_about_section__images--alpha {
+        column-gap: 8px;
+    }
+    .hb_about_section__image--texts {
+        max-width: 147px;
+        padding: 8px;
+    }
+    .hb_about_section__image--pre-title {
+        font-size: 12px;
+    }
+    .hb_about_section__image--texts--wrap {
+        margin-inline: 0;
+    }
+    .hb_about_section__icon--texts-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 0 0 24px;
+    }
+    .hb_about_section__text--title {
+        font-size: 36px;
+        padding-left: 0;
+    }
+    .hb_about_section__text--icon {
+        margin-bottom: 8px;
+    }
+    .hb_about_section__text--content {
+        font-size: 14px;
+    }
+    .hb_about_section__text--content p {
+        margin: 0 0 24px;
+    }
+}

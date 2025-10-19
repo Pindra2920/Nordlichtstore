@@ -1,0 +1,36 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "forms": {
+      "type": "apps",
+      "blocks": {
+        "60037888-1659-4357-a708-9904d835f547": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "250988"
+          }
+        }
+      },
+      "block_order": [
+        "60037888-1659-4357-a708-9904d835f547"
+      ],
+      "settings": {}
+    },
+    "dd3da9ec-1174-4a15-9959-067522d6ae05": {
+      "type": "main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "dd3da9ec-1174-4a15-9959-067522d6ae05",
+    "forms"
+  ]
+}
